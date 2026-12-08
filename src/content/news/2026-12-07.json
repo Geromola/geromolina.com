@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-08T07:27:32.756Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "a95f8120",
+      "section": "world",
+      "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+      "publishedAt": "2026-12-07T21:01:51.000Z",
+      "snippet": "Trump tied Ukraine aid and US troop withdrawal from NATO countries to a funding extension, with the current authority expiring 11 December.",
+      "brief": "President Trump threatened on Monday to end Ukraine aid and pull US troops from Nato countries if Congress fails to extend government funding past Friday. A draft memo from Defense Secretary Pete Hegseth reportedly would halt Ukraine support and withdraw forces from Europe if no spending deal is reached. The current funding authorization expires on 11 December, and any bill needs bipartisan backing, with Democrats seeking concessions on the Iran war.",
+      "basis": "article",
+      "why": "11 December deadline; NATO troop presence now a bargaining chip",
+      "eventKey": "trump-ukraine-aid-shutdown-threat-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "cac8a324",
+      "section": "world",
+      "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+      "lang": "en",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "snippet": "Trump said the US no longer needs to negotiate with Tehran while Iran demands a deal guaranteeing real peace.",
+      "brief": null,
+      "basis": "summaries",
+      "why": "US walks away from talks as war spreads around Gulf",
+      "eventKey": "us-iran-war-trump-tehran-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "2d783f2d",
+      "section": "world",
+      "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+      "publishedAt": "2026-12-07T16:01:51.000Z",
+      "snippet": "Eisenkot's new government faces a parliamentary confidence vote within a week and possible dissent from inside its own coalition.",
+      "brief": "Gadi Eisenkot's newly formed government must survive a critical parliamentary vote within the next week, according to The New York Times. The source notes that the coalition also faces possible unrest from within its own ranks. The summary gives no vote count or details of the opposition's strategy, so the outcome remains uncertain.",
+      "basis": "summaries",
+      "why": "Confidence vote within a week could end Netanyahu era",
+      "eventKey": "israel-eisenkot-government-confidence-vote",
+      "alsoCovered": []
+    },
+    {
+      "id": "81d8f281",
+      "section": "world",
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+      "publishedAt": "2026-12-08T02:59:17.000Z",
+      "snippet": "The Houthi strikes widen the Iran war to Saudi Arabia, and Saudi retaliatory raids killed more civilians in Yemen.",
+      "brief": "Yemen's Houthi rebels struck Riyadh's Al Faisaliah Tower with a drone on Sunday, causing limited damage and no injuries, according to Saudi civil defence. The attack, the second drone strike on a high-rise in days, came alongside a strike on a power plant on Farasan Island in the Red Sea. The Houthis said it was retaliation for a Saudi attack on Sanaa, and Saudi Arabia responded with strikes in Yemen that officials said killed nine people.",
+      "basis": "article",
+      "why": "War reaches Saudi capital; Gulf energy infrastructure increasingly exposed",
+      "eventKey": "houthis-strike-riyadh-farasan-saudi-escalation",
+      "alsoCovered": []
+    },
+    {
+      "id": "34896625",
+      "section": "ai",
+      "title": "Cyberattack on LG Energy Solution triggers immediate global production halt",
+      "lang": "en",
+      "source": "Energy-Storage.news",
+      "url": "https://energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt",
+      "publishedAt": "2026-12-07T08:29:02.000Z",
+      "snippet": "LG Energy Solution halted production at all its global plants after a cyberattack, affecting battery supply chains.",
+      "brief": "LG Energy Solution has suspended production at all of its global manufacturing sites after a cyberattack, according to Energy-Storage.news. The source text gives no figures on how long the halt will last, how many sites or workers are affected, or what caused the breach. Further updates from the company would be needed to judge the scale of the disruption.",
+      "basis": "summaries",
+      "why": "Major battery maker's global plants offline; supply chain shock",
+      "eventKey": "lg-energy-solution-cyberattack-halt",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "d4164ba7",
+        "section": "cleantech",
+        "title": "US solar just hit 300 GW. It could double in five years.",
+        "lang": "en",
+        "source": "Electrek",
+        "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years",
+        "publishedAt": "2026-12-08T05:01:00.000Z",
+        "snippet": "Texas overtook California as the largest US solar state, and the country could double its solar capacity within five years.",
+        "brief": null,
+        "basis": "article",
+        "why": "Texas now leads; doubling path shapes US grid build-out",
+        "eventKey": "us-solar-300-gw-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "10e6e006",
+        "section": "cleantech",
+        "title": "Brazil’s storage auctions secure 3 GW of capacity, confirm competitiveness of local content",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content",
+        "publishedAt": "2026-12-07T12:42:46.000Z",
+        "snippet": "Brazil's first two storage auctions priced capacity about 67% below recently contracted thermal plants, with 72.5% of contracted capacity using local content.",
+        "brief": "Brazil has signed contracts for 3 GW of battery storage through its latest capacity auctions, at an average of about BRL 795,300 per MW per year, roughly 53.5% under the price ceilings. Industry group Absae says the volume is large enough to consolidate the country's nascent storage sector, though it falls short of the estimated 5 GW shortfall for 2028. Domestically made batteries took 72.5% of the capacity, helped by cheaper BNDES financing, and officials estimate savings of BRL 45 billion over 15 years.",
+        "basis": "article",
+        "why": "Storage beat thermal by 67% with local content—LatAm model",
+        "eventKey": "brazil-storage-auctions-3gw-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "4d299546",
+        "section": "cleantech",
+        "title": "Britain backs 12 big batteries and a pumped hydro comeback",
+        "lang": "en",
+        "source": "Electrek",
+        "url": "https://electrek.co/2026/12/07/britain-backs-12-big-batteries-and-a-pumped-hydro-comeback",
+        "publishedAt": "2026-12-07T23:35:49.000Z",
+        "snippet": "The 16 projects could deliver up to 7.6 GW, including the first new UK pumped hydro since 1984.",
+        "brief": "Britain is backing 16 new energy storage projects, including its first new pumped hydro schemes since 1984, a dozen large batteries, and a compressed air plan using underground salt caverns. Together they could deliver up to 7.6 gigawatts when the grid needs extra power. Ofgem approved them under its new cap and floor program, and the grid operator estimates they could cut system costs by over £10 billion between 2031 and 2050, though developers still must make final investment decisions.",
+        "basis": "article",
+        "why": "7.6 GW long-duration support; first UK pumped hydro since 1984",
+        "eventKey": "uk-storage-16-projects-pumped-hydro",
+        "alsoCovered": []
+      },
+      {
+        "id": "dd6020d4",
+        "section": "cleantech",
+        "title": "TerraPower's novel reactor is a big test for the nuclear revival",
+        "lang": "en",
+        "source": "Canary Media",
+        "url": "https://canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival",
+        "publishedAt": "2026-12-07T08:30:00.000Z",
+        "snippet": "TerraPower received NRC approval in March to start building its Natrium-type reactor, a key test for US nuclear.",
+        "brief": "TerraPower, the nuclear company backed by Bill Gates, received approval from the U.S. Nuclear Regulatory Commission in March to begin building its novel reactor, a rare step for new nuclear plants in the United States. The source excerpt is cut off before giving details such as cost, timeline, or output. The project is being watched as a key test of whether the wider nuclear revival can move from planning to actual construction.",
+        "basis": "summaries",
+        "why": "Sodium-cooled Natrium tests whether advanced nuclear can actually build",
+        "eventKey": "terrapower-reactor-construction-nrc",
+        "alsoCovered": []
+      },
+      {
+        "id": "fbbc9630",
+        "section": "cleantech",
+        "title": "Texas has a plan to commercialize advanced nuclear",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569",
+        "publishedAt": "2026-12-07T16:15:05.000Z",
+        "snippet": "Texas's $350M advanced nuclear grant office drew 78 applications seeking $1.66 billion, about five times the available funding.",
+        "brief": "Texas has set up a state office to speed commercial deployment of advanced nuclear reactors, and it now holds $350 million in grant funding for developers. The office received 78 applications asking for a combined $1.66 billion, meaning requests run nearly five times the available money. That gap suggests strong developer interest and signals that funding decisions will be highly competitive.",
+        "basis": "summaries",
+        "why": "Fivefold oversubscription shows real pipeline demand for state nuclear money",
+        "eventKey": "texas-advanced-nuclear-grant-applications",
+        "alsoCovered": []
+      },
+      {
+        "id": "a0668e3f",
+        "section": "cleantech",
+        "title": "U.S. energy utilities in crosshairs of Iran-linked hackers",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574",
+        "publishedAt": "2026-12-07T14:00:00.000Z",
+        "snippet": "The CyberAv3ngers group, linked to earlier attacks on US water utilities, is now targeting the energy sector with a more destructive campaign.",
+        "brief": "A hacking group called CyberAv3ngers, which experts link to earlier attacks on U.S. water utilities, is now targeting the American energy sector with a new campaign, according to Palo Alto Networks. The group is described as growing bolder and more destructive. The source text gives no specific figures or details on affected companies, so the scope of the intrusions remains unclear.",
+        "basis": "summaries",
+        "why": "Iran war spilling into US grid cyber risk",
+        "eventKey": "cyberav3ngers-energy-sector-campaign",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "8bc72779",
+        "section": "ai",
+        "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+        "publishedAt": "2026-12-07T23:26:57.000Z",
+        "snippet": "Anthropic and OpenAI reportedly found weaknesses in a common internet encryption standard, alarming officials about digital security.",
+        "brief": "Anthropic and OpenAI have each recently turned up weaknesses in a common encryption standard used across the internet, and the Trump administration has reacted with alarm. The source text does not give details of the flaws, their severity, or how many systems could be affected. It also does not describe any specific steps officials plan to take in response, so the wider consequences remain unclear from this summary alone.",
+        "basis": "summaries",
+        "why": "Frontier models finding crypto flaws—capability jump with security fallout",
+        "eventKey": "ai-encryption-standard-nsa-concern-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "5dd372c3",
+        "section": "ai",
+        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+        "publishedAt": "2026-12-07T21:23:35.000Z",
+        "snippet": "DeepSeek says a secret Nvidia arrangement with Chinese authorities gave it technology used to train a frontier model in 2024.",
+        "brief": "Nvidia's nonpublic agreement with Chinese antitrust regulators, struck as a condition for approving its $6.9 billion Mellanox acquisition in 2019, is drawing fresh scrutiny over possible export-control violations. The deal reportedly required that Mellanox's critical technology stay out of the United States, and DeepSeek's V3 model, trained on restricted H800 chips, relied on Mellanox InfiniBand networking to offset bandwidth limits. Nvidia had not responded to TechCrunch's request for comment.",
+        "basis": "article",
+        "why": "Reframes how DeepSeek reached frontier; export-control implications",
+        "eventKey": "nvidia-beijing-secret-deal-deepseek",
+        "alsoCovered": []
+      },
+      {
+        "id": "ba0b8e2b",
+        "section": "ai",
+        "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+        "publishedAt": "2026-12-08T06:53:47.000Z",
+        "snippet": "The Times seeks billions in damages, alleging Grok reproduces its articles verbatim and diverts web traffic from the paper.",
+        "brief": "The New York Times has filed a lawsuit in San Francisco federal court against SpaceXSI, the company run by Elon Musk, accusing it of using millions of its articles without permission to train the Grok chatbot. The complaint seeks billions of dollars in damages and says Grok reproduces Times content word for word. The case is part of a growing wave of copyright suits against AI companies, and SpaceXSI had not yet responded to a request for comment.",
+        "basis": "article",
+        "why": "Billions sought over verbatim output; training-data liability precedent",
+        "eventKey": "nyt-sues-xai-grok-copyright-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "70f8668d",
+        "section": "ai",
+        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+        "lang": "en",
+        "source": "MIT Technology Review",
+        "url": "https://technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+        "publishedAt": "2026-12-07T11:21:08.000Z",
+        "snippet": "OpenAI's chief scientist Jakub Pachocki warns that an AI arms race could produce systems developed without adequate checks, and calls for a stopping point.",
+        "brief": "OpenAI's chief scientist Jakub Pachocki is calling for a hard, enforceable limit on how capable future AI models can become, arguing that companies slowing down alone would hand control to firms that do not. He proposes comparing labs using perplexity, an internal measure of how well a pretrained model predicts the next token, rather than standard benchmarks. He says agreeing on that threshold will be a difficult international coordination problem, but one that must be solved.",
+        "basis": "article",
+        "why": "OpenAI's top researcher openly calling for development pause point",
+        "eventKey": "pachocki-openai-arms-race-warning-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "fbd55633",
+        "section": "ai",
+        "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+        "publishedAt": "2026-12-07T18:26:12.000Z",
+        "snippet": "OpenAI, Nvidia, Microsoft and Notion committed to shared Interoperable Context standards so agents can exchange skills, plugins and instructions.",
+        "brief": "OpenAI, Nvidia, Microsoft, and Notion are backing an initiative called Interoperable Context, aimed at linking AI agents across different platforms. In an announcement on Monday, the companies committed to adopting existing interoperability standards and developing new ones where none exist. The goal is to let agents share skills, plugins, and instructions, so users and businesses can switch to new agents without re-teaching them.",
+        "basis": "article",
+        "why": "Shared agent context standard matters for multi-agent builders",
+        "eventKey": "interoperable-context-agents-openai-nvidia-microsoft",
+        "alsoCovered": []
+      },
+      {
+        "id": "de5b8122",
+        "section": "ai",
+        "title": "A web app for running live transcription through Cohere Transcribe 2",
+        "lang": "en",
+        "source": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+        "publishedAt": "2026-12-07T21:46:56.000Z",
+        "snippet": "Cohere's Transcribe 2 models come in full and nano sizes under Apache 2.0, with the nano model at 933MB versus 4.32GB for the full.",
+        "brief": "Cohere has released Transcribe 2, a pair of speech-to-text models under the Apache 2.0 license: a full-sized version and a smaller Nano variant. Simon Willison used Claude to build a web app that adds live transcription, which the models don't support natively, by detecting pauses and reprocessing growing audio clips up to 20 seconds. The Nano model is 933MB, far smaller than the 4.32GB full model, and the code is available on GitHub.",
+        "basis": "article",
+        "why": "Apache-licensed nano speech model small enough to run locally",
+        "eventKey": "cohere-transcribe-2-release",
+        "alsoCovered": [
+          {
+            "source": "cohere.com",
+            "url": "https://cohere.com/blog/transcribe-2"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "59bece8b",
+        "section": "world",
+        "title": "Peso ends the week at a fresh 19-month low",
+        "lang": "en",
+        "source": "Mexico News Daily",
+        "url": "https://mexiconewsdaily.com/news/peso-ends-the-week-at-a-fresh-19-month-low",
+        "publishedAt": "2026-12-07T21:22:37.000Z",
+        "snippet": "Mexico's inflation rose to 3.96% and the rate gap with the US is the narrowest since 2008, after hot US inflation data.",
+        "brief": "The Mexican peso closed the week at its weakest level in 19 months, pressured by hotter-than-expected US inflation data. That data strengthened market bets on a Federal Reserve interest rate hike in December. Mexico's own inflation rose to 3.96%, and the interest rate gap between the two countries remains the narrowest since 2008, reducing the appeal of holding pesos.",
+        "basis": "summaries",
+        "why": "Narrowest Banxico–Fed gap since 2008 pressures peso, rate path",
+        "eventKey": "peso-19-month-low-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "9442c962",
+        "section": "world",
+        "title": "Sheinbaum announces minimum wage increase of 10.5%: Monday’s mañanera recapped",
+        "lang": "en",
+        "source": "Mexico News Daily",
+        "url": "https://mexiconewsdaily.com/politics/sheinbaum-minimum-wage-increase-mondays-mananera-recapped",
+        "publishedAt": "2026-12-07T20:51:49.000Z",
+        "snippet": "The government announced a 10.5% national minimum wage increase, backed by labor and business leaders who pledged productivity work.",
+        "brief": "President Claudia Sheinbaum announced a 10.5% rise in the general minimum wage for 2027, lifting it to 10,588 pesos (about US$534.76) per month, the first time it passes 10,000 pesos. The northern border zone gets a 5% increase to 14,080.18 pesos. Business leaders had wanted about 6%, while unions sought 15%, and the government says the raise keeps Mexico on track for 2.5 food baskets by 2030.",
+        "basis": "article",
+        "why": "10.5% wage hike tests inflation and nearshoring cost advantage",
+        "eventKey": "mexico-minimum-wage-increase-10-5-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "3410ec69",
+        "section": "world",
+        "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+        "lang": "en",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz",
+        "publishedAt": "2026-12-07T19:02:43.000Z",
+        "snippet": "Iran says it seized a beached US drone boat that had rescued a downed F-16 pilot, raising tensions in the Strait of Hormuz.",
+        "brief": "Iran's Revolutionary Guard says it captured the Saronic Corsair drone boat that rescued a US F-16 pilot near the Strait of Hormuz on December 4, after the jet was mistakenly shot down by another US fighter. Video and photos show the boat beached on a shoreline, though Iran gives conflicting accounts of how it was taken. If confirmed, Iranian forces could study the boat's hardware and autonomous software.",
+        "basis": "article",
+        "why": "Seized US asset raises Hormuz escalation risk for oil flows",
+        "eventKey": "iran-captures-us-drone-boat-hormuz",
+        "alsoCovered": []
+      },
+      {
+        "id": "ce36b63e",
+        "section": "world",
+        "title": "México y Estados Unidos celebran los resultados “tangibles” de la cooperación en seguridad",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/mexico/2026-12-08/mexico-y-estados-unidos-celebran-los-resultados-tangibles-de-la-cooperacion-en-seguridad.html",
+        "publishedAt": "2026-12-08T04:01:57.000Z",
+        "snippet": "Both governments met in Mexico City to advance gun-trafficking tracing and training for Mexico's federal prosecutor's office.",
+        "brief": "Delegations from Mexico and the United States gathered in Mexico City to tighten agreements on tracing illegal firearms and strengthening training for Mexico's federal prosecutor's office. The accords would bring all 32 states into the eTrace weapons-tracing system, alongside training, equipment, and infrastructure upgrades for the FGR. The coverage does not detail the outcomes the headline calls tangible, so the practical impact remains to be seen.",
+        "basis": "summaries",
+        "why": "Security cooperation calms US–Mexico tension after DEA tip-line spat",
+        "eventKey": "mexico-us-security-cooperation-meeting-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "El Universal",
+            "url": "https://eluniversal.com.mx/nacion/mexico-y-eu-firman-dos-acuerdos-de-seguridad-fortaleceran-rastreo-de-armas-y-capacidades-de-la-fgr"
+          }
+        ]
+      },
+      {
+        "id": "5e2b436c",
+        "section": "world",
+        "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+        "publishedAt": "2026-12-07T23:10:10.000Z",
+        "snippet": "Venezuela's interim president Delcy Rodríguez signals she wants to avoid a clash with Washington after Maduro's capture.",
+        "brief": "Delcy Rodríguez, now serving as Venezuela's interim president, spoke with The New York Times and described the capture of Nicolás Maduro as a significant moment in the country's history. The feed summary offers little beyond that remark, so it does not detail her approach toward the United States or any specific steps she plans to take. Readers wanting the full picture of her stance on confrontation with Washington would need the complete article.",
+        "basis": "summaries",
+        "why": "Post-Maduro Venezuela courting Washington; oil and region realign",
+        "eventKey": "rodriguez-venezuela-us-avoid-confrontation-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "c1711ec0",
+        "section": "world",
+        "title": "Reports of up to 100 killed in southern Somalia",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+        "publishedAt": "2026-12-08T02:14:29.000Z",
+        "snippet": "Fighting between Somalia's central government and an ousted regional leader has escalated, with reports of up to 100 deaths.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Federal-regional fighting threatens Somalia's fragile state",
+        "eventKey": "somalia-southern-fighting-deaths-dec-2026",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2848,
+      "fresh": 327,
+      "classified": 327,
+      "kept": 221,
+      "stories": 206,
+      "candidates": 49,
+      "picked": 23,
+      "briefs": 20
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 146275,
+      "outputTokens": 41862,
+      "costUsd": 0.0935
+    },
+    "notes": []
+  }
+}
