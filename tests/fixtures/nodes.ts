@@ -24,6 +24,7 @@ export const MENU_NODES: { id: string; kind: string; order: number; category?: s
   { id: 'off-the-grid', kind: 'section', order: 4, tags: [] },
   { id: 'pacman-dqn', kind: 'plant', order: 0, category: 'games', tags: ['Reinforcement learning'] },
   { id: 'personal-wiki', kind: 'plant', order: 2, category: 'solutions', tags: ['Offline', 'RAG'] },
+  { id: 'physarum', kind: 'game', order: 2, category: 'math-nature', tags: ['Slime mold', 'Networks'] },
   { id: 'shells', kind: 'game', order: 1, category: 'math-nature', tags: ['WebGL', 'Morphology'] },
   { id: 'spotify-insight', kind: 'plant', order: 0, category: 'solutions', tags: ['Multi-agent', 'Berkeley'] },
 ];

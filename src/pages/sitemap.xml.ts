@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 
 export const GET: APIRoute = async ({ site }) => {
   const base = site ?? new URL('https://geromolina.com');
-  // Project pages (plants) and the interactive pages (games: Ballpark, Raup's Cube, Conway's Life).
+  // Project pages (plants) and the interactive pages (games: Ballpark, Raup's Cube, Conway's Life, Physarum).
   const pages = await getCollection('nodes', (n) => n.data.kind === 'plant' || n.data.kind === 'game');
   const paths = ['/', ...pages.map((n) => n.data.href)];
   const urls = [...new Set(paths)]

@@ -483,7 +483,7 @@ Decided 2026-10-27. A daily feed at `/news` that Gero reads himself: clean tech,
 - `npm run news -- --dry-run` runs the whole funnel on fixtures with a fake Claude.
 
 ## Physarum
-Decided 2026-10-27. A fifth interactive at `/physarum`, in "Math & Nature": the slime mold *Physarum polycephalum* building transport networks between food, after Tero, Nakagaki et al., "Rules for biologically inspired adaptive network design", *Science* 327 (2010). The page joins nature, networks and optimization. It stays off the home menu until Gero has play-tested it.
+Decided 2026-10-27. A fifth interactive at `/physarum`, in "Math & Nature": the slime mold *Physarum polycephalum* building transport networks between food, after Tero, Nakagaki et al., "Rules for biologically inspired adaptive network design", *Science* 327 (2010). The page joins nature, networks and optimization. It stayed off the home menu until Gero had play-tested it; launched 2026-12-07 as a `▶ PLAY` node in the home menu's Math & Nature category, after Raup's Cube ("Tokyo's railways, grown"), in the node index, and in the sitemap.
 
 ### The science (what the page claims)
 - The plasmodium is one giant cell. Protoplasm shuttles through its tubes. Tubes that carry more flow thicken, and tubes that carry little thin out and vanish.

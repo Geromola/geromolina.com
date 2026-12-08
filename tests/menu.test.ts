@@ -686,7 +686,7 @@ describe('categories', () => {
     const groups = groupByCategory(PROJECT_NODES);
     expect(groups.map((g) => g.id)).toEqual(['math-nature', 'games', 'solutions']);
     expect(groups.map((g) => g.items.map((n) => n.id))).toEqual([
-      ['life', 'shells'],
+      ['life', 'shells', 'physarum'],
       ['pacman-dqn', 'ballpark'],
       ['spotify-insight', 'custom-llm', 'personal-wiki', 'networking-tracker'],
     ]);
@@ -806,9 +806,9 @@ describe('categories', () => {
         expect(new Set(set.map((p) => `${p.col},${p.row}`)).size).toBe(set.length);
       }
     }
-    // Phones: Games and Math & Nature fit (2 each); Solutions shows 2 of 4.
+    // Phones: Games fits (2); Math & Nature (3 since Physarum) and Solutions (4) show 2 and a Show more.
     const phone = menuLayout(375, { news: 3, projects: COUNTS, gutter: 16 });
-    expect(phone.projects.categories!.map((c) => c.more !== null)).toEqual([false, false, true]);
+    expect(phone.projects.categories!.map((c) => c.more !== null)).toEqual([true, false, true]);
   });
 
   it('a collapsed category squeezes its band: what follows moves up by whole rows, inside closes up', () => {

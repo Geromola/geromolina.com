@@ -53,7 +53,7 @@ const TRACKER_LINE = 'Private · sign-in';
 
 // Short map lines that fit the plate without an ellipsis (the full metrics live on the project
 // pages); games have no metrics, so their line lives here too, with a shorter phone phrase.
-const SHORT: Record<string, { value: string; label: string; short?: string }> = {
+const SHORT: Record<string, { value?: string; label: string; short?: string }> = {
   'spotify-insight': { value: '660,622', label: 'reviews' },
   'custom-llm': { value: '122K', label: 'parameters' },
   'personal-wiki': { value: '100%', label: 'offline' },
@@ -61,6 +61,8 @@ const SHORT: Record<string, { value: string; label: string; short?: string }> = 
   ballpark: { value: '11', label: 'decades of energy', short: 'decades' },
   shells: { value: '3', label: 'numbers, every shell', short: 'numbers' },
   life: { value: '1', label: 'rule, a whole universe', short: 'rule' },
+  // No number to lead with: the phrase stands alone (the page's hook is the Tokyo experiment).
+  physarum: { label: "Tokyo's railways, grown", short: 'Tokyo' },
 };
 
 const toEntry = (n: (typeof all)[number]): Entry => ({
