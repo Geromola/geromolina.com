@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T23:54:41.872Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "11efcd84",
+      "section": "world",
+      "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+      "publishedAt": "2026-12-08T16:11:22.000Z",
+      "snippet": "The AfD's first election to a German state premiership breaks the post-1945 cordon against far-right parties, a major shift in German politics.",
+      "brief": "Lawmakers in Saxony-Anhalt, a state in eastern Germany, elected Ulrich Siegmund of the Alternative for Germany as state premier, the first far-right leader of a German state since 1945. Chancellor Friedrich Merz called the vote a profound turning point, a blow to his promise to curb the AfD. The result breaks a long-held firewall against far-right parties in German politics.",
+      "basis": "summaries",
+      "why": "Post-war firewall breaks; watch national CDU strategy and 2029 federal vote",
+      "eventKey": "afd-saxony-anhalt-premier-elected-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cj5y177legd0o"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "932c15fe",
+      "section": "world",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cmn503dlkgezo",
+      "publishedAt": "2026-12-08T12:18:11.000Z",
+      "snippet": "The Pentagon is weighing troop withdrawals from Europe and a halt to Ukraine aid if the budget deadline of 11 December passes without a deal.",
+      "brief": "Defence Secretary Pete Hegseth has drafted a directive that would halt US support for Ukraine and begin redeploying some troops from Europe if the federal government shuts down. The move is meant to pressure Democrats and Republicans to agree on a funding bill before Friday's midnight deadline. The memo does not say how many troops would move or from which countries, and it is unclear whether a redeployment could conflict with existing agreements and Nato commitments.",
+      "basis": "article",
+      "why": "Plans turn threat concrete; 11 December budget deadline is the trigger",
+      "eventKey": "pentagon-pull-troops-europe-shutdown-threat",
+      "alsoCovered": []
+    },
+    {
+      "id": "e99afefc",
+      "section": "world",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c6rmgpnrznwmo",
+      "publishedAt": "2026-12-08T19:31:06.000Z",
+      "snippet": "Ocasio-Cortez seeks to replace Senate Minority Leader Chuck Schumer, who recently announced his retirement.",
+      "brief": "Democratic Representative Alexandria Ocasio-Cortez has announced she will run for a Senate seat in New York in 2028, aiming to succeed Chuck Schumer, who said he will retire at the end of his term. She had been seen as a possible presidential contender, but she says she will officially launch her Senate campaign next year. Her move follows Democratic gains in the midterm elections, which gave the party control of both chambers of Congress.",
+      "basis": "article",
+      "why": "Schumer seat race signals Democrats' generational, leftward fight",
+      "eventKey": "aoc-senate-run-2028",
+      "alsoCovered": [
+        {
+          "source": "El País",
+          "url": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html"
+        },
+        {
+          "source": "NPR",
+          "url": "https://npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+        },
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
+        },
+        {
+          "source": "Politico",
+          "url": "https://politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823"
+        }
+      ]
+    },
+    {
+      "id": "eac994e6",
+      "section": "world",
+      "title": "Afghanistan launches airstrikes against Pakistan; impact site linked to Pakistani intelligence agency",
+      "originalTitle": "Afganistán lanza ataques aéreos contra Paquistán; lugar del impacto es vinculado con la agencia de inteligencia paquistaní",
+      "lang": "es",
+      "source": "El Universal",
+      "url": "https://eluniversal.com.mx/mundo/afganistan-lanza-ataques-aereos-contra-paquistan-lugar-del-impacto-es-vinculado-con-la-agencia-de-inteligencia-paquistani",
+      "publishedAt": "2026-12-08T22:33:30.000Z",
+      "snippet": "Afghanistan says the strikes retaliate for Pakistani attacks on Nimroz province, escalating cross-border hostilities between the two countries.",
+      "brief": "Afghanistan's Ministry of Defense said it carried out airstrikes against Pakistan as retaliation for Pakistani attacks on the Afghan province of Nimroz. The source text is a single short summary and does not give casualty figures, strike locations, or the claimed link to a Pakistani intelligence agency. Without those details, the wider impact and next steps remain unclear from this report.",
+      "basis": "summaries",
+      "why": "Two nuclear-adjacent neighbours escalate; risk of wider regional conflict",
+      "eventKey": "afghanistan-airstrikes-pakistan-dec-2026",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "270cf0a7",
+        "section": "cleantech",
+        "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665",
+        "publishedAt": "2026-12-08T14:38:58.000Z",
+        "snippet": "The ruling limits DOE's use of emergency orders to keep coal and other plants from retiring, a key test of federal power-plant policy.",
+        "brief": "A federal appeals court on Friday refused the Department of Energy's request to reconsider its earlier ruling that the agency overstepped its authority by ordering the Campbell coal plant in Michigan to keep running past retirement. The DOE has 90 days, with a possible short extension, to ask the Supreme Court to overturn the decision. Environmental groups say the orders have cost the plant's owners about $300 million in losses.",
+        "basis": "article",
+        "why": "Limits DOE emergency orders propping up retiring coal plants",
+        "eventKey": "dc-circuit-campbell-coal-doe-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "98fd3087",
+        "section": "cleantech",
+        "title": "Global solar growth slumped this year — but the boom isn’t over",
+        "lang": "en",
+        "source": "Canary Media",
+        "url": "https://canarymedia.com/articles/solar/global-solar-growth-slumped",
+        "publishedAt": "2026-12-08T08:30:00.000Z",
+        "snippet": "BloombergNEF expects global solar installations to fall about 15% in 2026 from 2025, ending a decade of record-setting growth.",
+        "brief": "After a decade of record-breaking growth, global solar installations are expected to fall about 15% in 2026 compared with 2025, according to BloombergNEF's latest market outlook. The forecast marks the first major pullback in a boom that saw each year beat the last. The source text is brief and does not explain the reasons behind the decline or whether growth is expected to resume.",
+        "basis": "summaries",
+        "why": "First global solar decline in a decade hits module, storage markets",
+        "eventKey": "bnef-global-solar-decline-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "97ca9674",
+        "section": "cleantech",
+        "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710",
+        "publishedAt": "2026-12-08T17:34:46.000Z",
+        "snippet": "Rising labor and equipment costs mean few US developers appear willing to pay the premium for carbon capture on new gas plants without rules requiring it.",
+        "brief": "Supporters of carbon capture and storage argue it could be retrofitted onto newly built natural gas power stations. Yet climbing expenses for workers and machinery have left few American buyers ready to cover the extra charge. Stakeholders suggest the economics stay shaky without tighter rules, though details on what those rules would involve are scarce.",
+        "basis": "summaries",
+        "why": "CCS on gas plants needs mandates; economics don't close alone",
+        "eventKey": "ccs-gas-plants-viability-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "ded683e3",
+        "section": "cleantech",
+        "title": "Mercury Computing is bringing data center flexibility straight to utilities",
+        "lang": "en",
+        "source": "Latitude Media",
+        "url": "https://latitudemedia.com/news/mercury-computing-is-bringing-data-center-flexibility-straight-to-utilities",
+        "publishedAt": "2026-12-08T16:16:05.000Z",
+        "snippet": "The $4.5 million seed round will fund software aimed at letting utilities tap data-centre load flexibility on grids where data-centre demand is high.",
+        "brief": "Mercury Computing, a Boulder-based startup, closed a $4.5 million seed round led by Banyan Ventures, with a strategic stake from NRG Energy. The company sells utilities a way to offer extra power to data centers in exchange for trimming their demand, and it handles the whole program from customer outreach to dispatch. In a Charlotte pilot, it cut load by an average of 88% during grid events, a result the regional utility confirmed, and the firm estimates its partner territories hold about a quarter of national data center pipeline activity.",
+        "basis": "article",
+        "why": "Data-centre load flexibility as utility tool; early seed-stage play",
+        "eventKey": "mercury-computing-seed-round-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "c73dce5d",
+        "section": "cleantech",
+        "title": "Maine launches first competitive energy storage solicitation for 360MW of BESS",
+        "lang": "en",
+        "source": "Energy-Storage.news",
+        "url": "https://energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess",
+        "publishedAt": "2026-12-08T14:44:32.000Z",
+        "snippet": "Maine opened its first competitive procurement for 360 MW of battery storage, a state-level step toward grid storage build-out.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "New 360 MW state storage procurement; bidding opportunity for developers",
+        "eventKey": "maine-360mw-storage-solicitation-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "f0463605",
+        "section": "cleantech",
+        "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+        "publishedAt": "2026-12-08T21:09:23.000Z",
+        "snippet": "France is pursuing nuclear expansion to cut fossil fuel reliance, though its first new reactor is still over a decade away.",
+        "brief": "France is committing billions of euros to nuclear power as part of a push to cut its reliance on fossil fuels, President Emmanuel Macron's stated goal. The source text notes a practical limit, though: the first new reactor is still more than a decade away. That timeline means the plan will do little to ease near-term pressure from Europe's energy crisis.",
+        "basis": "summaries",
+        "why": "EPR2 timeline over a decade out tests nuclear build economics",
+        "eventKey": "france-nuclear-expansion-bet",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "a3ea630e",
+        "section": "ai",
+        "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+        "publishedAt": "2026-12-08T22:37:46.000Z",
+        "snippet": "Anthropic's policy change follows reported NSA deliberations on restricting AI-assisted cryptography research, signalling growing government concern about AI breaking encryption.",
+        "brief": "Anthropic has barred its Claude chatbot from being used for research aimed at breaking the encryption that protects secure internet communications and transactions, and announced the change on Tuesday. The move came as the US National Security Agency reportedly weighed its own limits on AI-assisted cryptography research amid growing government and industry worry that AI could defeat critical encryption. Anthropic also reportedly disclosed a flaw in elliptic curve cryptography, though it has not commented publicly on that report.",
+        "basis": "article",
+        "why": "Frontier lab restricts usage after models found real crypto weaknesses",
+        "eventKey": "anthropic-bans-claude-encryption-research",
+        "alsoCovered": []
+      },
+      {
+        "id": "888e90b9",
+        "section": "ai",
+        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/cm3wg2131z7yo",
+        "publishedAt": "2026-12-08T18:58:15.000Z",
+        "snippet": "Prosecutors allege an executive tied to Singapore's Megaspeed diverted Nvidia chips worth billions to China.",
+        "brief": "A US Department of Justice indictment alleges that Chinese national Shuwei \"Sam\" Shao worked on behalf of Singapore-based Megaspeed to divert Nvidia AI server chips into China in violation of export restrictions. The servers involved were valued at more than $2.5bn, according to US attorneys. Two men tied to American server maker Super Micro, Yih-Shyan Liaw and Ruei-Tsang Chang, are also charged, with Liaw awaiting trial and Shao and Chang listed as fugitives.",
+        "basis": "article",
+        "why": "First criminal charges test how export controls on GPUs get enforced",
+        "eventKey": "megaspeed-nvidia-chips-china-charge-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "id": "a1cf78fe",
+        "section": "ai",
+        "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+        "publishedAt": "2026-12-08T14:22:39.000Z",
+        "snippet": "Microsoft wants Congress to pass AI safety laws by July 2027, including checks on who can access frontier models.",
+        "brief": "Microsoft has urged the US Congress to pass sweeping AI safety laws by July 2027, warning that AI is evading human control and that misuse by bad actors is spreading. The company proposes confining the most advanced AI research to governments and national laboratories, government testing of models, and authority to halt dangerous releases. Its push follows recent AI-enabled breakthroughs that threatened encryption, prompting urgent cybersecurity warnings from the UK and US.",
+        "basis": "article",
+        "why": "Big Tech asking for frontier-model access checks reshapes US regulation",
+        "eventKey": "microsoft-urges-ai-safety-laws-congress-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "cf13e36d",
+        "section": "ai",
+        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+        "publishedAt": "2026-12-08T10:17:17.000Z",
+        "snippet": "Nvidia's general counsel was questioned by Congress about undisclosed terms of a China agreement tied to its acquisition of an Israeli company.",
+        "brief": "Nvidia's top lawyer, Tim Teter, told Congress in closed-door testimony on 2 December that the company agreed to \"non-public\" conditions to win Chinese approval for its 2020 Mellanox acquisition. One condition was keeping Mellanox's business in Israel, which Teter called a weird provision. Lawmakers also pressed him on Megaspeed, a Singapore firm suspected of diverting Nvidia chips to China, and Nvidia's vetting of it.",
+        "basis": "article",
+        "why": "Congressional scrutiny of Nvidia's China terms may tighten chip rules",
+        "eventKey": "nvidia-non-public-china-agreement-congress",
+        "alsoCovered": []
+      },
+      {
+        "id": "d684dd33",
+        "section": "ai",
+        "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+        "lang": "en",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers",
+        "publishedAt": "2026-12-08T17:14:00.000Z",
+        "snippet": "The new image model adds transparent backgrounds and layered outputs, rolling out immediately across Google's Gemini products.",
+        "brief": "Google has launched Nano Banana 3, its new image model, which rolls out today across the Gemini app, Search, the API and AI Studio. It adds transparent PNG output, layer support that lets users edit single elements, and SVG outputs for developers. Pricing for API users stays at $30 per million image output tokens, and the model keeps SynthID watermarking.",
+        "basis": "article",
+        "why": "Layered, transparent outputs make image models usable in real pipelines",
+        "eventKey": "google-nano-banana-3-launch",
+        "alsoCovered": [
+          {
+            "source": "blog.google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "80b0d03d",
+        "section": "world",
+        "title": "US again breaks record for goods purchases from Mexico in October with $67,044 million",
+        "originalTitle": "EU vuelve a batir su récord de compras de bienes a México en octubre con 67,044 mdd",
+        "lang": "es",
+        "source": "Expansión",
+        "url": "https://expansion.mx/economia/2026/12/08/eu-rompe-otro-record-compras-mexico-octubre-2026",
+        "publishedAt": "2026-12-08T21:46:04.000Z",
+        "snippet": "US goods purchases from Mexico rose 38.3% year on year in October, and ten-month purchases already exceed all of 2025.",
+        "brief": "US imports of goods from Mexico hit a record $67,044 million in October, up 38.3% from a year earlier and $4,802 million above the September record. Exports from the US to Mexico also rose, to $36,656 million, pushing the US deficit with Mexico to $30,388 million. Mexico's effective tariff rate fell to 2.7%, the lowest since the new US duties took effect in 2025, according to Mexico's Economy Ministry.",
+        "basis": "article",
+        "why": "38% import jump shows nearshoring surging despite tariff threats",
+        "eventKey": "us-imports-mexico-record-oct-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "eeab12aa",
+        "section": "world",
+        "title": "EE UU da un golpe de 500.000 millones al narco mexicano al decomisar un enorme cargamento de precursores químicos",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/us/2026-12-08/ee-uu-da-un-golpe-de-500000-millones-al-narco-mexicano-al-decomisar-un-enorme-cargamento-de-precursores-quimicos.html",
+        "publishedAt": "2026-12-08T23:31:22.000Z",
+        "snippet": "Seizure of a large shipment of chemical precursors bound for Sinaloa and CJNG labs, sailing from Qingdao, China.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "China-to-cartel precursor route central to US–Mexico security bargaining",
+        "eventKey": "us-seizes-precursor-shipment-qingdao-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "d4fa7d84",
+        "section": "world",
+        "title": "Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html",
+        "publishedAt": "2026-12-08T23:47:22.000Z",
+        "snippet": "Senate rejected a resolution of disapproval, so the Saudi nuclear agreement can proceed despite Democratic objections about nonproliferation precedent.",
+        "brief": "The Senate voted down an effort to block a nuclear agreement with Saudi Arabia, according to the headline. Democrats argued during the debate that the deal could set a dangerous precedent and weaken decades of work to stop the spread of nuclear weapons. The source text offers little beyond that warning, so the vote count and the deal's specific terms are not covered here.",
+        "basis": "summaries",
+        "why": "Saudi enrichment terms set nonproliferation precedent for Gulf nuclear",
+        "eventKey": "senate-saudi-nuclear-deal-vote-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "ed9cc737",
+        "section": "world",
+        "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+        "publishedAt": "2026-12-08T17:51:35.000Z",
+        "snippet": "If United Torah Judaism backs Eisenkot, his opposition bloc could gain the seats needed to form an Israeli government.",
+        "brief": "Israel's ultra-orthodox United Torah Judaism party is reportedly set to break with Benjamin Netanyahu and back an opposition coalition led by Gadi Eisenkot, after Eisenkot confirmed a draft coalition agreement with the party. Its seven Knesset members could give the coalition at least 54 votes, and a final deal could be sealed by Wednesday, allowing a Thursday swearing-in. The draft would pair conscription exemptions for religious scholars with tighter monitoring and more service for non-students.",
+        "basis": "article",
+        "why": "Ultra-Orthodox backing could give Eisenkot votes to topple Netanyahu",
+        "eventKey": "eisenkot-utj-coalition-deal-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "7f2d9d65",
+        "section": "world",
+        "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+        "publishedAt": "2026-12-08T17:23:03.000Z",
+        "snippet": "Tusk's message to Beijing comes as several European leaders press China to shift its stance on the war in Ukraine and on trade.",
+        "brief": "Polish Prime Minister Donald Tusk traveled to China as one of several European leaders meeting senior Chinese officials. According to the source, the European visitors hoped to shift Beijing's stance on the war in Ukraine and on trade. The feed summary does not include the specific remarks attributed to Tusk about Russia, so the claim in the headline cannot be confirmed from this text alone.",
+        "basis": "summaries",
+        "why": "Europe presses China on Ukraine as US commitment wavers",
+        "eventKey": "european-leaders-china-visits-ukraine-dec-2026",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2854,
+      "fresh": 370,
+      "classified": 370,
+      "kept": 267,
+      "stories": 235,
+      "candidates": 45,
+      "picked": 20,
+      "briefs": 18
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 154407,
+      "outputTokens": 47472,
+      "costUsd": 0.1096
+    },
+    "notes": []
+  }
+}
