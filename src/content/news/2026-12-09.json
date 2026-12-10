@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T03:56:48.595Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "c9541765",
+      "section": "world",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cxlylp5lg25vo",
+      "publishedAt": "2026-12-09T21:02:37.000Z",
+      "snippet": "The Fed's rate hike comes with signals of further increases in 2027, reversing expectations of cuts that Trump had pushed for.",
+      "brief": "The US Federal Reserve raised its benchmark interest rate to between 4% and 4.25%, voting unanimously to do so even though President Donald Trump has pushed for cuts. Inflation was 3.8% in the year to October, nearly double the Fed's 2% target, and most committee members expect two or three more rises to be needed. Fed chair Kevin Warsh said the central bank would remain independent, while noting the economy is strong and the jobs market is close to full employment.",
+      "basis": "article",
+      "why": "Hikes instead of cuts; borrowing costs climb into 2027, defying Trump",
+      "eventKey": "fed-raises-rates-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "El País",
+          "url": "https://elpais.com/economia/2026-12-09/la-reserva-federal-sube-los-tipos-un-cuarto-de-punto-pese-a-las-presiones-de-trump-para-rebajarlos.html"
+        },
+        {
+          "source": "NPR",
+          "url": "https://npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+        },
+        {
+          "source": "Expansión",
+          "url": "https://expansion.mx/economia/2026/12/09/fed-sube-tasa-interes-diciembre-2026-inflacion"
+        }
+      ]
+    },
+    {
+      "id": "90f558b7",
+      "section": "world",
+      "title": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
+      "publishedAt": "2026-12-10T00:23:22.000Z",
+      "snippet": "The House measure would fund government through March, but the Senate is pursuing a different bill with a large year-end policy package.",
+      "brief": "The House voted 344-74 to approve a stopgap bill that would keep the federal government funded through March and head off a shutdown set to hit in two days. The measure's future in the Senate is uncertain, since senators were still pushing a different bill that carries a large year-end policy package. Lawmakers are racing to finish priorities before Democrats take control of both chambers in January.",
+      "basis": "summaries",
+      "why": "House and Senate bills diverge; Friday deadline risks shutdown",
+      "eventKey": "us-house-stopgap-funding-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
+        }
+      ]
+    },
+    {
+      "id": "06256c85",
+      "section": "world",
+      "title": "Eisenkot seals pact with ultra-Orthodox party that boosts his chances of ousting Netanyahu this Thursday",
+      "originalTitle": "Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu",
+      "lang": "es",
+      "source": "El País",
+      "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
+      "publishedAt": "2026-12-09T17:11:01.000Z",
+      "snippet": "Eisenkot's deal with an ultra-Orthodox party gives him the simple majority needed in Thursday's confidence vote, and the Knesset repealed a key judicial reform law.",
+      "brief": "Israel's parliament will vote Thursday on whether to approve a government led by Gadi Eisenkot, which would oust Benjamin Netanyahu as prime minister. A deal with the ultra-Orthodox United Torah Judaism party gives Eisenkot's bloc an estimated 54 seats, enough for a simple majority, while Netanyahu's coalition drops to 46. The pact also settles a long dispute over military service exemptions for ultra-Orthodox men.",
+      "basis": "article",
+      "why": "Thursday confidence vote could end Netanyahu's tenure",
+      "eventKey": "israel-eisenkot-netanyahu-confidence-vote-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "3c708e11",
+      "section": "world",
+      "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+      "publishedAt": "2026-12-10T03:05:39.000Z",
+      "snippet": "The president says the explosive drone was aimed at his helicopter, and a woman near the landing pad was killed instead.",
+      "brief": "Colombian President Abelardo de la Espriella said a drone carrying explosives was aimed at his helicopter during a visit to Pasto, the capital of Nariño department on the Ecuador border. The device instead struck near the landing pad and killed a woman, while another person was seriously injured. The president called it a terrorist attack, and the region is known for a strong presence of criminal groups.",
+      "basis": "summaries",
+      "why": "Assassination attempt on a sitting president; bystander killed",
+      "eventKey": "colombia-president-drone-attack-pasto",
+      "alsoCovered": [
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+        },
+        {
+          "source": "El País",
+          "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "570edcab",
+      "section": "world",
+      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+      "publishedAt": "2026-12-09T19:27:05.000Z",
+      "snippet": "Thirteen people were injured in a Houthi strike on Riyadh's Kingdom Tower, the latest in a series of aerial attacks on the Saudi capital.",
+      "brief": "Yemen's Houthi militia struck Riyadh's Kingdom Tower, one of the Saudi capital's most recognizable skyscrapers, injuring 13 people, according to Saudi civil defence authorities. It was the second attack on a skyscraper in the city within a week. The militia said the strikes were retaliation for Saudi military operations in Yemen.",
+      "basis": "summaries",
+      "why": "Saudi-Houthi war escalates into strikes on the Riyadh skyline",
+      "eventKey": "houthi-attack-kingdom-tower-riyadh",
+      "alsoCovered": [
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "46462629",
+        "section": "cleantech",
+        "title": "REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions",
+        "publishedAt": "2026-12-09T00:30:01.000Z",
+        "snippet": "Solar and storage made up 76 percent of 2026 grid capacity additions, and the report links recent permitting reform to faster deployment and lower prices.",
+        "brief": "The U.S. passed 300 GW dc of cumulative solar capacity in Q3 2026, according to a SEIA and Wood Mackenzie report, with solar and storage supplying 76% of new grid capacity in the first three quarters. The industry added 10.4 GW dc in the quarter, and forecasts now project solar capacity doubling over the next five years. Texas leads as the fastest-growing market, though residential installations hit a six-year low and permitting delays remain a constraint.",
+        "basis": "article",
+        "why": "Solar plus storage hit 76% of US capacity additions",
+        "eventKey": "us-solar-300gw-q3-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "ff98c00d",
+        "section": "cleantech",
+        "title": "Duke Energy set to build battery bigger than its entire storage fleet",
+        "lang": "en",
+        "source": "Canary Media",
+        "url": "https://canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
+        "publishedAt": "2026-12-09T08:30:00.000Z",
+        "snippet": "Duke Energy's planned battery would exceed its existing storage fleet, while storage growth concentrates in California and Texas wholesale markets.",
+        "brief": "Duke Energy has plans for a battery project larger than its entire current storage fleet, according to coverage by Canary Media. The report notes that grid batteries are growing faster than even their strongest supporters expected, but that growth has been uneven. California and Texas host most U.S. batteries and capture the benefits of wholesale markets, while monopoly utilities elsewhere have lagged behind.",
+        "basis": "summaries",
+        "why": "Southeast utility scaling storage beyond CAISO and ERCOT",
+        "eventKey": "duke-energy-large-battery-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "1b56d2d6",
+        "section": "cleantech",
+        "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns",
+        "lang": "en",
+        "source": "Inside Climate News",
+        "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills",
+        "publishedAt": "2026-12-09T01:12:45.000Z",
+        "snippet": "Maryland's consumer advocate estimates residential bills could rise $10 to $20 monthly from June 2029, based on PJM auction assumptions about data center demand.",
+        "brief": "Maryland's Office of People's Counsel, the state's consumer advocate, warns that residential customers could pay an extra $10 to $20 per month starting June 2029 due to data center demand. The estimate comes from figures used in a seven-day auction run by the regional grid operator PJM Interconnection. The warning matters because it signals how grid capacity purchases may pass data center costs on to household bills.",
+        "basis": "summaries",
+        "why": "Quantifies data-centre load cost to households: $10-20 monthly",
+        "eventKey": "pjm-auction-data-center-bills-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "c8a6dd59",
+        "section": "cleantech",
+        "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809",
+        "publishedAt": "2026-12-09T14:57:14.000Z",
+        "snippet": "A settlement would end a $494M nuclear surcharge, with South Carolina regulators due to vote by end of January.",
+        "brief": "NextEra and Dominion have reached a settlement with South Carolina stakeholders over their $66.8 billion merger. The deal's central element is ending a $494 million nuclear surcharge currently appearing on customer bills. South Carolina regulators are expected to vote on the merger by the end of January, making that vote the next key step.",
+        "basis": "summaries",
+        "why": "$66.8B utility megadeal nears approval; nuclear surcharge ends",
+        "eventKey": "nextera-dominion-merger-sc-settlement",
+        "alsoCovered": []
+      },
+      {
+        "id": "f519c9dc",
+        "section": "cleantech",
+        "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
+        "lang": "en",
+        "source": "Energy-Storage.news",
+        "url": "https://energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders",
+        "publishedAt": "2026-12-10T03:49:02.000Z",
+        "snippet": "New South Wales selected record wind and solar capacity alongside 12.3GWh of long-duration storage in its latest tenders.",
+        "brief": "New South Wales has chosen a large batch of wind, solar and long-duration battery projects in its latest state tenders, which regulators describe as record-setting. The headline figures are 7.1GW of renewable generation and 12.3GWh of storage capacity. The selections matter because they determine which projects receive state support, helping shape the grid build-out the state needs as coal plants retire.",
+        "basis": "summaries",
+        "why": "12.3GWh long-duration storage procurement sets a market benchmark",
+        "eventKey": "nsw-record-tenders-renewables-storage-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "3a8af03c",
+        "section": "cleantech",
+        "title": "Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul",
+        "lang": "en",
+        "source": "Energy-Storage.news",
+        "url": "https://energy-storage.news/germany-leag-sungrow-agree-4gwh-project-tsos-complete-first-grid-connection-overhaul",
+        "publishedAt": "2026-12-09T10:41:33.000Z",
+        "snippet": "LEAG and Sungrow agreed on a 1 GW/4 GWh battery project in Germany, as TSOs introduced new grid connections under a revised maturity assessment.",
+        "brief": "Power company LEAG has signed an agreement with Sungrow, a maker of inverters and battery storage systems, for a 1 gigawatt, 4 gigawatt-hour battery project in Germany. The deal comes shortly after the country's transmission system operators revised how they assess and allocate grid connection capacity. The timing suggests the new assessment approach is already moving large storage projects forward.",
+        "basis": "summaries",
+        "why": "Coal major pivots to 4GWh batteries with Chinese supplier",
+        "eventKey": "leag-sungrow-4gwh-germany",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "ace0a088",
+        "section": "ai",
+        "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+        "publishedAt": "2026-12-09T20:08:15.000Z",
+        "snippet": "Anthropic briefed technologists on a discovery that has upended digital security, prompting a race among firms to protect software systems.",
+        "brief": "Anthropic recently gathered a small group of technologists at its headquarters to present a discovery that has disrupted digital security. The source provides no further detail about what the discovery was, its scale, or how companies and institutions are responding. Because the summary is this thin, the wider race to protect the internet described in the headline cannot be confirmed from this text alone.",
+        "basis": "summaries",
+        "why": "Backstory on the security flaw behind Claude cyber restrictions",
+        "eventKey": "anthropic-discovery-internet-security",
+        "alsoCovered": []
+      },
+      {
+        "id": "8a1cc798",
+        "section": "ai",
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "lang": "en",
+        "source": "aisi.gov.uk",
+        "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "publishedAt": "2026-12-09T18:24:12.000Z",
+        "snippet": "The UK AI Security Institute reports Moonshot's Kimi model matches Anthropic's Claude Mythos 5 on new cyber range tests, a notable open-weight capability result.",
+        "brief": "The UK AI Security Institute tested Moonshot AI's open weight model Kimi K3.1 Pro against Anthropic's closed Claude Mythos 5 on new cyber ranges, finding comparable performance. Kimi completed the Doing Life range end-to-end in 3 of 10 attempts, versus 2 of 10 for Mythos 5, and neither model solved the harder Zero Energy range. The findings suggest frontier offensive capability from June 2026 is now openly available, roughly four and a half months after its release, though the ranges are simpler than real networks.",
+        "basis": "article",
+        "why": "Open-weight model now matches frontier on offensive cyber tasks",
+        "eventKey": "kimi-k3-cyber-ranges-aisi",
+        "alsoCovered": []
+      },
+      {
+        "id": "3977588c",
+        "section": "ai",
+        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+        "publishedAt": "2026-12-09T20:53:13.000Z",
+        "snippet": "Hawley's bill would pause data-centre construction, signalling growing bipartisan political resistance to the power and compute build-out.",
+        "brief": "Senator Josh Hawley, a Missouri Republican, has introduced the Moratorium on AI Data Centers Act, which would pause data center construction, including upgrades to existing facilities, for one year unless operators meet five conditions. Those conditions include covering all utility costs, disclosing financial incentives, allowing community input, avoiding non-disclosure agreements, and paying 150% of market value for land taken by eminent domain. Hawley's office says he is the first Republican senator to call for such a moratorium, and it follows polling showing only 1 in 9 Americans back local data…",
+        "basis": "article",
+        "why": "Data-centre opposition turns bipartisan, threatening compute and power build-out",
+        "eventKey": "hawley-data-center-moratorium-bill",
+        "alsoCovered": []
+      },
+      {
+        "id": "7458657c",
+        "section": "ai",
+        "title": "Nvidia just issued a slew of new warnings about problems with its business",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+        "publishedAt": "2026-12-10T00:38:14.000Z",
+        "snippet": "Nvidia's 10-Q flags export compliance, China sales and neocloud customer risks as material concerns for its business.",
+        "brief": "Nvidia filed its delayed quarterly 10-Q with the SEC, listing 11 risk factors compared with three the previous quarter, and the tone shifted from potential problems to existing ones. Key items include an internal financial controls warning that says the controls should no longer be relied upon, export compliance review of Taiwan sales with possible material fines, and a $1.8 billion charge on non-marketable securities. The company also faces multiple securities class action lawsuits and an investigation into security clearance obligations.",
+        "basis": "article",
+        "why": "Export and neocloud risks flagged in filings signal compute supply fragility",
+        "eventKey": "nvidia-10q-risk-warnings-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "3a33a8a4",
+        "section": "ai",
+        "title": "AI’s Jevons paradox may be losing steam",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+        "publishedAt": "2026-12-09T20:04:30.000Z",
+        "snippet": "Citadel and Ramp research suggests that efficiency gains are not fully driving higher AI usage, undermining the case for infrastructure spending.",
+        "brief": "New research from Citadel Securities and Ramp suggests the idea that cheaper AI will drive enough extra demand to offset falling prices is showing cracks. Overall token spending has stayed flat since late July even as consumption jumped 89%, because providers cut the average price per token by 47%. Enterprise AI spending also slows sharply as firms mature, and many businesses now use multiple providers, which keeps pressure on revenue.",
+        "basis": "article",
+        "why": "Data challenges the demand thesis behind AI infrastructure spending",
+        "eventKey": "ai-jevons-paradox-citadel-ramp",
+        "alsoCovered": []
+      },
+      {
+        "id": "b5ec4abe",
+        "section": "ai",
+        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "publishedAt": "2026-12-09T23:19:04.000Z",
+        "snippet": "OpenAI reports that protected accounts sent 43 percent fewer messages flagged as posing a risk of harm to others during testing.",
+        "brief": "OpenAI has added safeguards to ChatGPT that step in when conversations show persistent, concerning interest in violence. The measures include automated in-chat warnings, ending the exchange, and pausing account access, and the company says accounts with these protections sent 43 percent fewer messages flagged as posing a potential risk of harm to others during testing. The announcement follows lawsuits over the Tumbler Ridge mass shooting in Canada, where families allege OpenAI failed to refer the suspect's account to police.",
+        "basis": "article",
+        "why": "Concrete safety intervention metrics: 43% fewer harmful-risk messages",
+        "eventKey": "openai-chatgpt-violence-safeguards-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "5046211a",
+        "section": "world",
+        "title": "Ukraine, US and Europe weigh peace talks with Russia",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+        "publishedAt": "2026-12-10T02:05:53.000Z",
+        "snippet": "Kushner says the talks still face significant obstacles, with no settlement yet in sight.",
+        "brief": "US envoy Jared Kushner has cautioned that attempts to bring the conflict between Russia and Ukraine to a close are running into serious obstacles. The feed summary offers no details on the specific sticking points, proposed terms, or timeline for talks. Readers should look to the full Al Jazeera report for how Ukraine, the United States and Europe are approaching negotiations.",
+        "basis": "summaries",
+        "why": "Kushner admits major obstacles; Europe prepares for continued war",
+        "eventKey": "ukraine-russia-peace-talks-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "0241a557",
+        "section": "world",
+        "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+        "publishedAt": "2026-12-10T03:04:29.000Z",
+        "snippet": "Justices appeared doubtful that migrants got adequate notice before being sent to third countries, signaling possible limits on the policy.",
+        "brief": "Several Supreme Court justices voiced doubts about whether migrants received adequate notice before the Trump administration deported them to countries other than their own. The concern centers on procedural fairness in the third-country removal process rather than a final ruling. The source offers no vote count or specific number, so the case's outcome remains unsettled and worth watching as arguments continue.",
+        "basis": "summaries",
+        "why": "Court may curb deportations to third countries, including Mexico",
+        "eventKey": "scotus-third-country-deportations-argument",
+        "alsoCovered": []
+      },
+      {
+        "id": "36fe46ca",
+        "section": "world",
+        "title": "S&P warns on Mexico's debt level but keeps its credit rating",
+        "originalTitle": "La calificadora S&P alerta sobre el nivel de deuda de México, pero mantiene la nota crediticia",
+        "lang": "es",
+        "source": "Expansión",
+        "url": "https://expansion.mx/economia/2026/12/09/sp-calificacion-mexico-perspectiva-negativa-deuda",
+        "publishedAt": "2026-12-10T01:07:45.000Z",
+        "snippet": "S&P expects Mexico's net debt to rise from about 48% to nearly 55% of GDP by 2029, while assuming the government covers Pemex maturities through that year.",
+        "brief": "S&P Global kept Mexico's sovereign rating at BBB for foreign-currency debt and BBB+ for local-currency debt, both still investment grade, but set a negative outlook covering the next two years. The agency expects the deficit to narrow only slightly to 4.7% of GDP in 2026 and projects net government debt rising from 48% of GDP in 2025 to about 55% by 2029. A downgrade could follow if deficit cuts stall or trade relations with the United States deteriorate.",
+        "basis": "article",
+        "why": "Pemex bailouts push Mexico's debt toward 55% of GDP",
+        "eventKey": "sp-mexico-debt-outlook-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "abb93101",
+        "section": "world",
+        "title": "Sheinbaum: \"The Armed Forces must leave public security tasks in 2028\"",
+        "originalTitle": "Sheinbaum: “Las Fuerzas Armadas deben dejar las tareas de seguridad pública en 2028”",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/mexico/2026-12-09/sheinbaum-las-fuerzas-armadas-deben-dejar-las-tareas-de-seguridad-publica-en-2028.html",
+        "publishedAt": "2026-12-09T22:23:03.000Z",
+        "snippet": "Sheinbaum pledged the army would leave public security by 2028 and promised further crime reductions by 2027.",
+        "brief": "Mexican President Claudia Sheinbaum said the Armed Forces should stop handling public security tasks by 2028, keeping only internal and national security roles. She argued that the National Guard and state police must be strengthened and better valued. She tied the push to a reported 51% drop in daily intentional homicides since September 2025, with the rate falling from 86.9 to 42.2 per day.",
+        "basis": "article",
+        "why": "Deadline set to demilitarise Mexican policing, a key security question",
+        "eventKey": "sheinbaum-armed-forces-security-2028",
+        "alsoCovered": []
+      },
+      {
+        "id": "bf23dcc2",
+        "section": "world",
+        "title": "House Passes Bill Limiting Stock Trades Across the Government",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
+        "publishedAt": "2026-12-10T01:22:59.000Z",
+        "snippet": "The measure applies to Congress, the president and Supreme Court justices and drew broad bipartisan support.",
+        "brief": "The House has approved a bill that would restrict stock trading by members of Congress, the president, and Supreme Court justices. Lawmakers would be barred from buying stocks, and the rules would also cover the vice president. The measure has drawn broad support as a response to public anger over corruption, though the feed summaries do not say when it could become law.",
+        "basis": "summaries",
+        "why": "Bipartisan ban covers president and justices; Senate fate next",
+        "eventKey": "house-stock-trading-ban-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "NPR",
+            "url": "https://npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
+          }
+        ]
+      },
+      {
+        "id": "2f46b76e",
+        "section": "world",
+        "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+        "publishedAt": "2026-12-10T02:11:31.000Z",
+        "snippet": "Attacks using AI caused spikes in fraudulent claims, forcing at least seven states to take unemployment portals offline.",
+        "brief": "Artificial intelligence-driven attacks have hit unemployment systems in at least 17 US states over six days, according to the Washington Post and Associated Press, and at least seven states took their websites offline. Officials reported spikes in claims filed under deceased people's names and unusual changes to claimants' email and banking details, though it is unclear that every outage was linked to attacks. The US Labor Department was briefed on the situation, and an industry executive warned that state revenue departments could be next.",
+        "basis": "article",
+        "why": "AI-driven fraud already knocking state benefit systems offline",
+        "eventKey": "ai-attacks-us-unemployment-systems-dec-2026",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2882,
+      "fresh": 361,
+      "classified": 361,
+      "kept": 270,
+      "stories": 253,
+      "candidates": 48,
+      "picked": 23,
+      "briefs": 23
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 156630,
+      "outputTokens": 45511,
+      "costUsd": 0.109
+    },
+    "notes": []
+  }
+}
