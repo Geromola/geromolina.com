@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T06:24:52.141Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "236f1750",
+      "section": "world",
+      "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+      "publishedAt": "2026-12-10T23:36:17.000Z",
+      "snippet": "Eisenkot, a center-right opposition leader, formed an unwieldy coalition to end Netanyahu's far-right government's term.",
+      "brief": "Gadi Eisenkot, a center-right opposition leader and former military chief, has become Israel's prime minister by assembling a coalition that ended Benjamin Netanyahu's far-right government. Coverage describes it as the most diverse coalition in Israel's history, and Eisenkot has pledged to close what he calls a chapter of rupture and division. The unwieldy alliance spans very different political camps, so its ability to hold together will determine whether the change lasts.",
+      "basis": "summaries",
+      "why": "Netanyahu era ends; fragile minority coalition could reshape Gaza and Palestinian policy",
+      "eventKey": "eisenkot-israel-pm-netanyahu-ouster-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cw1mdyp0z55po"
+        }
+      ]
+    },
+    {
+      "id": "be6ce6bc",
+      "section": "world",
+      "title": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "publishedAt": "2026-12-10T22:02:47.000Z",
+      "snippet": "Inflation stayed high at 3.7% in November, and a financing halt at an Nscale site for Anthropic fed AI spending worries.",
+      "brief": "US stocks fell sharply on Thursday, with the S&P down 2.9% and the Dow dropping over 1,500 points, as investors reacted to weak datacenter financing news and inflation that stayed high. Consumer prices rose 3.7% annually in November, though they fell 0.1% month on month as energy costs eased. The Fed had just raised rates for a second time this year and signaled more hikes could come, which pushed the 30-year mortgage rate to 7.21%.",
+      "basis": "article",
+      "why": "3.7% inflation plus AI-spending doubts raise odds of more Fed hikes",
+      "eventKey": "us-stocks-fall-ai-overspending-inflation",
+      "alsoCovered": []
+    },
+    {
+      "id": "6e5831be",
+      "section": "world",
+      "title": "US House passes fourth war powers resolution in effort to end Iran war",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+      "publishedAt": "2026-12-10T23:43:53.000Z",
+      "snippet": "The 213-208 vote with four Republicans backing it is largely symbolic, but it signals eroding congressional support for the war weeks before Democrats take control.",
+      "brief": "The House voted 213-208 on Thursday to pass a war powers resolution from Republican Thomas Massie, aiming to force Donald Trump to end the Iran war. Support came from all Democrats and four Republicans, marking the fourth such approval this year. Because the president has ignored earlier measures, including one that passed the Senate, the vote is likely to be symbolic.",
+      "basis": "article",
+      "why": "213-208 vote shows eroding support before Democrats take the House",
+      "eventKey": "house-iran-war-powers-resolution-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "4c458609",
+      "section": "world",
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cxvg2mq375leo",
+      "publishedAt": "2026-12-10T13:44:50.000Z",
+      "snippet": "Putin's annual phone-in signals no intention to end the war in Ukraine, a sharp obstacle to any near-term peace talks.",
+      "brief": "Putin told Russians during his marathon annual phone-in that the pace of the war is accelerating and that conquest of the eastern Donbas is inevitable. He claimed Ukraine's control of Donetsk fell from 18% to 8% this year, while independent estimates say Ukraine still holds about 20% of the region and Russia's advance has been much slower. Putin also said Zaporizhzhia would be conquered and that the war would continue until victory, signalling no near end despite recent US peace efforts.",
+      "basis": "article",
+      "why": "Putin rules out compromise, undercutting the US–Europe peace talks push",
+      "eventKey": "putin-annual-phone-in-ukraine-war-dec-2026",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "b58c2c01",
+        "section": "cleantech",
+        "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+        "publishedAt": "2026-12-10T18:59:41.000Z",
+        "snippet": "EDF's commitment to six reactors, starting operation from 2038, marks the largest French nuclear build-out in decades and a major step in Europe's nuclear revival.",
+        "brief": "EDF has committed to the first phase of France's nuclear expansion, investing in six new reactors that are due to start operating from 2038, at a cost the government puts near €100bn. Work is already under way at Penly and Gravelines, with Bugey set as the third site. EDF will receive guaranteed revenues of €100 per megawatt hour over 40 years, and the EU has approved the state funding plan.",
+        "basis": "article",
+        "why": "Six EPR2 reactors, €100bn: benchmark for large-scale nuclear costs",
+        "eventKey": "edf-six-nuclear-reactors-100bn",
+        "alsoCovered": []
+      },
+      {
+        "id": "c255c6cd",
+        "section": "cleantech",
+        "title": "Global energy storage cost reductions slow sharply in 2026 as lithium-ion prices rise: BNEF",
+        "lang": "en",
+        "source": "Energy-Storage.news",
+        "url": "https://energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef",
+        "publishedAt": "2026-12-10T06:03:27.000Z",
+        "snippet": "Turnkey battery storage system prices fell only 9% in 2026 as lithium-ion cell prices rose, according to BNEF.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Storage system prices fell just 9% as cell costs rose",
+        "eventKey": "bnef-storage-cost-slowdown-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "62d78388",
+        "section": "cleantech",
+        "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027",
+        "publishedAt": "2026-12-10T16:15:00.000Z",
+        "snippet": "Rystad projects that data centers will account for two-thirds of new US power demand while battery penetration reshapes price patterns.",
+        "brief": "Rystad Energy projects 2027 as a year of strong gains for renewables, batteries and data center power demand. Solar installations are forecast to rise about 4% to 462 GW, while battery additions reach 159 GW and pass onshore wind as the quickest-expanding technology. The firm also expects price patterns to shift, with the sharpest spikes moving into winter as storage grows.",
+        "basis": "article",
+        "why": "159 GW storage forecast; data centres drive two-thirds of US demand",
+        "eventKey": "rystad-2027-battery-solar-forecast",
+        "alsoCovered": []
+      },
+      {
+        "id": "b777e07d",
+        "section": "cleantech",
+        "title": "What to Expect, From Good to Dreadful, Under the New Permitting Law",
+        "lang": "en",
+        "source": "Inside Climate News",
+        "url": "https://insideclimatenews.org/news/10122026/inside-clean-energy-bipartisan-american-affordability-and-jobs-act",
+        "publishedAt": "2026-12-10T14:00:00.000Z",
+        "snippet": "Federal permitting reform is now law, with fast provisions taking effect immediately and others needing years to matter.",
+        "brief": "A federal permitting reform bill is now law, and officials are beginning to put it into practice. The government has already invoked it in a legal dispute over a Washington golf course, signaling fast effects in some areas. Other provisions, however, may take years before producing noticeable results.",
+        "basis": "summaries",
+        "why": "Which permitting provisions speed projects now versus years out",
+        "eventKey": "us-permitting-reform-law-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "eb73c1bd",
+        "section": "cleantech",
+        "title": "New BAAJA Law Requires Entergy and Louisiana PSC to Start Over on Meta Gas Expansion Proposal",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/10/new-baaja-law-requires-entergy-and-louisiana-psc-to-start-over-on-meta-gas-expansion-proposal",
+        "publishedAt": "2026-12-10T23:24:24.000Z",
+        "snippet": "A new Louisiana law requires the PSC to reopen the record on Entergy's plan for seven gas plants serving Meta data centers.",
+        "brief": "The Sierra Club has asked Louisiana's Public Service Commission to reopen the record on Entergy's proposal for seven new gas plants serving Meta's Hyperion data center in Richland Parish. The group cites a new federal law, the Bipartisan American Affordability and Jobs Act of 2026, whose Section 229 bars passing data center costs to other customers. The Sierra Club argues the current plan, which may charge some costs to regular ratepayers, cannot lawfully be approved as it stands.",
+        "basis": "article",
+        "why": "Seven gas plants for Meta reopened: data-centre load meets regulation",
+        "eventKey": "louisiana-baaja-entergy-meta-gas-plants",
+        "alsoCovered": []
+      },
+      {
+        "id": "b7e788ee",
+        "section": "cleantech",
+        "title": "Energy’s copper crunch is here",
+        "lang": "en",
+        "source": "Latitude Media",
+        "url": "https://latitudemedia.com/news/energys-copper-crunch-is-here",
+        "publishedAt": "2026-12-10T21:14:35.000Z",
+        "snippet": "Clean energy and AI data centres are competing for copper, and startups are developing substitutes to ease the supply squeeze.",
+        "brief": "Copper shortages are now showing up across energy and industry, according to Latitude Media, which points to rising demand from data centers and clean power. The IEA's current outlook projects a copper shortfall of about one quarter by 2035, smaller than last year's estimate thanks to new mines in Congo and Zambia. The U.S. Project Vault stockpile offers a cushion, but analysts say it cannot close the long-term gap alone.",
+        "basis": "article",
+        "why": "Copper scarcity squeezes both grid build-out and data centres",
+        "eventKey": "copper-crunch-energy-ai-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "437765fd",
+        "section": "ai",
+        "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+        "publishedAt": "2026-12-10T15:14:45.000Z",
+        "snippet": "Nscale paused construction on a large West Virginia cluster meant for Anthropic, raising doubts about financing for AI datacentre buildout.",
+        "brief": "London-based AI datacentre firm Nscale has paused construction at its West Virginia site, which was meant to serve Anthropic and was planned to draw up to $45bn of spending. The company says work will resume once project financing closes, expected in the first quarter of 2027. The pause adds to worries about funding for the wider AI buildout, as Nscale's finances have come under strain and a second $1bn Nvidia loan has not materialised.",
+        "basis": "article",
+        "why": "Anthropic compute build stalls on financing, a signal for AI capex",
+        "eventKey": "nscale-anthropic-west-virginia-pause",
+        "alsoCovered": [
+          {
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites"
+          }
+        ]
+      },
+      {
+        "id": "00921218",
+        "section": "ai",
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "publishedAt": "2026-12-10T21:28:16.000Z",
+        "snippet": "Nvidia would keep ownership of systems leased to regional cloud providers, a compliance change aimed at blocking diverted chips.",
+        "brief": "Nvidia plans to keep title to the complete computer systems it sells to regional cloud firms, a shift Jensen Huang outlined in prepared testimony for a closed-door House Intelligence Committee hearing. The model aims to curb diverted chips by tracking each machine's location through physical inspections and Fleet Intelligence, and by requiring cloud operators to name end users and secure any needed Commerce Department licenses. Huang said Vera Rubin chips will go only to providers operating under this framework, starting immediately.",
+        "basis": "article",
+        "why": "Nvidia keeping ownership of leased systems changes how clouds buy GPUs",
+        "eventKey": "nvidia-retain-ownership-cloud-smuggling-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion"
+          }
+        ]
+      },
+      {
+        "id": "8c137d89",
+        "section": "ai",
+        "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+        "lang": "en",
+        "source": "NPR",
+        "url": "https://npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+        "publishedAt": "2026-12-10T20:19:00.000Z",
+        "snippet": "Committee members said Huang's testimony left them with more questions about Nvidia's security and compliance practices.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Congress unconvinced; tighter export controls on chips likely next",
+        "eventKey": "nvidia-huang-espionage-hearing-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "The Guardian",
+            "url": "https://theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+          }
+        ]
+      },
+      {
+        "id": "6342aa7f",
+        "section": "ai",
+        "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
+        "publishedAt": "2026-12-11T04:18:58.000Z",
+        "snippet": "",
+        "brief": "Anthropic, the company behind the Claude AI models, says the chance of catastrophic risks from its systems has increased since its previous assessment in August. The company points to two areas of concern: AI models whose goals drift away from what their developers intend, and the growing use of AI to automate the development of more AI. The feed summary does not give specific figures or describe any concrete next steps, so the scale of the increase remains unclear.",
+        "basis": "summaries",
+        "why": "Frontier lab's own risk assessment worsening shapes safety regulation debate",
+        "eventKey": "anthropic-catastrophic-risk-assessment-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "e519b26a",
+        "section": "ai",
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "lang": "en",
+        "source": "deepmind.google",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+        "publishedAt": "2026-12-10T14:04:16.000Z",
+        "snippet": "DeepMind's AlphaFold Kinome maps kinase signalling networks, a research result with practical implications for drug discovery.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "AlphaFold extends from structures to signalling networks for drug discovery",
+        "eventKey": "deepmind-alphafold-kinome",
+        "alsoCovered": []
+      },
+      {
+        "id": "f10b55cc",
+        "section": "ai",
+        "title": "Reconstructing molecular structures with AI",
+        "lang": "en",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+        "publishedAt": "2026-12-10T08:00:00.000Z",
+        "snippet": "",
+        "brief": "OpenAI introduced CryoAnalysisBench, a 100-task benchmark testing whether its GPT-6.2 Astra model can handle cryo-electron microscopy analysis, which turns microscope data into atomic structures. Astra's corrected half-map resolutions on three standard specimens came within 0.1 Å of deposited structures, reaching 1.50 Å for apoferritin. The work matters because the analysis can take weeks, and the company says it achieved this without specialized software like RELION or Coot.",
+        "basis": "article",
+        "why": "AI for molecular structure reconstruction, relevant to materials science work",
+        "eventKey": "openai-cryoanalysisbench-molecular-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "1085fa60",
+        "section": "world",
+        "title": "The exchange rate breaks the 20 Mexican pesos per dollar barrier for the first time in 19 months",
+        "originalTitle": "El tipo de cambio rompe la barrera de los 20 pesos mexicanos por dólar por primera vez en 19 meses",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/mexico/2026-12-10/el-tipo-de-cambio-rompe-la-barrera-de-los-20-pesos-mexicanos-por-dolar-por-primera-vez-en-19-meses.html",
+        "publishedAt": "2026-12-10T19:43:00.000Z",
+        "snippet": "The peso fell past 20 per dollar a day after US interest rates rose, the weakest level in about 19 months.",
+        "brief": "The Mexican peso weakened past the psychological threshold of 20 pesos per dollar on Thursday, reaching 20.01 at its peak, a level not seen since April 2025. The move followed a quarter-point US Federal Reserve rate increase, which narrowed the interest rate gap between Mexico and the United States to a record low of about 200 basis points. Analysts expect continued depreciation, and attention now turns to the Banco de Mexico's mid-month decision, which could signal whether it will cut rates further.",
+        "basis": "article",
+        "why": "Weaker peso after Fed hike hits Mexican imports and debt costs",
+        "eventKey": "peso-breaks-20-per-dollar-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "Mexico News Daily",
+            "url": "https://mexiconewsdaily.com/business/peso-20-dollar-first-time-since-april-2025"
+          },
+          {
+            "source": "Expansión",
+            "url": "https://expansion.mx/mercados/2026/12/10/dolar-20-pesos-hoy-10-diciembre-2026-por-que-sube"
+          }
+        ]
+      },
+      {
+        "id": "d3409910",
+        "section": "world",
+        "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "snippet": "Energy shortages after nine months of war with the US are now forcing school and university closures in Tehran.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Nine months in, Iran's energy shortages now close schools",
+        "eventKey": "iran-war-energy-shortages-tehran-schools",
+        "alsoCovered": []
+      },
+      {
+        "id": "20e5f273",
+        "section": "world",
+        "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+        "publishedAt": "2026-12-10T20:40:48.000Z",
+        "snippet": "Putin used his annual press conference to threaten European allies of Ukraine, highlighting nuclear signalling amid rising escalation risk.",
+        "brief": "Russian President Vladimir Putin used his annual news conference to launch a harsh attack on Ukraine's European allies. The source summary does not give details of his nuclear remarks or specific warnings about a wider war, so the full picture is not available from this text alone. Readers wanting specifics would need the complete article.",
+        "basis": "summaries",
+        "why": "Explicit nuclear threats to Europe raise escalation risk for NATO",
+        "eventKey": "putin-annual-presser-europe-nuclear-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "7546aa57",
+        "section": "world",
+        "title": "Will the US government shut down? Here’s what to know",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss",
+        "publishedAt": "2026-12-11T04:26:04.000Z",
+        "snippet": "Congressional leaders are working to pass funding before Friday's deadline to avert a federal government shutdown.",
+        "brief": "Congressional leaders are working to prevent a federal government shutdown before a Friday deadline. The feed summary offers no details on the spending dispute, what funding is at stake, or which measures lawmakers are considering. Without more reporting, the specifics of what could happen if talks fail remain unclear.",
+        "basis": "summaries",
+        "why": "Friday deadline; a shutdown would freeze federal agencies and grants",
+        "eventKey": "us-government-shutdown-deadline-dec-2026",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2863,
+      "fresh": 343,
+      "classified": 343,
+      "kept": 237,
+      "stories": 217,
+      "candidates": 45,
+      "picked": 20,
+      "briefs": 16
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 155041,
+      "outputTokens": 43216,
+      "costUsd": 0.1039
+    },
+    "notes": []
+  }
+}
