@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-12T06:22:00.974Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "61c5ce51",
+      "section": "world",
+      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "publishedAt": "2026-12-11T21:05:26.000Z",
+      "snippet": "The holiday truce would be paired with a large prisoner exchange, and Zelensky said he backs the pause in fighting.",
+      "brief": "Washington and the Kremlin have agreed to a short pause in the fighting in Ukraine over the holidays, along with a sizable exchange of prisoners. Ukrainian president Volodymyr Zelensky has voiced backing for the halt. According to Spanish daily El País, the truce would run from December 31 to January 2, then again from January 6 to 8, with both Moscow and Kyiv confirming the arrangement.",
+      "basis": "summaries",
+      "why": "First agreed pause in years; watch whether truce survives and widens",
+      "eventKey": "trump-putin-holiday-ceasefire-ukraine-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "El País",
+          "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html"
+        }
+      ]
+    },
+    {
+      "id": "bf24d327",
+      "section": "world",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cwj0538ngd21o",
+      "publishedAt": "2026-12-12T03:54:14.000Z",
+      "snippet": "The Senate approved the House-passed spending bill, sending it to Trump and averting a federal government shutdown.",
+      "brief": "The Senate approved a spending package 82-14 just hours before a midnight deadline, which prevented a holiday shutdown. The bill keeps most federal departments funded through 19 March and covers veterans' affairs, military construction and the legislative branch through 30 September. Because the measure lacks limits on the Iran conflict, Democrats must still negotiate a longer funding deal once they take control of Congress in January.",
+      "basis": "article",
+      "why": "Shutdown averted; next fight comes when Democrats take Congress",
+      "eventKey": "senate-passes-funding-bill-shutdown-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "El País",
+          "url": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+        },
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+        },
+        {
+          "source": "El Universal",
+          "url": "https://eluniversal.com.mx/mundo/senado-evita-cierre-de-gobierno-de-eu-financia-la-administracion-trump-hasta-marzo"
+        }
+      ]
+    },
+    {
+      "id": "7e5c77a6",
+      "section": "world",
+      "title": "US weighs military operation in Cuba, The Atlantic reports; says political transition is being negotiated",
+      "originalTitle": "EU analiza operación militar en Cuba, dice The Atlantic; asegura que está negociando una transición política",
+      "lang": "es",
+      "source": "El Universal",
+      "url": "https://eluniversal.com.mx/mundo/eu-analiza-operacion-militar-en-cuba-dice-the-atlantic-asegura-que-esta-negociando-una-transicion-politica",
+      "publishedAt": "2026-12-12T04:28:25.000Z",
+      "snippet": "The Atlantic reports the White House is weighing a military operation to replace Cuba's leadership, with approval possibly coming this month, before the new Democratic-led Congress convenes.",
+      "brief": "The Trump administration is reportedly considering a military operation aimed at replacing Cuba's ruling leadership, according to an exclusive published by The Atlantic. The magazine cites six people familiar with the planning, and says the operation awaits approval from Secretary of State Marco Rubio and the president. Three sources told the outlet authorization could come as soon as this month, which would act before the incoming Democrat-controlled Congress takes office.",
+      "basis": "summaries",
+      "why": "Possible strike before new Congress convenes; regional fallout looms",
+      "eventKey": "us-military-option-cuba-leadership-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "9a7b53cd",
+      "section": "world",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cq4gnd3v81dro",
+      "publishedAt": "2026-12-12T01:25:30.000Z",
+      "snippet": "Police say the 19-year-old suspect was shot dead by an armed person and wore body armour bearing a swastika.",
+      "brief": "A young man in his teens opened fire outside a mosque in Milwaukee during Friday afternoon prayers, killing one worshipper and wounding another before an armed bystander shot him. Police described the assault as a targeted attack on the Muslim community, and the gunman had broadcast the shooting online. Officials said his writings showed neo-Nazi views and hostility toward Muslims, and security was raised at places of worship in several cities.",
+      "basis": "article",
+      "why": "Hate-motivated attack raises domestic extremism and security concerns",
+      "eventKey": "milwaukee-mosque-shooting-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "NPR",
+          "url": "https://npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+        },
+        {
+          "source": "El País",
+          "url": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html"
+        },
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/2026/12/11/us/live-stream-milwaukee-islamic-center-shooting.html"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "b4e07ebe",
+        "section": "cleantech",
+        "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057",
+        "publishedAt": "2026-12-11T14:07:04.000Z",
+        "snippet": "An ERCOT audit finds most planned Texas data centers lack signed end-use customers, suggesting speculative load that relies on grid power.",
+        "brief": "The Texas grid operator has released an audit of data center projects, and it describes a largely speculative buildout that will depend heavily on power supplied from the grid. The summary provided does not include the specific figures behind the headline, such as how many projects lack a contracted end-use customer. Readers wanting the exact numbers and context would need the full Utility Dive report.",
+        "basis": "summaries",
+        "why": "Speculative data-centre load inflates ERCOT forecasts and grid build",
+        "eventKey": "ercot-audit-texas-data-centers-no-contracts-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "a6ec949d",
+        "section": "cleantech",
+        "title": "CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets",
+        "lang": "en",
+        "source": "Energy-Storage.news",
+        "url": "https://energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets",
+        "publishedAt": "2026-12-11T06:50:34.000Z",
+        "snippet": "CATL's new Indonesian plant adds 6.9GWh of cell capacity serving both EV and grid storage markets.",
+        "brief": "CATL has formally opened a battery cell factory in Indonesia, with a 6.9 GWh capacity aimed at both electric vehicle and stationary storage customers. The inauguration was attended by President Prabowo Subianto, signaling strong government backing for the project. The plant strengthens Indonesia's push to build a domestic battery supply chain tied to its nickel resources.",
+        "basis": "summaries",
+        "why": "CATL near nickel source; dual EV/BESS lines shift supply chain",
+        "eventKey": "catl-indonesia-6-9gwh-cell-factory",
+        "alsoCovered": []
+      },
+      {
+        "id": "0c8c2062",
+        "section": "cleantech",
+        "title": "Virtual power plants may finally take off under new permitting law",
+        "lang": "en",
+        "source": "Canary Media",
+        "url": "https://canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
+        "publishedAt": "2026-12-11T08:30:00.000Z",
+        "snippet": "The new permitting law could open virtual power plants to wider use, an overlooked section that may matter more than the headline rules.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Overlooked permitting clause could unlock distributed storage revenue",
+        "eventKey": "virtual-power-plants-permitting-law",
+        "alsoCovered": []
+      },
+      {
+        "id": "a1fb8c01",
+        "section": "cleantech",
+        "title": "EU reforms electricity grid tariffs and connection rules",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules",
+        "publishedAt": "2026-12-11T12:00:00.000Z",
+        "snippet": "Ministers agreed to rework network charges and connection queues, with priority for projects ready to connect and smart meter targets across the bloc.",
+        "brief": "EU energy ministers agreed a common position on reforming electricity network tariffs, aiming to cut system costs and speed up electrification. Network charges make up about a quarter of European household power bills, and member states can set specific tariffs for energy-intensive users such as data centers. The text now goes to negotiation with the European Parliament before it can become law.",
+        "basis": "article",
+        "why": "Ready-to-connect priority reshapes EU interconnection queues",
+        "eventKey": "eu-grid-tariff-connection-reform-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "82d1abdf",
+        "section": "cleantech",
+        "title": "Fully electric cars just outsold ICE cars in China over 12 months",
+        "lang": "en",
+        "source": "Electrek",
+        "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months",
+        "publishedAt": "2026-12-11T22:48:30.000Z",
+        "snippet": "Over the past year fully electric cars outsold combustion, diesel and conventional hybrid cars combined in China, and they exceeded half of November sales.",
+        "brief": "Battery-only cars now make up 41% of new car registrations in China over the 12 months through November, narrowly beating the 40% share held by gas, diesel and conventional hybrids. The shift is happening even as overall car sales fell 22% this year and the government halved its purchase tax exemption. Ember estimates the electric cars and plug-in hybrids on the road are cutting oil use by roughly 319 million barrels annually.",
+        "basis": "article",
+        "why": "BEVs outselling everything else reshapes global battery demand",
+        "eventKey": "china-ev-sales-exceed-ice-12-months-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "dd94f9c7",
+        "section": "cleantech",
+        "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
+        "lang": "en",
+        "source": "Energy-Storage.news",
+        "url": "https://energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan",
+        "publishedAt": "2026-12-11T10:46:18.000Z",
+        "snippet": "NYPA's draft 2027-28 plan targets 2.8 GW of new battery storage and is open for public consultation.",
+        "brief": "The New York Power Authority has released a draft of its 2027-28 Renewables Strategic Plan and opened it for public consultation. The source summary does not give the battery storage target or other figures from the plan, so the 2.8GW detail in the headline cannot be confirmed here. Readers wanting specifics would need the full draft or the outlet's complete report.",
+        "basis": "summaries",
+        "why": "2.8 GW public storage pipeline in a key US market",
+        "eventKey": "nypa-2-8gw-battery-storage-draft-plan-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "a8879b3b",
+        "section": "ai",
+        "title": "Introducing GPT‑6.3 Astra",
+        "lang": "en",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "publishedAt": "2026-12-11T19:00:00.000Z",
+        "snippet": "OpenAI's official announcement of its new flagship model, positioned for the hardest professional tasks.",
+        "brief": "OpenAI has launched GPT-6.3 Astra, its new flagship model aimed at demanding work. On the Terminal-Bench 4.1 test it beat rival models Gemini 4 Neon and Claude Fable 5.2 while costing about a tenth as much per task. It is rolling out now in ChatGPT, Codex, and the API, with API pricing held at the previous level.",
+        "basis": "article",
+        "why": "New OpenAI flagship to test in your agent pipelines",
+        "eventKey": "openai-gpt-6-3-astra-release",
+        "alsoCovered": [
+          {
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra"
+          },
+          {
+            "source": "The Verge",
+            "url": "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          }
+        ]
+      },
+      {
+        "id": "7a98fcee",
+        "section": "ai",
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "lang": "en",
+        "source": "artificialanalysis.ai",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "publishedAt": "2026-12-11T21:12:51.000Z",
+        "snippet": "Independent benchmarking puts GPT-6.3 Astra just behind Claude Fable 5.2 on intelligence while costing roughly a quarter as much per task.",
+        "brief": "OpenAI's GPT-6.3 Astra now ranks second on the Artificial Analysis Intelligence Index, scoring 64 at max effort, one point behind Claude Fable 5.2 at 65. It costs $6.13 per Intelligence Index task versus $26.54 for Claude Fable 5.2, roughly four times cheaper. Its AA-Omniscience hallucination rate rose five points to 64%, so it guesses more often and gets more of those guesses wrong.",
+        "basis": "article",
+        "why": "Near-frontier quality at quarter cost changes model selection math",
+        "eventKey": "gpt-6-3-astra-benchmark-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "d06401b0",
+        "section": "ai",
+        "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+        "publishedAt": "2026-12-12T02:18:53.000Z",
+        "snippet": "A Republican-written provision lets the White House shape copyright regulation as AI raises new intellectual property questions.",
+        "brief": "A Republican-written provision in Congress would give the White House more power to shape intellectual property rules as artificial intelligence grows. Democrats have expressed worries about the change, which concerns how copyright policy is set in the age of A.I. The source text is a brief feed summary and does not give further details such as vote counts or specific mechanisms.",
+        "basis": "summaries",
+        "why": "White House control over copyright shapes training-data rules",
+        "eventKey": "congress-copyright-office-trump-ai-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "4071e0f8",
+        "section": "ai",
+        "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "publishedAt": "2026-12-11T13:00:00.000Z",
+        "snippet": "Warren, incoming Senate Banking chair, wants executives held criminally liable for harms caused by their AI models.",
+        "brief": "Sen. Elizabeth Warren, set to chair the Senate Banking Committee when Democrats take the majority on January 3, says she wants a new AI regulator, safety approvals before model releases, and a ban on self-improving models. She has said executives should face civil and criminal liability, even jail time, for harms their AI causes. She is also pressing an investigation into Nvidia CEO Jensen Huang, accusing him of inconsistent testimony, though the Justice Department has not signaled it will act on any criminal referral.",
+        "basis": "article",
+        "why": "Criminal liability push signals tougher Senate oversight next year",
+        "eventKey": "warren-ai-accountability-push-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "ce6d7256",
+        "section": "ai",
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "lang": "en",
+        "source": "arxiv.org",
+        "url": "https://arxiv.org/abs/2509.24372",
+        "publishedAt": "2026-12-11T17:12:56.000Z",
+        "snippet": "A paper proposes evolution strategies as a scalable alternative to reinforcement learning for fine-tuning large language models.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Gradient-free fine-tuning alternative worth trying on small models",
+        "eventKey": "evolution-strategies-llm-finetuning-paper-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "ed41781a",
+        "section": "ai",
+        "title": "Alejandro Franco, the Mexican preparing the first chip factory on national territory",
+        "originalTitle": "Alejandro Franco, el mexicano que alista la primera fábrica de chips en territorio nacional",
+        "lang": "es",
+        "source": "Expansión",
+        "url": "https://expansion.mx/carrera/2026/12/11/alejandro-franco-qsm-semiconductores-mexico",
+        "publishedAt": "2026-12-11T21:23:51.000Z",
+        "snippet": "QSM Semiconductores plans a $35 million chip plant in Querétaro, which would be Mexico's first domestic chip fabrication facility.",
+        "brief": "Alejandro Franco's company QSM Semiconductores is moving a chip fabrication plant from California to Mexico, with the facility expected to open in the first half of 2027 and produce its first chips in the second half. The plant will have an initial capacity of 15 million chips a year, and about 40% of that output is already committed to Mexican clients. The project requires an additional $20 million investment, and the company has raised $15 million so far, with a new institutional funding round underway.",
+        "basis": "article",
+        "why": "$35M Querétaro fab tests Mexico's semiconductor nearshoring ambitions",
+        "eventKey": "qsm-semiconductores-queretaro-chip-plant-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "4348da95",
+        "section": "world",
+        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/cm782y0v445do",
+        "publishedAt": "2026-12-11T22:21:56.000Z",
+        "snippet": "Russian strikes killed at least 25 people on buses in one Ukrainian city, and three senior military figures died in a Kyiv car explosion.",
+        "brief": "Russian attacks across Ukraine killed 29 people on Friday, according to officials. The deadliest single incident was a strike on a passenger bus in Zaporizhzhia that left 20 dead and 11 injured, which President Zelensky called savage. A car bomb in Kyiv also killed four senior military figures, and Ukraine's SBU says the suspected organiser was taken from Poland through Belarus.",
+        "basis": "article",
+        "why": "Deadly strikes and Kyiv bombing cloud the holiday truce",
+        "eventKey": "russia-strikes-ukraine-buses-kyiv-blast-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "7a5dd2e0",
+        "section": "world",
+        "title": "The peso recovers and oil falls more than 5% after Netanyahu's exit",
+        "originalTitle": "El peso se recupera y el petróleo cae más de 5% tras la salida de Netanyahu",
+        "lang": "es",
+        "source": "Expansión",
+        "url": "https://expansion.mx/mercados/2026/12/11/peso-mexicano-recupera-petroleo-cae-5-tras-salida-netanyahu",
+        "publishedAt": "2026-12-11T15:25:01.000Z",
+        "snippet": "Oil fell over 5% and the peso recovered after Netanyahu's exit, easing fears of escalation with Iran while Mexico's stock exchange opened lower.",
+        "brief": "The Mexican peso regained part of its Thursday losses and traded just under 20 per dollar on Friday, at 19.95 pesos at the open. Oil prices dropped more than 5% after Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, easing fears of an escalation with Iran. Analysts say the change lowers the chance of a unilateral Israeli strike on Iran, a risk that had supported crude prices through late 2025.",
+        "basis": "article",
+        "why": "Peso and oil swing on Israel change; Mexican markets react",
+        "eventKey": "netanyahu-exit-oil-drop-peso-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "433ec64e",
+        "section": "world",
+        "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+        "publishedAt": "2026-12-11T16:44:01.000Z",
+        "snippet": "Washington is pressing Cuban leaders to accept exile, but they reportedly doubt the US will follow through on invasion threats.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Exile pressure plus oil blockade; Havana doubts invasion threat",
+        "eventKey": "us-cuba-exile-pressure-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "a160d93c",
+        "section": "world",
+        "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+        "publishedAt": "2026-12-11T10:10:35.000Z",
+        "snippet": "Brent-style crude fell to its lowest since August as the House passed a fourth resolution to restrict US hostilities in Iran.",
+        "brief": "Brent crude fell almost 5% on Friday to $85.62 a barrel, its lowest since 27 August, as hopes grew that the Iran conflict could de-escalate. The move followed a House vote to seek an end to the war and the swearing-in of Israel's new prime minister, Gadi Eisenkot, who analysts think may step back from renewed strikes. Still, the price remains above the $72.48 level seen before the war began in late February, and analysts warn markets are pricing in the possibility of peace rather than peace itself.",
+        "basis": "article",
+        "why": "Cheapest crude since August as Congress pushes to end Iran war",
+        "eventKey": "oil-falls-iran-de-escalation-hopes-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "95e90304",
+        "section": "world",
+        "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+        "publishedAt": "2026-12-11T11:40:39.000Z",
+        "snippet": "Netanyahu was ousted and Gadi Eisenkot's new government took office, with Trump inviting him to the White House.",
+        "brief": "Gadi Eisenkot was confirmed as Israel's new prime minister after winning a Knesset confidence vote 58 to 50, six weeks after the general election, and he now leads a fragile minority government. US President Donald Trump congratulated him and invited him to the White House, though no date has been set. Benjamin Netanyahu, who was ousted, vowed to bring the new government down through protests, making its stability uncertain.",
+        "basis": "article",
+        "why": "Eisenkot heads to White House; Netanyahu plans opposition fight",
+        "eventKey": "israel-new-pm-eisenkot-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "a5a60abe",
+        "section": "world",
+        "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "snippet": "Houthi ballistic missiles were intercepted near Riyadh as fighting intensifies in Yemen and the siege of Taiz tightens.",
+        "brief": "Houthi ballistic missiles were reportedly intercepted near Riyadh, the Saudi capital, as fighting intensified in Yemen. The source notes that pressure is also tightening on the besieged city of Taiz. The feed summary offers few further details, so the wider impact of the escalation remains unclear.",
+        "basis": "summaries",
+        "why": "Houthi strikes on Riyadh widen the Iran war's Gulf front",
+        "eventKey": "houthi-missiles-riyadh-yemen-escalation-dec-2026",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2875,
+      "fresh": 322,
+      "classified": 322,
+      "kept": 220,
+      "stories": 185,
+      "candidates": 47,
+      "picked": 22,
+      "briefs": 19
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 157297,
+      "outputTokens": 43364,
+      "costUsd": 0.1097
+    },
+    "notes": []
+  }
+}
