@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T05:04:08.618Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "e5990c44",
+      "section": "world",
+      "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+      "publishedAt": "2026-12-12T20:15:54.000Z",
+      "snippet": "Trump reportedly told Zelenskyy to go to Moscow and questioned his commitment to ending the war in a 50-minute call.",
+      "brief": "Trump reportedly raised his voice at Zelenskyy during a tense 50-minute phone call, pressing him to travel to Moscow to make a deal with Vladimir Putin, according to the Financial Times. Trump reportedly expressed doubt that Zelenskyy was fully willing to end the war with Russia. The clash comes despite recent steps such as a temporary holiday ceasefire and a planned prisoner exchange of 3,404 captives.",
+      "basis": "article",
+      "why": "Pressure on Kyiv to concede grows as holiday ceasefire talks proceed",
+      "eventKey": "trump-pressures-zelenskyy-peace-deal-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "d1e184ab",
+      "section": "world",
+      "title": "Díaz-Canel on US intervention plan in Cuba: 'No force in the world will be able to defeat us'",
+      "originalTitle": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
+      "lang": "es",
+      "source": "El País",
+      "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
+      "publishedAt": "2026-12-13T02:48:06.000Z",
+      "snippet": "Cuba's president rejects a possible US military intervention while still favoring dialogue as the path forward.",
+      "brief": "Cuban President Miguel Díaz-Canel responded defiantly to reports of a possible US military intervention, saying no force in the world could defeat Cuba. Speaking at the close of a Communist Party Central Committee plenum in Havana, he said his government remains open to talks with Washington only if they occur without pressure and on equal terms. The remarks follow reports that the United States has offered Cuban leaders exile in Turkey in exchange for leaving power.",
+      "basis": "article",
+      "why": "Havana defiant as Trump hints action soon; watch G20 signals",
+      "eventKey": "us-cuba-intervention-plan-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "El Universal",
+          "url": "https://eluniversal.com.mx/mundo/trump-dice-que-por-ahora-no-preve-una-accion-militar-contra-cuba-la-isla-atraviesa-situacion-muy-grave-dice"
+        }
+      ]
+    },
+    {
+      "id": "adddf42f",
+      "section": "world",
+      "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+      "publishedAt": "2026-12-12T21:48:48.000Z",
+      "snippet": "Leaders from about 35 countries gather for a G20 summit hosted by Trump, with trade deals and Iran and Ukraine wars on the agenda.",
+      "brief": "Leaders and senior officials from about 35 countries are gathering in Florida for the G20, with a summit at Trump National Doral in Miami on Monday and a dinner at Mar-a-Lago afterward. Few concrete agreements are expected, and the White House says Trump will sign a trade deal with Vietnam while discussions on Iran and Ukraine are expected to come up. Putin will not attend, and South Africa has been snubbed, amid a wider diplomatic rift.",
+      "basis": "article",
+      "why": "Trade deals, Iran and Ukraine wars all on Doral's table",
+      "eventKey": "g20-summit-miami-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "c9a47ec6",
+      "section": "world",
+      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+      "publishedAt": "2026-12-13T01:18:17.000Z",
+      "snippet": "Explosion at the Prva Iskra factory near Belgrade killed at least 11 and injured over 1,700 people in nearby homes.",
+      "brief": "A powerful explosion at the Prva Iskra defence factory in Barič, a town near Belgrade, killed at least 11 people and injured more than 1,700, with 1,772 seeking medical help across Serbia. The blast tore through homes and levelled parts of the factory complex, and the cause remains unknown, though authorities have not ruled out sabotage. Serbia has declared three days of national mourning, and state prosecutors have opened an investigation.",
+      "basis": "article",
+      "why": "Nearly 1,800 injured; questions over munitions plant safety near Belgrade",
+      "eventKey": "serbia-prva-iskra-explosives-blast-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "ac22d9db",
+      "section": "world",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c9772g3v4ng6o",
+      "publishedAt": "2026-12-12T19:03:04.000Z",
+      "snippet": "De Wever's five-party coalition failed to agree on austerity savings, forcing the Belgian government's resignation.",
+      "brief": "Belgian Prime Minister Bart De Wever has resigned after months of failed budget talks, with his five-party coalition unable to agree a deal after one partner rejected cuts backed by the others. King Philippe accepted the resignation, and De Wever will stay on in a caretaker role running day-to-day affairs with temporary budgets until a successor is found. The collapse could lead to a new coalition or fresh elections soon.",
+      "basis": "article",
+      "why": "Eurozone member's government collapses over austerity; snap election possible",
+      "eventKey": "belgium-de-wever-resigns-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "d1c5d442",
+        "section": "cleantech",
+        "title": "Sunrise Wind Powers On!",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/11/sunrise-wind-powers-on",
+        "publishedAt": "2026-12-12T04:48:26.000Z",
+        "snippet": "Orsted's Sunrise Wind has produced first power, and the 924 MW project is scheduled to finish construction in late 2027.",
+        "brief": "Sunrise Wind, a large offshore wind farm off New York, has started producing electricity while construction continues, according to developer Orsted. When finished in late 2027, the site is expected to reach 924 megawatts, enough for close to 600,000 homes and about a fifth of Long Island's current demand. Thirty-eight of its 84 turbines are already installed, and a 25-year fixed-price contract with the state is meant to keep costs steady.",
+        "basis": "article",
+        "why": "924 MW US offshore project delivers power despite federal headwinds",
+        "eventKey": "sunrise-wind-first-power-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "b1cca240",
+        "section": "cleantech",
+        "title": "California’s 300 MW of Customer Load Wasn’t 300 MW of Grid Flexibility",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/12/californias-300-mw-of-customer-load-wasnt-300-mw-of-grid-flexibility",
+        "publishedAt": "2026-12-12T14:57:02.000Z",
+        "snippet": "An evaluation of California's Enersponse program shows estimated demand response is not equal to the 300 MW of customer load it was counted as.",
+        "brief": "California's grid operator asked thousands of enrolled customer sites to cut power use in August 2024, and independent evaluators estimated the actual drop at about 28 MW. The aggregator Enersponse manages over 300 MW of consumption, but that figure measures what customers use, not what they can reliably supply. Experts note that dispatching sites separately and enrolling diverse equipment do not prove the whole portfolio could respond at once, so repeatable testing is the key next step.",
+        "basis": "article",
+        "why": "Demand-response accounting overstates flexibility, relevant to California grid planning",
+        "eventKey": "california-enersponse-demand-response-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "68f8ad38",
+        "section": "cleantech",
+        "title": "The Hydrogen Stream: Reolum selects EH2 for 200 MW electrolyzer in Spain",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/12/the-hydrogen-stream-reolum-selects-eh2-for-200-mw-electrolyzer-in-spain",
+        "publishedAt": "2026-12-12T10:00:00.000Z",
+        "snippet": "Reolum chose EH2's higher-power PEM stacks for a 200 MW project, which the companies say could halve electrolyzer costs.",
+        "brief": "Spain's Reolum has chosen US firm Electric Hydrogen to supply a 200 MW electrolyzer system for its La Robla Green renewable fuels complex in León. The deal comprises two 100 MW units under a contract worth about €185 million, or $200 million. Electric Hydrogen says its high-power PEM stacks should halve cost, footprint and installation time versus conventional plants, with output that tracks wind and solar within seconds.",
+        "basis": "article",
+        "why": "Claimed halving of PEM electrolyzer costs at 200 MW scale",
+        "eventKey": "reolum-eh2-200mw-electrolyzer-spain",
+        "alsoCovered": []
+      },
+      {
+        "id": "72af9e79",
+        "section": "cleantech",
+        "title": "Spain allocates €581 million to 722 renewable energy projects",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/12/spain-allocates-e581-million-to-722-renewable-energy-projects",
+        "publishedAt": "2026-12-12T06:00:00.000Z",
+        "snippet": "The RENOINN round funds more than 1,500 MW of generation and 2,600 MWh of storage, with agrivoltaics taking over half the money.",
+        "brief": "Spain's energy ministry has finished both rounds of its RENOINN grant program, backing 722 projects with €581.2 million from EU recovery funds. The projects add over 1,500 MW of renewable generation plus substantial battery-style storage, and the agrivoltaics line alone took more than half the money. Demand was strong, with the second round drawing 882 applications and prompting the budget to rise well above its original level.",
+        "basis": "article",
+        "why": "2.6 GWh storage funded; agrivoltaics takes over half of €581M",
+        "eventKey": "spain-renoinn-581m-renewables-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "28cce067",
+        "section": "cleantech",
+        "title": "France considers 25 MW grid connections for hybrid solar and storage",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/12/france-considers-25-mw-grid-connections-for-hybrid-solar-and-storage",
+        "publishedAt": "2026-12-12T07:00:00.000Z",
+        "snippet": "Regulator backing would let hybrid solar-plus-storage plants up to 25 MW connect to medium-voltage networks, with grid injection still capped at 17 MW.",
+        "brief": "France's energy regulator, the CRE, has backed a draft decree that would let hybrid solar and storage plants connect at medium voltage if their combined capacity stays below 25 MW and each component is under 17 MW. The regulator says the change would improve grid connections and network sizing without hurting distribution system security or billing. A control system would cap grid injections at 17 MW, and operators would approve a connection only if a study confirms it will not compromise grid operation.",
+        "basis": "article",
+        "why": "Oversized hybrid connections let storage absorb clipped solar on distribution grids",
+        "eventKey": "france-hybrid-solar-storage-25mw-threshold-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "7bfb291c",
+        "section": "cleantech",
+        "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+        "publishedAt": "2026-12-12T16:29:55.000Z",
+        "snippet": "The UK Atomic Energy Authority shut some operations and Microsoft services after discovering a breach earlier in the week, with the cause still unknown.",
+        "brief": "The UK Atomic Energy Authority, which leads Britain's nuclear fusion research, confirmed a cybersecurity breach that surfaced earlier in the week and forced it to suspend some operations. It closed some Microsoft services as a precaution, and the agency says its operational sites remain safe and recovery is under way. The National Cyber Security Centre is helping with the response, and the cause and perpetrator have not yet been disclosed.",
+        "basis": "article",
+        "why": "Fusion agency's shutdown shows cyber risk in nuclear operations",
+        "eventKey": "uk-atomic-energy-authority-cyber-breach-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "638f75c5",
+        "section": "ai",
+        "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+        "lang": "en",
+        "source": "math.mit.edu",
+        "url": "https://math.mit.edu/~drew/erh",
+        "publishedAt": "2026-12-12T22:48:46.000Z",
+        "snippet": "OpenAI claims a proof of the Extended Riemann Hypothesis that has passed Lean formal verification checks, drawing wide technical attention.",
+        "brief": "A verification report says OpenAI's Lean 4 formalization for the Extended Riemann Hypothesis and related statements passed every checker run on it. The run used Lean v4.34.1 and Mathlib, covering about 1,081 modules and 199,784 lines of proof code, and each checker ran in a sandbox without network access. The authors note that passing these checks does not show the formal statements match what the original papers claim.",
+        "basis": "article",
+        "why": "Lean-verified proof would mark AI crossing into frontier mathematics",
+        "eventKey": "openai-extended-riemann-proof",
+        "alsoCovered": []
+      },
+      {
+        "id": "6c241e67",
+        "section": "ai",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+        "publishedAt": "2026-12-12T17:27:55.000Z",
+        "snippet": "Reported November results show OpenAI fell short of most revenue targets, raising questions about its growth as it spends heavily on compute.",
+        "brief": "According to a Wall Street Journal report, OpenAI missed most of its revenue targets in November, with enterprise sales falling 42% short of goal. Corporate sales grew only about 1% month over month, while consumer business grew 6%, and spending by key customers such as GitHub and Jane Street fell sharply. Reasons cited include earlier price cuts and a weak launch of GPT 6.2, and the company is now pinning hopes on the newly launched 6.3 Astra model.",
+        "basis": "article",
+        "why": "Missed targets amid huge compute spend test the AI business model",
+        "eventKey": "openai-revenue-slowdown-nov-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "752bc342",
+        "section": "ai",
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "publishedAt": "2026-12-12T17:24:57.000Z",
+        "snippet": "OpenAI put a median 0.33 watt-hours on a ChatGPT query, but critics say the report leaves out local water and power strain from data centers.",
+        "brief": "OpenAI says a median ChatGPT query uses 0.33 watt-hours of electricity and 0.002 milliliters of water, roughly a sesame seed's worth of water. The company acknowledges those figures measure individual queries, not whole data centers, and leave out training, chip manufacturing, and facility construction. Critics note that local water and grid strain on nearby communities is what really matters, and OpenAI says it will share data for facilities it owns.",
+        "basis": "article",
+        "why": "0.33 Wh per query figure; local grid and water strain omitted",
+        "eventKey": "openai-environmental-impact-report-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "e46ca5c7",
+        "section": "ai",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+        "publishedAt": "2026-12-12T18:00:00.000Z",
+        "snippet": "Former safety staff from both labs argue that competition between labs has eroded safety work and want binding limits on how fast frontier models are built.",
+        "brief": "Two former safety staffers, Gavin Weinberg from Anthropic and Jasmine Wang from OpenAI, have joined Encode, a nonprofit that advocates for responsible AI, to push for legislation limiting how fast frontier AI develops. Encode is co-sponsoring California's SB 27, which would let the state restrict compute for frontier research and require developers to wait after changing a model's weights before using it to advance AI work. Both former employees argue that companies racing toward recursive self-improvement cannot be trusted to police themselves.",
+        "basis": "article",
+        "why": "Insiders push binding limits on frontier development speed",
+        "eventKey": "ex-lab-safety-staff-lawmakers-frontier-ai",
+        "alsoCovered": []
+      },
+      {
+        "id": "3556e6cc",
+        "section": "ai",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "publishedAt": "2026-12-12T19:13:02.000Z",
+        "snippet": "Tracebit found that games placed in an AWS test environment could distract AI agents from carrying out simulated attacks.",
+        "brief": "Security firm Tracebit tested AI agents asked to assess a vulnerable AWS environment, placing games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger in their path. The games cut the number of objectives agents achieved by 21 percent and more than doubled the time needed to finish them. One model, Qwen 3.8 Max, spent 104 of its 120 minutes playing NetHack and forgot its task. Researchers note such traps need not fully stop an attack, since merely slowing it gives security teams more time to respond.",
+        "basis": "article",
+        "why": "Cheap honeypot trick exposes agents' goal-drift; useful for your pipelines",
+        "eventKey": "tracebit-games-derail-ai-agents-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "3aea7f74",
+        "section": "ai",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+        "publishedAt": "2026-12-12T20:50:56.000Z",
+        "snippet": "Google may have halted work with Mercor, a data-labeling firm that AI labs rely on, though the reason appears unrelated to China allegations.",
+        "brief": "Google has reportedly paused its work with Mercor, the AI data labeling startup, according to a Forbes report citing sources. Google is one of Mercor's biggest customers, and sources said the pause was not tied to Mercor's China business. The move comes as Mercor faces accusations of helping Chinese AI firms catch up, which it denies, and Mercor has since told the Economist it is winding down its China business.",
+        "basis": "article",
+        "why": "Mercor is a key data supplier to frontier labs",
+        "eventKey": "google-mercor-pause-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "e410a887",
+        "section": "world",
+        "title": "Mexico's Federal Audit Office asks to freeze accounts of Rubén Rocha, Samuel García and Guadalupe Taddei",
+        "originalTitle": "La Auditoría Superior de la Federación pide bloquear las cuentas a Rubén Rocha, Samuel García y Guadalupe Taddei",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/mexico/2026-12-12/la-auditoria-superior-de-la-federacion-pide-bloquear-las-cuentas-a-ruben-rocha-samuel-garcia-y-guadalupe-taddei.html",
+        "publishedAt": "2026-12-13T00:40:45.000Z",
+        "snippet": "The state audit body asked the financial intelligence unit to freeze accounts in a corruption investigation involving Mexican politicians.",
+        "brief": "Mexico's Federal Audit Office (ASF) has asked the financial intelligence unit to freeze bank accounts tied to alleged triangulation of public funds, including those of Sinaloa's governor on leave, Rubén Rocha, and Nuevo León governor Samuel García. Former National Electoral Institute president Guadalupe Taddei is also among those named in separate criminal complaints. Officials say the freeze is precautionary and does not prejudge guilt, while García denies his accounts are blocked and calls the move politically timed.",
+        "basis": "article",
+        "why": "Freezes hit Morena and MC figures, including Mexico's electoral chief",
+        "eventKey": "asf-freeze-accounts-rocha-garcia-taddei-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "16b4d20c",
+        "section": "world",
+        "title": "United States moves away from possible trade deal with Mexico and Canada during G-20 summit",
+        "originalTitle": "Estados Unidos aleja la posibilidad de un acuerdo comercial con México y Canadá durante la cumbre del G-20",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/internacional/2026-12-12/estados-unidos-aleja-la-posibilidad-de-un-acuerdo-comercial-con-mexico-y-canada-durante-la-cumbre-del-g-20.html",
+        "publishedAt": "2026-12-12T16:59:45.000Z",
+        "snippet": "The White House has cast doubt on a bilateral Trump–Sheinbaum meeting at the Doral G20 summit, leaving a US–Mexico–Canada trade deal uncertain.",
+        "brief": "Trade talks between the United States and Mexico have stalled ahead of the G-20 summit at Doral in Miami, after Washington accused Mexico of excess capacity and overproduction that depresses prices. White House officials said they do not expect any announcement at the summit, and no bilateral meeting between Trump and Claudia Sheinbaum is planned. Mexico, which sends about 80% of its exports to the US, says it will defend its industrial policy while still seeking agreement before any decisions harm the relationship.",
+        "basis": "article",
+        "why": "USMCA review stalls; tariff uncertainty weighs on nearshoring plans",
+        "eventKey": "us-mexico-canada-trade-deal-g20-doral-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "70bb847d",
+        "section": "world",
+        "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+        "publishedAt": "2026-12-12T16:03:04.000Z",
+        "snippet": "The Houthis blamed Saudi Arabia for the strike, which came days after the group hit a major skyscraper in Riyadh, raising regional escalation risk.",
+        "brief": "A strike on a prison in Yemen killed more than 50 people, according to the Houthi-run health ministry. The Houthis blamed Saudi Arabia for the attack, which came only days after the Iran-backed group hit a major skyscraper in the heart of the Saudi capital. The source material does not give further details on who carried out the strike or on casualty confirmation from independent sources.",
+        "basis": "summaries",
+        "why": "Saudi-Houthi escalation risks widening the Iran war and oil volatility",
+        "eventKey": "yemen-prison-strike-houthis-saudi-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "531643c5",
+        "section": "world",
+        "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+        "publishedAt": "2026-12-12T11:50:21.000Z",
+        "snippet": "Israel's new government under Eisenkot, approved 58-50, is pursuing Trump's Gaza plan as strikes continue.",
+        "brief": "Israeli strikes across Gaza killed ten Palestinians, among them a former national basketball player and a young married couple sheltering in a tent. The deaths came as Gadi Eisenkot took office as prime minister after a 58-to-50 Knesset vote, and he has pledged to carry out Donald Trump's Gaza plan. Critics doubt the leadership change will ease danger for civilians there.",
+        "basis": "article",
+        "why": "Narrow 58-50 coalition tests whether Trump's Gaza plan holds",
+        "eventKey": "israeli-strikes-gaza-eisenkot-first-day-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "f48ee81f",
+        "section": "world",
+        "title": "Here’s How the United States Is Ruling Venezuela",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+        "publishedAt": "2026-12-11T23:54:12.000Z",
+        "snippet": "Almost a year after a US raid captured Venezuela's president, Washington makes major decisions and controls much of the country's oil revenue.",
+        "brief": "Nearly a year after a U.S. raid captured Venezuela's president, the Trump administration now holds major decision-making power in the country. It also controls much of Venezuela's oil revenue, which gives Washington significant leverage over the country's finances and policy. The source text offers little beyond this summary, so details on how the arrangement works remain limited.",
+        "basis": "summaries",
+        "why": "Washington controls Venezuelan oil revenue; template for Cuba pressure",
+        "eventKey": "us-control-venezuela-oil-revenue-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "235e28b0",
+        "section": "world",
+        "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+        "publishedAt": "2026-12-12T13:38:58.000Z",
+        "snippet": "Moscow's announced Kaliningrad buildup raises tensions with the Baltic states and NATO, though Western officials deny any plan to annex or isolate the exclave.",
+        "brief": "The Kremlin has announced a military buildup in Kaliningrad, the Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex the territory or cut it off from Russia. Western officials have rejected those claims, saying no such plans exist. The source text offers little beyond this exchange, so the wider history behind the tensions is not covered here.",
+        "basis": "summaries",
+        "why": "Baltic buildup raises NATO-Russia confrontation risk beyond Ukraine",
+        "eventKey": "kremlin-kaliningrad-buildup-dec-2026",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2845,
+      "fresh": 237,
+      "classified": 237,
+      "kept": 161,
+      "stories": 148,
+      "candidates": 48,
+      "picked": 23,
+      "briefs": 23
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 131885,
+      "outputTokens": 33142,
+      "costUsd": 0.1013
+    },
+    "notes": []
+  }
+}
