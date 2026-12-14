@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-14T04:08:24.183Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "0d16406b",
+      "section": "world",
+      "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+      "lang": "en",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "snippet": "The IRGC says it struck a Kuwaiti airbase targeting a US drone centre, while Trump signals possible US offensive action.",
+      "brief": "Iran's Revolutionary Guards Corps says it carried out an attack on an airbase in Kuwait, claiming the strike targeted a US drone centre that it alleges supported oil smuggling in the Strait of Hormuz. The source offers no casualty figures or independent confirmation of the claim. The report is a brief summary of the IRGC's account, so details of the damage and of Donald Trump's remarks about a possible offensive are not covered here.",
+      "basis": "summaries",
+      "why": "Iran striking a US-linked Gulf base risks wider regional escalation",
+      "eventKey": "iran-war-irgc-kuwait-attack-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "65d86021",
+      "section": "cleantech",
+      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "publishedAt": "2026-12-14T03:06:06.000Z",
+      "snippet": "Some rare-earth prices have risen over 100 times above Chinese levels, threatening output of Nvidia's advanced chips.",
+      "brief": "Shortages of rare earth metals are pushing their prices far higher, with some reportedly reaching more than 100 times their price in China. The disruptions could threaten the production of Nvidia's advanced chips. The strain heading into a meeting between President Trump and Xi adds pressure on both sides to resolve supply concerns.",
+      "basis": "summaries",
+      "why": "China's rare-earth leverage could shape Trump–Xi outcome and chip supply",
+      "eventKey": "rare-earth-shortage-trump-xi-meeting-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "c0ef2b36",
+      "section": "world",
+      "title": "Sismo de magnitud 5.8 sacude el noroeste de China; deja al menos 39 muertos",
+      "lang": "es",
+      "source": "El Universal",
+      "url": "https://eluniversal.com.mx/mundo/sismo-de-magnitud-58-sacude-el-noroeste-de-china-deja-al-menos-16-muertos",
+      "publishedAt": "2026-12-14T01:49:09.000Z",
+      "snippet": "A magnitude 5.8 quake hit northwest China, killing at least 39 people as collapsed homes and cold weather hamper rescue.",
+      "brief": null,
+      "basis": "summaries",
+      "why": "Cold weather hampers rescue; death toll may still rise",
+      "eventKey": "china-northwest-earthquake-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "86c27211",
+      "section": "world",
+      "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
+      "publishedAt": "2026-12-13T22:02:29.000Z",
+      "snippet": "Johnson stepping down from House leadership raises the prospect he may also leave Congress before finishing his term.",
+      "brief": "Mike Johnson, the Louisiana Republican who has served as House speaker since 2023, declined on Sunday to say whether he will finish his current sixth term in Congress. His noncommittal answer comes as he is set to step down from the leadership role, and it leaves open whether he will leave the House entirely. The source offers no further details on timing or his future plans.",
+      "basis": "summaries",
+      "why": "House leadership vacuum threatens Republicans' thin majority",
+      "eventKey": "mike-johnson-leave-leadership-congress",
+      "alsoCovered": []
+    },
+    {
+      "id": "3e157061",
+      "section": "world",
+      "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+      "publishedAt": "2026-12-13T20:00:12.000Z",
+      "snippet": "Burnham plans to press Putin by video at the G20 on the death toll from Russian bombardment and to call for a ceasefire.",
+      "brief": "Prime Minister Andy Burnham says he will stay in the room if Vladimir Putin joins the G20 summit in Miami by video link, and will call out Russia's invasion and demand an immediate ceasefire. He cited Russian casualties in the hundreds of thousands, hoping the Russian public would hear it. Whether Putin's appearance will actually go ahead, and whether Burnham can address him directly, remains unclear.",
+      "basis": "article",
+      "why": "Putin's possible G20 video appearance tests Western unity on ceasefire",
+      "eventKey": "burnham-putin-g20-ukraine-ceasefire",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "a39212cf",
+        "section": "cleantech",
+        "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant",
+        "publishedAt": "2026-12-13T12:06:25.000Z",
+        "snippet": "LEAG plans a 1 GW, 4 GWh battery at its Boxberg coal site in Saxony, one of Europe's largest single-site storage systems.",
+        "brief": "Utility LEAG agreed in December 2026 to construct a large battery storage site at its Boxberg plant in Saxony, which would rank among Europe's biggest single-location systems. The project benefits from a recent grid queue reform that favored mature developments, and a fee exemption for batteries commissioned before August 2029. LEAG targets commercial operation by October 2028.",
+        "basis": "article",
+        "why": "Coal-site grid connections reused for 4 GWh storage: replicable model",
+        "eventKey": "leag-boxberg-4gwh-battery",
+        "alsoCovered": []
+      },
+      {
+        "id": "aa7154d9",
+        "section": "cleantech",
+        "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+        "lang": "en",
+        "source": "Carbon Brief",
+        "url": "https://carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+        "publishedAt": "2026-12-14T01:01:00.000Z",
+        "snippet": "A sharp drop in coal-to-chemicals output was an unexpected factor behind the accelerating fall in China's CO2 emissions in Q3 2026.",
+        "brief": "China's coal-to-chemicals industry, which had grown about 13% a year, shrank year-on-year for three straight months from late August to November 2026, the first such decline since at least 2020. Analysts blame high coal prices tied to oil and gas, a Shanxi mine accident, and weak downstream demand, not just maintenance outages. The contraction helped drive China's largest quarterly CO2 fall since Covid, even as local governments and state firms push further expansion.",
+        "basis": "article",
+        "why": "Chemicals sector, not just power, now drives China's emissions decline",
+        "eventKey": "china-coal-to-chemicals-co2-drop-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "c9991cfb",
+        "section": "cleantech",
+        "title": "A $6 Million Seabed Mining Auction, and No Revenue Share for American Samoa",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/13/american-samoa-seabed-auction-revenue-share",
+        "publishedAt": "2026-12-13T15:19:37.000Z",
+        "snippet": "Wetstone was the sole bidder at the seabed auction, offering the $3 million minimum on two areas totalling 31.5 million acres, with no revenue share for American Samoa.",
+        "brief": "Wetstone U.S. Ventures was the only bidder at a November 19 federal auction for two seabed lease areas covering 31.5 million acres near American Samoa, offering the $3 million minimum on each, for provisional high bids totalling $6 million. Impossible Metals, which had requested the leasing, did not bid and shifted toward selling underwater collection robots. Federal rules send lease receipts to Washington, so American Samoa's automatic share is $0, and the leases have not yet been issued.",
+        "basis": "article",
+        "why": "Lone $3M bid signals weak appetite for US seabed battery minerals",
+        "eventKey": "american-samoa-seabed-auction-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "72c7a41b",
+        "section": "ai",
+        "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+        "publishedAt": "2026-12-14T00:49:41.000Z",
+        "snippet": "Leaders of Australia, Canada, Germany and Mexico met AI CEOs including Altman, Amodei and Pichai to address frontier-AI-enabled cyber attacks before the G20.",
+        "brief": "World leaders gathering in Miami for the G20 pressed AI companies to help curb a surge of cyber-attacks that they say frontier models are making worse. Australia's prime minister Anthony Albanese said his country had faced at least 20 hacking incidents in a single week and told firms like OpenAI, Anthropic and Google to act as a safeguard rather than a catalyst. The US host, Donald Trump, has resisted regulating AI, so any shared framework remains uncertain.",
+        "basis": "article",
+        "why": "Governments pressing Altman, Amodei, Pichai directly; regulation may follow",
+        "eventKey": "g20-ai-cyberattack-leaders-meeting-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "2fa85e44",
+        "section": "ai",
+        "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+        "publishedAt": "2026-12-13T15:54:09.000Z",
+        "snippet": "The FCC approved a 15-year permit for SpaceX's orbital datacenter network without environmental review, arguing space is not US territory.",
+        "brief": "The FCC approved SpaceX's Starmind network of up to a million orbital datacenters, a 15-year permit, without an environmental review, reasoning that space is not US territory. Advocates at Public Employees for Environmental Responsibility call the decision reckless and say launches and re-entry debris could harm the climate, atmosphere and wildlife. The group has petitioned the FCC for a review and could sue if it is denied.",
+        "basis": "article",
+        "why": "FCC skipped environmental review for orbital compute; precedent for AI infrastructure",
+        "eventKey": "fcc-spacex-orbital-datacenters-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "cb6aa039",
+        "section": "ai",
+        "title": "Claude users’ biggest request is AI safety",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+        "publishedAt": "2026-12-13T19:33:17.000Z",
+        "snippet": "Anthropic surveyed 490,074 Claude and Claude Code users, and safety emerged as their top request of the company.",
+        "brief": "Anthropic surveyed 490,074 Claude and Claude Code users about how AI affects their lives and what they want from the company. The most common request was developing AI more safely, cited by 32% of respondents, ahead of improving access to AI at 27%. Anthropic itself cautions that the sample comes only from its own users and is self-selected, so it may not reflect the general public.",
+        "basis": "article",
+        "why": "Half-million-user survey shows what practitioners want from Anthropic",
+        "eventKey": "anthropic-user-survey-safety",
+        "alsoCovered": []
+      },
+      {
+        "id": "d17e90a8",
+        "section": "ai",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "lang": "en",
+        "source": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+        "publishedAt": "2026-12-13T22:16:51.000Z",
+        "snippet": "Shows GPT-6.3 Astra producing strong 2D and 3D animation and modelling, with the author testing it through the ChatGPT app.",
+        "brief": "Simon Willison reports that OpenAI's GPT-6.3 Astra, generally available for about 48 hours, performs strongly at 2D and 3D animation and modeling. He recreated a viral \"AI-slop\" video prompt by having the model generate six reference images and then write a custom C++ animation engine, producing a 30-second clip with narration and music. He also used it on a game project and a Blender kakapo test, where the results were impressive but imperfect.",
+        "basis": "article",
+        "why": "Hands-on test of OpenAI's latest multimodal capabilities",
+        "eventKey": "gpt-6-3-astra-video-3d-capabilities",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "a201bc74",
+        "section": "world",
+        "title": "CCE warns of new US tariff on Mexico; \"will put jobs at risk and prices will rise\"",
+        "originalTitle": "CCE advierte sobre nuevo arancel de EU a México; \"pondrá en riesgo empleos y subirán precios\"",
+        "lang": "es",
+        "source": "El Universal",
+        "url": "https://eluniversal.com.mx/cartera/cce-advierte-sobre-nuevo-arancel-de-eu-a-mexico-pondra-en-riesgo-empleos-y-subiran-precios",
+        "publishedAt": "2026-12-14T01:14:43.000Z",
+        "snippet": "The Mexican business council warns a new US tariff could cost jobs and raise prices, and asks that Mexico be excluded.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "New tariff threatens Mexican exports and nearshoring jobs",
+        "eventKey": "us-new-tariff-mexico-cce-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "f24826fd",
+        "section": "world",
+        "title": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+        "publishedAt": "2026-12-13T22:29:02.000Z",
+        "snippet": "Lula plans talks with Xi and a trilateral with Carney and Sheinbaum at the G20, but no bilateral meeting with Trump.",
+        "brief": "Brazilian President Luiz Inacio Lula da Silva has confirmed he will hold talks with China's leader during the G20 summit, along with a trilateral meeting involving Canada and Mexico. According to the source, no one-on-one meeting with US President Donald Trump has been arranged. The summary offers little beyond these scheduling details, so the wider reasons behind the meetings remain unclear.",
+        "basis": "summaries",
+        "why": "Sheinbaum–Lula–Carney trilateral signals hemispheric hedge against Trump trade pressure",
+        "eventKey": "lula-xi-carney-sheinbaum-g20-meetings",
+        "alsoCovered": []
+      },
+      {
+        "id": "f2eb7461",
+        "section": "world",
+        "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+        "publishedAt": "2026-12-13T20:16:17.000Z",
+        "snippet": "The deal reportedly gives the US access to Venezuela's oil riches, tying a former government insider to Washington's post-Maduro strategy.",
+        "brief": "Alejandro Betancourt, a billionaire who earlier built his fortune working with Venezuela's government, later conspired against it. His reward is a large oil deal that now gives the United States access to Venezuela's natural resources. The source summary is brief and does not detail the deal's terms, value, or timeline, so the full story is needed for those specifics.",
+        "basis": "summaries",
+        "why": "Shows who controls Venezuelan oil after Maduro's fall",
+        "eventKey": "betancourt-venezuela-oil-deal",
+        "alsoCovered": []
+      },
+      {
+        "id": "5447a9c1",
+        "section": "world",
+        "title": "Trump on a possible military action against Cuba: \"I haven't thought about that yet\", but \"something will happen in the not too distant future\"",
+        "originalTitle": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+        "publishedAt": "2026-12-13T17:38:48.000Z",
+        "snippet": "Trump rules out imminent military action against Cuba but says something will happen before his term ends in 2029.",
+        "brief": "President Trump, asked about a possible military action against Cuba, said he had not yet thought about it. El País reports he currently rules out an imminent intervention on the island. He nonetheless claimed that something will happen before his term ends in 2029, leaving the nature and timing of any move unclear.",
+        "basis": "summaries",
+        "why": "Open-ended Cuba threat keeps regional instability on the table",
+        "eventKey": "trump-cuba-military-action-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "2e81e7bb",
+        "section": "world",
+        "title": "Trump will receive the new Israeli prime minister, Eisenkot, at Mar-a-Lago this month",
+        "originalTitle": "Trump recibirá al nuevo primer ministro israelí, Eisenkot, en Mar-a-Lago este mes",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/us/2026-12-13/trump-recibira-al-nuevo-primer-ministro-israeli-eisenkot-en-mar-a-lago-este-mes.html",
+        "publishedAt": "2026-12-13T22:37:25.000Z",
+        "snippet": "Trump is expected to meet Israel's new prime minister Eisenkot at Mar-a-Lago in the week of December 21.",
+        "brief": "Trump is set to host Israel's new prime minister, Gadi Eisenkot, at his Mar-a-Lago residence in Florida during the week of December 21, according to US media reports. It would be their first meeting since Eisenkot took office last Thursday, and it comes as the Iran war, now nearly ten months old, has strained ties between the two countries. Trump has not yet decided whether to resume large-scale military operations against Iran.",
+        "basis": "article",
+        "why": "First Trump–Eisenkot meeting will set Gaza and Iran coordination",
+        "eventKey": "trump-hosts-israeli-pm-mar-a-lago-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "id": "91cfe45d",
+        "section": "world",
+        "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+        "publishedAt": "2026-12-14T00:39:37.000Z",
+        "snippet": "Martin legalized same-sex marriage in Canada and pushed to raise living standards for Indigenous people, though his tenure was brief.",
+        "brief": "Former Canadian Prime Minister Paul Martin has died at the age of 88. He led the Liberal government from 2003 to 2006, a brief tenure in which he legalized same-sex marriage and worked to improve living standards for Indigenous people. He was also a driving force behind the creation of the G20 leaders' summit, and he is remembered for pulling Canada out of a fiscal crisis.",
+        "basis": "summaries",
+        "why": "Former finance minister who balanced Canada's budget in the 1990s",
+        "eventKey": "paul-martin-dies-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "BBC",
+            "url": "https://bbc.co.uk/news/articles/cwj3kdx61ln8o"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+          },
+          {
+            "source": "El País",
+            "url": "https://elpais.com/america/2026-12-14/muere-a-los-88-anos-paul-martin-ex-primer-ministro-de-canada-e-impulsor-del-g-20.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2865,
+      "fresh": 228,
+      "classified": 228,
+      "kept": 153,
+      "stories": 129,
+      "candidates": 37,
+      "picked": 18,
+      "briefs": 16
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 111748,
+      "outputTokens": 28739,
+      "costUsd": 0.0747
+    },
+    "notes": []
+  }
+}
