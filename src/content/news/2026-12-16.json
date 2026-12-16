@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T21:31:29.321Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "a00a0e2d",
+      "section": "world",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c6j9mkke711no",
+      "publishedAt": "2026-12-16T20:46:34.000Z",
+      "snippet": "The Israeli military says artillery fire hit a UN position in the Golan Heights by mistake, killing four Nepalese peacekeepers.",
+      "brief": "Four Nepalese UN peacekeepers were killed and twelve wounded when their position in the Mount Hermon area of southern Syria was hit by Israeli artillery fire on Wednesday, a UN official said. Israel's military called the strike inadvertent, expressed regret, and announced an investigation into the incident. The peacekeepers belonged to UNDOF, the force that monitors the buffer zone between Israeli-held Golan Heights and Syria.",
+      "basis": "article",
+      "why": "Israel admits error; UN pressure on Golan operations likely to mount",
+      "eventKey": "un-peacekeepers-killed-syria-israeli-artillery",
+      "alsoCovered": [
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+        },
+        {
+          "source": "El País",
+          "url": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "03f5794c",
+      "section": "ai",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "lang": "en",
+      "source": "NPR",
+      "url": "https://npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+      "publishedAt": "2026-12-16T13:00:03.000Z",
+      "snippet": "A bipartisan group of state attorneys general asks a federal court to require AI developers to adopt new safety practices over security and infrastructure risks.",
+      "brief": "Four states have filed suit against several major AI firms, naming OpenAI, Anthropic, Google, Meta and SpaceX, a case first reported by The New York Times. The plaintiffs, acting across party lines, argue that ever more capable models endanger public safety and want their development halted. The filing comes as worries about advanced AI keep growing, and it asks a federal judge to impose tougher safeguards on companies building these systems.",
+      "basis": "summaries",
+      "why": "Bipartisan AGs test whether courts can impose AI safety rules",
+      "eventKey": "states-sue-ai-companies-ultrahazardous-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "The Verge",
+          "url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+        }
+      ]
+    },
+    {
+      "id": "7f23bf74",
+      "section": "world",
+      "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
+      "publishedAt": "2026-12-16T16:03:46.000Z",
+      "snippet": "The justices will decide whether Trump's presidential immunity shields his 2019 comments that defamed Carroll.",
+      "brief": "The US Supreme Court agreed to review the $83.3m jury verdict against Donald Trump for defamation of writer E Jean Carroll, taking up a Justice Department petition backing his claim of presidential immunity for 2019 comments made while in office. The justices separately declined a personal appeal from Trump's lawyers. Arguments are expected next year, with a ruling anticipated by the end of June.",
+      "basis": "article",
+      "why": "Ruling could define how far presidential immunity covers personal speech",
+      "eventKey": "supreme-court-review-carroll-trump-verdict-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "b650fb89",
+      "section": "world",
+      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "publishedAt": "2026-12-16T14:54:06.000Z",
+      "snippet": "Energy shortfalls are forcing factory, school and business closures in Iran, with gas output hit hard by the war and years of underinvestment.",
+      "brief": null,
+      "basis": "summaries",
+      "why": "War-hit gas output is shutting down a major economy",
+      "eventKey": "iran-energy-crisis-dec-2026",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "bde09867",
+        "section": "cleantech",
+        "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
+        "lang": "en",
+        "source": "Canary Media",
+        "url": "https://canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah",
+        "publishedAt": "2026-12-16T19:51:00.000Z",
+        "snippet": "The conditional loan would help Fervo build up to 1 gigawatt at its Utah geothermal project, with the DOE's financing office involved.",
+        "brief": "Fervo Energy has received a conditional loan commitment of $4.8 billion from the U.S. Department of Energy's Office of Energy Dominance Financing. The money would support building out a large next-generation geothermal plant in Utah, with the company aiming to lower costs as it scales up. The commitment is conditional, so the loan still depends on remaining requirements before funds flow.",
+        "basis": "summaries",
+        "why": "Enhanced geothermal gets gigawatt-scale federal financing despite Trump DOE",
+        "eventKey": "fervo-doe-4-8b-loan-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "Latitude Media",
+            "url": "https://latitudemedia.com/news/the-trump-administrations-4-8-billion-bet-on-fervo"
+          }
+        ]
+      },
+      {
+        "id": "4543603c",
+        "section": "cleantech",
+        "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+        "publishedAt": "2026-12-16T11:01:36.000Z",
+        "snippet": "Planned gas plants for US data centres could total 191 GW and about 864 million tons of annual greenhouse emissions.",
+        "brief": "An Environmental Integrity Project count found that planned US datacenters will need at least 130 gas-fired generators built specifically to power them. Once running at capacity, those plants could release roughly 864 million tons of greenhouse gases yearly, a figure the group said exceeds the annual emissions of either Canada or Germany in 2024. The tally has nearly doubled since April, when 74 such plants were counted, and the plants may also emit smog-forming pollutants linked to lung disease.",
+        "basis": "article",
+        "why": "191 GW of gas for AI quantifies the load-growth climate cost",
+        "eventKey": "us-datacenter-gas-plants-emissions-study",
+        "alsoCovered": []
+      },
+      {
+        "id": "8fcc33c9",
+        "section": "cleantech",
+        "title": "California to tax new solar and batteries",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/16/california-to-tax-new-solar-and-batteries",
+        "publishedAt": "2026-12-16T16:37:12.000Z",
+        "snippet": "Legislation to renew the property tax exclusion stalled, so new solar and battery systems in California become taxable on January 1, 2027.",
+        "brief": "California's decades-old property tax exclusion for residential and business solar and battery systems failed to advance in the legislature, so systems completed on or after January 1, 2027 would face property tax assessments unless lawmakers pass emergency legislation. Advocates estimate a conservative $50,000 solar-plus-storage project would add about $550 a year, though bills would not arrive until 2028. Counties and the State Board of Equalization have not finalized valuation rules yet.",
+        "basis": "article",
+        "why": "Home turf: property tax hits Californian solar and storage economics from 2027",
+        "eventKey": "california-solar-battery-property-tax-jan-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "c2452dc8",
+        "section": "cleantech",
+        "title": "A hotly contested auction caps off a messy year at PJM",
+        "lang": "en",
+        "source": "Latitude Media",
+        "url": "https://latitudemedia.com/news/a-hotly-contested-auction-caps-off-a-messy-year-at-pjm",
+        "publishedAt": "2026-12-16T20:27:45.000Z",
+        "snippet": "PJM's December capacity auction ran as scheduled despite a turbulent year for the grid operator, with contested results shaping power supply pricing.",
+        "brief": "PJM's latest capacity auction closed recently, and its results are not due until December 22. Analysts expect the price to hit the ceiling again and land several gigawatts below the target. Meanwhile, consumer advocates from Maryland, New Jersey, and Washington D.C. have asked a federal appeals court to overturn the process, objecting to 15-year contracts and claiming households, not data centers, would bear the expense.",
+        "basis": "article",
+        "why": "PJM capacity prices set the signal for storage and generation",
+        "eventKey": "pjm-december-capacity-auction-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "99d9fc0d",
+        "section": "cleantech",
+        "title": "Georgia PSC orders large load customers to cover additional fuel costs",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040",
+        "publishedAt": "2026-12-16T16:14:20.000Z",
+        "snippet": "Large-load customers such as data centres will pay added fuel costs so existing ratepayers are shielded from them.",
+        "brief": "Georgia's Public Service Commission has ordered large-load customers, such as data centers, to pay the additional fuel costs they create. The aim is to keep those expenses from being passed on to existing ratepayers. A PSC spokesperson, Tom Krause, described the decision as a way to ensure data centers do not shift costs, including fuel costs, onto current customers.",
+        "basis": "summaries",
+        "why": "Template for making data centres pay their own fuel costs",
+        "eventKey": "georgia-psc-data-center-fuel-costs-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "f2ef43f7",
+        "section": "cleantech",
+        "title": "Rising costs, new risks",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/16/rising-costs-new-risks",
+        "publishedAt": "2026-12-16T17:00:00.000Z",
+        "snippet": "Roth analysts see a narrow window to extend the ITC and 45X credits, with data-centre demand and Chinese export controls reshaping the market.",
+        "brief": "Analysts at Roth Capital Partners argue that US solar and storage tax credits, the investment tax credit and 45X, could realistically be extended, but only within a short timeframe. Missing that window would be costlier than much of the industry currently assumes. Rising demand from data centers, tighter trade enforcement, and fresh Chinese export restrictions are also reshaping the market.",
+        "basis": "summaries",
+        "why": "ITC and 45X extension window shapes US manufacturing bets",
+        "eventKey": "roth-itc-45x-extension-window-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "938a3315",
+        "section": "ai",
+        "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+        "publishedAt": "2026-12-16T14:45:28.000Z",
+        "snippet": "Chip export controls and disagreements over AI are straining the US-China relationship after Trump's four meetings with Xi, despite efforts to make China a partner.",
+        "brief": "President Trump has met Xi Jinping four times with the aim of making China a partner, but the source says that goal is under strain. Disputes over export controls on advanced computer chips and differing approaches to artificial intelligence are fueling anxieties between the two countries. The feed summary does not give further detail on the Nvidia matter or specific outcomes, so the wider effect on the détente remains unclear.",
+        "basis": "summaries",
+        "why": "Chip export fights now threaten the wider US-China détente",
+        "eventKey": "nvidia-scandal-us-china-detente",
+        "alsoCovered": []
+      },
+      {
+        "id": "85029cae",
+        "section": "ai",
+        "title": "State AGs say they don’t need new laws to rein in frontier AI",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+        "publishedAt": "2026-12-16T20:48:54.000Z",
+        "snippet": "Four state attorneys general are using existing negligence and nuisance law against frontier AI developers instead of waiting for new statutes.",
+        "brief": "A bipartisan group of state attorneys general, including those from New Mexico, Rhode Island, Kentucky, and New Hampshire, sued major AI developers such as Alphabet, Anthropic, OpenAI, Meta, and several Chinese firms. They rely on existing doctrines like public nuisance, negligence, and abnormally dangerous activities, and ask a federal judge to halt release of high-risk AI systems until independent safety verification. The case matters because it tests whether current law can regulate frontier AI without waiting for Congress.",
+        "basis": "article",
+        "why": "Negligence and nuisance theories could expose labs without new statutes",
+        "eventKey": "state-ags-frontier-ai-existing-laws",
+        "alsoCovered": []
+      },
+      {
+        "id": "6b85e865",
+        "section": "ai",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "lang": "en",
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "publishedAt": "2026-12-16T20:03:38.000Z",
+        "snippet": "DeepMind announces upgrades to Gemini Live aimed at more natural, full-duplex voice conversation.",
+        "brief": "Google DeepMind has launched two new voice-and-video conversation models, Gemini Live 1 and Gemini Live Duplex 1. Duplex 1 handles simultaneous watching, listening and speaking, so users can interrupt or react without waiting their turn, and it ranks first overall on the Artificial Analysis Speech-to-Speech Index. Gemini Live 1 is rolling out now in the Gemini app on mobile, while both models are available in Google AI Studio.",
+        "basis": "article",
+        "why": "Full-duplex voice raises the bar for real-time agent interfaces",
+        "eventKey": "deepmind-gemini-live-duplex-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "eefb31c7",
+        "section": "ai",
+        "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/cr782p8756ggo",
+        "publishedAt": "2026-12-16T21:15:58.000Z",
+        "snippet": "Google agreed to a record $1bn settlement and will let schools use its search even if they ban AI tools.",
+        "brief": "Google agreed to pay a record $1bn to the US Federal Trade Commission to settle a case claiming it pushed AI tools on children without parental consent. The penalty is the largest the FTC has imposed under the Children's Online Privacy Protection Act, surpassing the previous TikTok settlement. Google says schools can use a search version without AI features, and parents can switch off those features at home, in the coming months.",
+        "basis": "article",
+        "why": "Record FTC penalty signals limits on pushing AI to minors",
+        "eventKey": "google-1bn-settlement-ai-tools-children",
+        "alsoCovered": []
+      },
+      {
+        "id": "9e1668c6",
+        "section": "ai",
+        "title": "Dynamic Weird Machine Programming",
+        "lang": "en",
+        "source": "OpenAI",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "publishedAt": "2026-12-15T18:00:00.000Z",
+        "snippet": "OpenAI's model reportedly found that some NGINX HTTP/2 flaws are more reliably exploitable than previously assumed, which matters for defenders patching servers.",
+        "brief": "OpenAI reports that a reasoning model can adapt a live exploit against an NGINX HTTP/2 vulnerability, reaching code execution in every trial where a conventional fixed exploit failed. The model reads the target's disclosed heap state, decides what to inspect next, and chooses a new path instead of stopping. OpenAI argues defenders should include AI-assisted testing in triage and may need to raise CVSS scores where exploitability is higher than assumed.",
+        "basis": "article",
+        "why": "Frontier model doing real exploit research on NGINX shows offensive capability",
+        "eventKey": "openai-nginx-http2-vulnerability-exploitability",
+        "alsoCovered": []
+      },
+      {
+        "id": "fa169666",
+        "section": "ai",
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "publishedAt": "2026-12-16T16:33:19.000Z",
+        "snippet": "OpenAI's head of Codex argues agent systems need simpler designs to reliably complete real-world tasks.",
+        "brief": "OpenAI's head of core products, Thibault Sottiaux, says the company wants to make agentic AI as simple as possible in 2027 by folding many ChatGPT capabilities into a single interface, such as merging ChatGPT with ChatGPT Work. The strategy aims to widen its customer base and push further into enterprise work, even as cybersecurity incidents and lawsuits raise public safety concerns about the company's more capable models.",
+        "basis": "article",
+        "why": "Codex lead's design advice relevant to your multi-agent pipelines",
+        "eventKey": "openai-simpler-ai-agents-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "61f52dc4",
+        "section": "world",
+        "title": "Sheinbaum insiste en seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre del G-20",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/mexico/2026-12-16/sheinbaum-insiste-en-seguir-trabajando-por-un-acuerdo-comercial-con-estados-unidos-tras-la-cumbre-del-g-20.html",
+        "publishedAt": "2026-12-16T15:09:41.000Z",
+        "snippet": "Sheinbaum says USMCA stays in force for 10 more years and rules out a trade deal with Brazil.",
+        "brief": "Mexican President Claudia Sheinbaum says she will keep working toward a trade agreement with the United States after the G-20 summit. She points out that the USMCA, the T-MEC in Spanish, remains in force for another 10 years, and she argues Mexico has the most favorable relationship with the Trump administration. She also ruled out a separate trade deal with Brazil.",
+        "basis": "summaries",
+        "why": "Sheinbaum bets on USMCA continuity, shuns Brazil pivot",
+        "eventKey": "sheinbaum-trade-deal-us-after-g20",
+        "alsoCovered": []
+      },
+      {
+        "id": "b9d30c77",
+        "section": "world",
+        "title": "Mexico seeks a slice of the chip business in Arizona",
+        "originalTitle": "México va por una rebanada del negocio de los chips en Arizona",
+        "lang": "es",
+        "source": "Expansión",
+        "url": "https://expansion.mx/economia/2026/12/16/mexico-negocio-chips-arizona",
+        "publishedAt": "2026-12-16T18:44:33.000Z",
+        "snippet": "Mexico's Economy Secretary Ebrard signed a Phoenix agreement to identify suppliers and train technicians for Arizona's chip industry.",
+        "brief": "Mexico's economy secretary Marcelo Ebrard signed an agreement in Phoenix to link Arizona chip plants with Mexican suppliers of software, testing, packaging and distribution. The partners will draft a 12-month work plan under FUMEC supervision, starting with a supplier map and a pilot semiconductor project. Ebrard estimated Mexico's share of electronics content at about 7 percent and said it hopes to pass 10 percent, though location and timing are still undefined.",
+        "basis": "article",
+        "why": "Nearshoring play: Mexico positions suppliers for Arizona's chip fabs",
+        "eventKey": "mexico-arizona-semiconductor-agreement-ebrard",
+        "alsoCovered": []
+      },
+      {
+        "id": "a56f0060",
+        "section": "world",
+        "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+        "publishedAt": "2026-12-16T20:51:12.000Z",
+        "snippet": "",
+        "brief": "Washington has pressured other nations away from trading with Cuba, and as a result the United States has become the island's leading provider of fuel and food. Officials in Havana now rely on American shipments to a degree not seen since the 1959 revolution. The shift signals that economic control is already shifting toward Washington, even as the broader policy aims remain contested.",
+        "basis": "summaries",
+        "why": "US economic grip on Cuba reshapes Latin American dynamics",
+        "eventKey": "us-cuba-trade-squeeze-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "762cbe21",
+        "section": "world",
+        "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+        "publishedAt": "2026-12-16T17:13:29.000Z",
+        "snippet": "The justices will decide whether bans on high-capacity magazines are constitutional, a major Second Amendment test.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Major Second Amendment test could overturn California's magazine ban",
+        "eventKey": "scotus-high-capacity-magazine-bans-review-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "66d5a165",
+        "section": "world",
+        "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/c8wy599yl94no",
+        "publishedAt": "2026-12-16T19:26:16.000Z",
+        "snippet": "Jesus Ochoa faces a murder charge in the killing of a US citizen, and a nationwide warrant now seeks his arrest.",
+        "brief": "A Hennepin County arrest warrant now reaches across the country for Jesus Ochoa, a 44-year-old immigration agent charged with two counts of murder in the killing of nurse Alex Pretti during January protests in Minneapolis. Prosecutors say Ochoa fired eight shots and that he was still at large, believed to be living in Texas. If he refuses to surrender, officials plan to pursue extradition, and his lawyers could argue federal immunity under the supremacy clause.",
+        "basis": "article",
+        "why": "State-federal standoff escalates as Minnesota seeks agent's arrest",
+        "eventKey": "alex-pretti-death-ice-agent-charged",
+        "alsoCovered": []
+      },
+      {
+        "id": "5fa1eac5",
+        "section": "world",
+        "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+        "publishedAt": "2026-12-16T14:04:56.000Z",
+        "snippet": "Violence at Tuesday's anti-government protests in Jerusalem drew condemnation, with Eisenkot blaming incitement tied to Netanyahu's campaign against Arab-led parties.",
+        "brief": "Prime Minister Gadi Eisenkot blamed Tuesday's violence in Jerusalem on inflammatory rhetoric, saying demonstrators had crossed a serious boundary by assaulting passers-by and drivers. He pointed to his predecessor, Benjamin Netanyahu, who for weeks has been portraying Arab-led parties in harsh terms. The report does not detail the victims' backgrounds beyond that framing, so the exact scope of the attacks remains unclear.",
+        "basis": "summaries",
+        "why": "Israeli election campaign turning violent against Arab citizens",
+        "eventKey": "israel-jerusalem-protest-violence-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "BBC",
+            "url": "https://bbc.co.uk/news/articles/ckj05l606jggo"
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 29,
+      "failed": [
+        "hacker-news",
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2874,
+      "fresh": 353,
+      "classified": 353,
+      "kept": 261,
+      "stories": 246,
+      "candidates": 48,
+      "picked": 22,
+      "briefs": 20
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 167478,
+      "outputTokens": 49196,
+      "costUsd": 0.1166
+    },
+    "notes": []
+  }
+}
