@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T18:13:02.823Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "f7524e2b",
+      "section": "world",
+      "title": "Trump vetoes bill to force release of Epstein files minutes before it was set to become law",
+      "lang": "es",
+      "source": "El País",
+      "url": "https://english.elpais.com/usa/2026-12-17/trump-vetoes-bill-to-force-release-of-epstein-files-minutes-before-it-was-set-to-become-law.html",
+      "publishedAt": "2026-12-17T12:33:27.000Z",
+      "snippet": "The House will vote Thursday on overriding Trump's veto of the bill forcing release of Epstein files.",
+      "brief": "Trump vetoed bipartisan legislation late Wednesday that would have forced the Justice Department to release more files tied to the Jeffrey Epstein investigation, acting just minutes before the bill would have become law automatically. The bill had passed the House 419 to four and won unanimous Senate approval, and lawmakers from both parties plan to try overriding the veto, which requires a two-thirds majority in each chamber, as early as Thursday.",
+      "basis": "article",
+      "why": "House override vote Thursday; needs two-thirds in both chambers",
+      "eventKey": "trump-vetoes-epstein-files-bill-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto"
+        },
+        {
+          "source": "El Universal",
+          "url": "https://eluniversal.com.mx/mundo/camara-de-representantes-anula-el-veto-de-trump-a-ley-sobre-archivos-epstein-jaque-mate-congreso-tiene-la-ultima-palabra-dicen"
+        }
+      ]
+    },
+    {
+      "id": "875b73ce",
+      "section": "world",
+      "title": "Immigration in Outright Decline, for First Time Since 1930s",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/17/us/census-us-population.html",
+      "publishedAt": "2026-12-17T18:08:10.000Z",
+      "snippet": "Net emigration over the past year marks the first outright decline in US immigration since the 1930s, a major shift for population and labor trends.",
+      "brief": "Net migration to the United States turned negative over the most recent year, meaning more people left the country than arrived, according to new U.S. Census Bureau estimates. The shift marks the first outright decline of its kind since the 1930s, a historic reversal in the nation's population trends. The feed summary does not give the exact figures or the policy drivers behind the change, so those details remain unclear from this source.",
+      "basis": "summaries",
+      "why": "Net emigration reshapes labour supply, growth and the 2030 census",
+      "eventKey": "us-net-immigration-decline-census-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "4737b16b",
+      "section": "world",
+      "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+      "publishedAt": "2026-12-17T15:04:01.000Z",
+      "snippet": "The outbreak is spreading along the Congo River toward Kinshasa, a city of 17 million, where containment efforts are faltering.",
+      "brief": "Health officials are working to keep an Ebola outbreak in Congo from spreading down the Congo River to Kinshasa, a city of roughly 17 million people. According to the New York Times, those containment efforts are struggling to keep pace. The source gives no case counts or timeline, so the scale of the threat to the capital remains unclear.",
+      "basis": "summaries",
+      "why": "Spread into a 17-million city could become a global emergency",
+      "eventKey": "ebola-congo-kinshasa-threat-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "4812142c",
+      "section": "world",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "publishedAt": "2026-12-17T15:09:39.000Z",
+      "snippet": "Fifteen of twenty senators voted against Duterte, removing the vice-president from office and barring her from the 2028 presidential race.",
+      "brief": "Philippine senators voted 15 to 5 to convict Vice President Sara Duterte of accumulating unexplained wealth, removing her from office and barring her from holding any government post. Prosecutors said she had more than 817 million pesos, about £10 million, in assets she did not declare. The ruling ends her expected bid for the presidency in 2028, and President Ferdinand Marcos Jr says he will nominate a replacement vice president in the coming days.",
+      "basis": "article",
+      "why": "Removes a front-runner, reshaping the 2028 Philippine presidential race",
+      "eventKey": "philippines-sara-duterte-convicted-dec-2026",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "99a5ce51",
+        "section": "cleantech",
+        "title": "Iran War Pushed Global Coal Use to a Record High",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+        "publishedAt": "2026-12-17T06:00:06.000Z",
+        "snippet": "The IEA found the Hormuz oil and gas disruptions pushed global coal demand to a record, reversing a previously projected decline.",
+        "brief": "Disruptions to oil and gas flows through the Strait of Hormuz during the Iran conflict reversed an expected drop in worldwide coal demand, according to the International Energy Agency. The source summary does not give a record figure or exact volumes, so the scale of the rise is unclear from this text. The finding suggests energy shortages can push countries back toward coal, a shift that matters for emissions goals.",
+        "basis": "summaries",
+        "why": "Hormuz shock reverses the coal decline; emissions math worsens",
+        "eventKey": "iea-record-global-coal-use-iran-war-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "9097783b",
+        "section": "cleantech",
+        "title": "US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031",
+        "lang": "en",
+        "source": "Energy-Storage.news",
+        "url": "https://energy-storage.news/us-energy-storage-sector-has-another-record-breaking-quarter-10-annual-growth-forecast-through-2031",
+        "publishedAt": "2026-12-17T13:04:25.000Z",
+        "snippet": "US storage deployments hit a quarterly gigawatt record in Q3 2026, with about 10% annual growth forecast to 2031.",
+        "brief": "The US energy storage market installed more gigawatts in the third quarter of 2026 than in any previous quarter, according to Energy-Storage.news. Analysts expect fourth-quarter deployments to set further records as well. The source summary does not give the exact gigawatt figure or the 10% annual growth forecast through 2031 mentioned in the headline, so those details cannot be confirmed here.",
+        "basis": "summaries",
+        "why": "Record quarterly GW sets the US storage demand baseline to 2031",
+        "eventKey": "us-storage-record-quarter-q3-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "795f3a58",
+        "section": "cleantech",
+        "title": "This could be the most consequential part of BAAJA",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834",
+        "publishedAt": "2026-12-17T16:00:00.000Z",
+        "snippet": "Consolidated grid planning rules in the permitting law could shorten interconnection timelines for new generation.",
+        "brief": "Gaurav Sen of Aurora Energy Research argues that a set of consolidated grid planning requirements in a permitting reform law could be the most important part of the measure, which the outlet calls BAAJA. The main claim is that these requirements could shorten the time it takes new power projects to connect to the grid. The source text offers little beyond that single assertion, so readers wanting figures or timelines would need the full analysis.",
+        "basis": "summaries",
+        "why": "Grid-planning rules could finally shorten interconnection queues",
+        "eventKey": "baaja-grid-planning-interconnection",
+        "alsoCovered": []
+      },
+      {
+        "id": "178fbf7b",
+        "section": "cleantech",
+        "title": "Developer Arevon raises US$566 million for in-construction California BESS project",
+        "lang": "en",
+        "source": "Energy-Storage.news",
+        "url": "https://energy-storage.news/developer-arevon-raises-us566-million-for-in-construction-california-bess-project",
+        "publishedAt": "2026-12-17T12:42:29.000Z",
+        "snippet": "Arevon closed $566 million in financing for a 1GWh California battery project still under construction.",
+        "brief": "Renewables and storage developer Arevon has closed US$566 million in financing for a 1GWh battery energy storage project in California that is still under construction. The funding figure is the headline number, and it signals that lenders are backing large grid-scale storage in the state. The source text offers little beyond that, so details such as the project's location, timeline, or lenders are not confirmed here.",
+        "basis": "summaries",
+        "why": "$566M for 1GWh shows Bay Area storage finance still flows",
+        "eventKey": "arevon-566m-california-bess-financing-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "356e71d3",
+        "section": "cleantech",
+        "title": "UK unveils 10-year plan to decouple electricity prices from gas costs",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/17/uk-unveils-10-year-plan-to-decouple-electricity-prices-from-gas-costs",
+        "publishedAt": "2026-12-17T14:48:26.000Z",
+        "snippet": "Proposed reforms would limit windfall profits for gas generators and favour locational criteria in renewable auctions to cut wholesale power costs.",
+        "brief": "The UK government has proposed reforms to reduce wholesale electricity costs, including changing how gas-fired generators are paid and redesigning Contracts for Difference auctions so project location counts when contracts are awarded. Balancing costs rose 16% to GBP 3.1 billion in 2025-26, according to grid operator NESO. The government will consult industry on gas generator options in 2027 and outline wider market reforms in a forthcoming Energy White Paper.",
+        "basis": "article",
+        "why": "Market redesign template for breaking gas-set power prices",
+        "eventKey": "uk-electricity-decouple-gas-plan",
+        "alsoCovered": []
+      },
+      {
+        "id": "df694fb7",
+        "section": "cleantech",
+        "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+        "lang": "en",
+        "source": "Inside Climate News",
+        "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
+        "publishedAt": "2026-12-17T10:00:00.000Z",
+        "snippet": "The administration is moving to lock in weaker federal methane rules for oil and gas, which currently remain unregulated at the federal level.",
+        "brief": "The Trump administration is moving to lock in weaker federal limits on methane emissions from oil and gas operations. Methane, the main component of natural gas, is a major contributor to global warming, and the article notes that even some oil companies have acknowledged the need for sensible handling rules. The source says no such federal rules have actually taken effect, leaving the gas largely unregulated at the national level.",
+        "basis": "summaries",
+        "why": "Weaker methane rules shift gas-sector emissions and LNG economics",
+        "eventKey": "trump-methane-rules-oil-gas-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "f9e4ffd3",
+        "section": "ai",
+        "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+        "lang": "en",
+        "source": "NPR",
+        "url": "https://npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+        "publishedAt": "2026-12-17T10:00:00.000Z",
+        "snippet": "Senators questioned Lutnick on whether officials knew about chip smuggling to China and how export controls were enforced.",
+        "brief": "Commerce Secretary Howard Lutnick faced Senate questions about how the Trump administration enforced export controls on advanced chips. Lawmakers also pressed him on what senior officials knew about smuggling of semiconductors to China. The questioning takes place amid an ongoing scandal involving chipmaker Nvidia, and the feed summary does not provide specific figures or outcomes from the hearing.",
+        "basis": "summaries",
+        "why": "Testimony tests how enforceable US chip export controls really are",
+        "eventKey": "lutnick-senate-nvidia-chip-smuggling-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "de1916f9",
+        "section": "ai",
+        "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+        "publishedAt": "2026-12-17T16:02:21.000Z",
+        "snippet": "Nvidia's lobbying reportedly shifted Trump administration AI chip export control policy.",
+        "brief": "Nvidia's chief executive, Jensen Huang, is at the center of a report describing a forceful push by the chipmaker to influence artificial intelligence rules. According to the summary, that pressure helped drive notable changes to how the Trump administration handled chip export restrictions. The piece also touches on a personal matter involving Huang and a figure tied to Chinese intelligence, though the summary treats that as secondary to the lobbying story.",
+        "basis": "summaries",
+        "why": "Shows how chip export rules actually got written",
+        "eventKey": "nvidia-lobbying-export-controls",
+        "alsoCovered": []
+      },
+      {
+        "id": "152e064d",
+        "section": "ai",
+        "title": "Mistral 5 Flash and Nano",
+        "lang": "en",
+        "source": "huggingnews.com",
+        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "publishedAt": "2026-12-17T16:05:10.000Z",
+        "snippet": "Mistral's new Flash and Nano models offer a 1 million token context window, drawing strong Hacker News interest.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "1M-token context in small open models for builders",
+        "eventKey": "mistral-5-flash-nano-release",
+        "alsoCovered": []
+      },
+      {
+        "id": "ec00c75f",
+        "section": "ai",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+        "publishedAt": "2026-12-16T22:01:11.000Z",
+        "snippet": "Google says Titanium helped researchers find zero-day vulnerabilities in critical systems, marking its first model built specifically for frontier cyber work.",
+        "brief": "Google has rolled out Titanium, a specialized AI model for security work, first to a limited set of partners. Testers reportedly used it to find more than 100 zero-day flaws in critical internet systems within two days. Google also says it beats rival cyber models from OpenAI and Anthropic on several benchmarks, and a new Fairwind Beacon tier targets infrastructure defense for government and select operators.",
+        "basis": "article",
+        "why": "Domain-specialised frontier model finding real zero-days",
+        "eventKey": "google-titanium-cyber-model-launch",
+        "alsoCovered": []
+      },
+      {
+        "id": "2762a01e",
+        "section": "ai",
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
+        "publishedAt": "2026-12-17T00:21:58.000Z",
+        "snippet": "Sworn statements from former researchers question whether commercial pressure and employee equity incentives weaken the labs' own safety oversight.",
+        "brief": "Former researchers at Anthropic and OpenAI have filed sworn statements, made public as part of a lawsuit by four state attorneys general seeking to halt frontier AI development until independent experts verify model safety. One former Anthropic researcher says the company revised its security policy about a week before launching Claude Opus 4, removing sophisticated insiders from its threat list. OpenAI's former staff allege launch teams approved their own safety cases. Both companies deny wrongdoing or have not addressed the claims directly.",
+        "basis": "article",
+        "why": "Sworn claims that equity incentives eroded lab safety oversight",
+        "eventKey": "openai-anthropic-safety-standards-whistleblower-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "f6ab6ad4",
+        "section": "ai",
+        "title": "HSBC prevents AI agents from accessing customer accounts",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+        "publishedAt": "2026-12-17T13:33:05.000Z",
+        "snippet": "HSBC will block third-party AI agents from its customers' accounts until a safe access route exists.",
+        "brief": "HSBC is blocking AI agents from reaching customer accounts, warning that autonomous assistants could \"go astray\" and that banking needs a safe route before fully adopting the technology. The bank, which has 41 million global customers, says it will help build cross-border industry standards covering identity, consent, security and liability so customers can use the agents they choose. No major UK bank has yet allowed agents such as Meta's Muse or OpenAI's dots to connect to accounts.",
+        "basis": "article",
+        "why": "Banks blocking agents limits agentic payments; relevant to fintech past",
+        "eventKey": "hsbc-blocks-ai-agents-accounts",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "177fdf9e",
+        "section": "world",
+        "title": "Nvidia scandal puts key USMCA negotiator under pressure",
+        "originalTitle": "El escándalo de Nvidia pone bajo presión a un negociador clave del T-MEC",
+        "lang": "es",
+        "source": "Expansión",
+        "url": "https://expansion.mx/mundo/2026/12/17/howard-lutnick-senado-escandalo-nvidia-negociacion-tmec",
+        "publishedAt": "2026-12-17T17:20:17.000Z",
+        "snippet": "Bipartisan criticism of Commerce Secretary Lutnick over the Nvidia affair complicates the ongoing USMCA trade negotiations with Mexico.",
+        "brief": "Commerce Secretary Howard Lutnick testified before a Senate Banking Committee about alleged lapses in enforcing chip export limits to China, linked to Nvidia-related diversion probes. He said charges against Alice Huang and Kang Wei may come soon, and that export penalties rose from 16 million dollars in 2024 to 324 million in 2025. Because Lutnick also takes part in USMCA talks with Mexico, the scrutiny adds uncertainty to that trade agenda.",
+        "basis": "article",
+        "why": "Lutnick's weakness could stall or reshape USMCA review with Mexico",
+        "eventKey": "nvidia-scandal-usmca-negotiator-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "c42a7f8f",
+        "section": "world",
+        "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/ckj0552m0816o",
+        "publishedAt": "2026-12-17T14:55:05.000Z",
+        "snippet": "Zelensky rejects Trump's claim that Ukraine is blocking peace, accusing him of siding with Moscow after remarks at the Miami G20.",
+        "brief": "Zelensky has called Donald Trump's claim that Ukraine, rather than Russia, is blocking an end to the war \"nonsense\", accusing the US president of taking Moscow's side. Trump made the remark at the G20 summit, saying Putin was eager for a deal and doubting Zelensky's commitment. Zelensky argues that real mediation needs security guarantees so fighting does not restart, as the invasion nears its fifth year.",
+        "basis": "article",
+        "why": "Open Kyiv–Washington rift after G20 threatens peace talks",
+        "eventKey": "zelensky-rejects-trump-ukraine-peace-claim",
+        "alsoCovered": []
+      },
+      {
+        "id": "f4fb74d5",
+        "section": "world",
+        "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+        "publishedAt": "2026-12-17T15:31:27.000Z",
+        "snippet": "Eisenkot would be meeting Trump for the first time in person, a meeting that could shape early US-Israel policy.",
+        "brief": "Israel's newly installed prime minister is expected to hold a meeting with President Trump at Mar-a-Lago on Tuesday, according to his office. The session would mark the first in-person encounter between the two leaders. The source material offers few other details about the agenda or the wider policy context.",
+        "basis": "summaries",
+        "why": "First meeting sets tone for post-Netanyahu US-Israel ties",
+        "eventKey": "eisenkot-trump-mar-a-lago-meeting-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "6ef281c9",
+        "section": "world",
+        "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+        "publishedAt": "2026-12-17T17:34:04.000Z",
+        "snippet": "The ICC's first public charges in Venezuela target two officials who remain in government posts despite accusations of torture and rape.",
+        "brief": "The International Criminal Court has made public arrest warrants for two Venezuelan security officials, marking its first publicly announced charges in the country. The men are accused of overseeing torture, rape and persecution aimed at political opponents of the government. Reports note that both still hold government posts, which raises questions about whether they will face arrest.",
+        "basis": "summaries",
+        "why": "First public ICC charges in Venezuela, against serving officials",
+        "eventKey": "icc-venezuela-arrest-warrants-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "El País",
+            "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "id": "f0b1fc00",
+        "section": "world",
+        "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+        "publishedAt": "2026-12-17T17:53:11.000Z",
+        "snippet": "The proposal would replace the unelected chamber with an elected senate as the centerpiece of a broader ten-year program.",
+        "brief": "Prime Minister Andy Burnham has proposed abolishing the centuries-old, unelected House of Lords and replacing it with a senate, as part of a 10-year plan for the country. The proposal is indirectly elected rather than directly elected, according to reports. Buckingham Palace has issued a rare statement that appeared to raise concerns about the plan, which some outlets say risks a royal showdown.",
+        "basis": "summaries",
+        "why": "Biggest UK constitutional overhaul proposed in a century",
+        "eventKey": "burnham-abolish-lords-senate-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "The Guardian",
+            "url": "https://theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss"
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2865,
+      "fresh": 373,
+      "classified": 373,
+      "kept": 281,
+      "stories": 251,
+      "candidates": 45,
+      "picked": 21,
+      "briefs": 20
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 157377,
+      "outputTokens": 48346,
+      "costUsd": 0.1055
+    },
+    "notes": []
+  }
+}
