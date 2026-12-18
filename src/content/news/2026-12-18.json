@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T17:58:50.978Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "4794d7ad",
+      "section": "world",
+      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+      "lang": "en",
+      "source": "NPR",
+      "url": "https://npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+      "publishedAt": "2026-12-18T12:24:39.000Z",
+      "snippet": "Congress overrode the president's veto, so the Epstein files release bill becomes law; Mangione faces a possible life sentence.",
+      "brief": "Congress voted to override President Trump's veto of a bill that compels the release of more files related to Jeffrey Epstein, with both chambers reaching the two-thirds majority needed. The measure will now become law without the president's signature. The source material also notes that Luigi Mangione could face life in prison for the killing of Brian Thompson, though it offers few details on his upcoming sentencing.",
+      "basis": "summaries",
+      "why": "Rare veto override forces the files out; watch the release timeline",
+      "eventKey": "congress-overrides-epstein-veto-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response"
+        }
+      ]
+    },
+    {
+      "id": "a790bed7",
+      "section": "world",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cvglrr7804rro",
+      "publishedAt": "2026-12-18T15:16:26.000Z",
+      "snippet": "Russian officials said train services were suspended after the strike, but the scale of the damage remains unclear.",
+      "brief": "Ukraine attacked the Crimean Bridge overnight, according to Russian-installed Crimea head Sergei Aksyonov, who said train services were halted before Russia's transport ministry said they had resumed. Russia blamed enemy drones and Deputy Prime Minister Marat Khusnullin said no critical damage was caused, with no injuries reported. The strike follows last month's attack that destroyed a road section and one arch, and Kyiv has repeatedly targeted the bridge, a key supply route to Crimea.",
+      "basis": "article",
+      "why": "Second hit on Crimea's supply link in weeks as peace talks stall",
+      "eventKey": "ukraine-strikes-crimea-bridge-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "El País",
+          "url": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "13bc405c",
+      "section": "world",
+      "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+      "publishedAt": "2026-12-18T00:44:03.000Z",
+      "snippet": "The ban would cover vehicles and key software and hardware linked to China, Russia, Iran or North Korea, and would move to the president for signature.",
+      "brief": "The US House passed the Connected Vehicle Security Act 405-7 on Thursday after the Senate approved it unanimously, and the bill now awaits Trump's signature. It would ban imports, manufacture and sales of vehicles and related software tied to China, Russia, Iran or North Korea for at least 15 years, with Chinese heavy-duty trucks and buses covered by 2032. Lawmakers cite national security and data concerns, while critics warn it will keep out low-cost electric vehicles.",
+      "basis": "article",
+      "why": "An 18-year lockout would reshape global auto trade and US-China ties",
+      "eventKey": "us-ban-chinese-cars-bill-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "d02371a0",
+      "section": "world",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "lang": "en",
+      "source": "NPR",
+      "url": "https://npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "publishedAt": "2026-12-18T15:53:15.000Z",
+      "snippet": "The farm bill delays cuts to federal SNAP food aid by two years and adds several benefit provisions.",
+      "brief": null,
+      "basis": "summaries",
+      "why": "Food aid cuts for millions are pushed past the next election",
+      "eventKey": "congress-passes-farm-bill-snap-delay-dec-2026",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "107cd402",
+        "section": "cleantech",
+        "title": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/construction-begins-on-large-gas-plant-with-carbon-capture-possibly-a-firs/886295",
+        "publishedAt": "2026-12-18T15:13:01.000Z",
+        "snippet": "The 400 MW plant, backed by Google, would capture over 2 million tons of CO2 a year at a build cost above $7,000/kW.",
+        "brief": "Construction has started on the Broadwing Energy Center, a 400-megawatt gas-fired power plant outside Decatur, Illinois, backed by Google. The facility is designed to capture and store more than 2 million tons of carbon dioxide each year on site. An analysis by Jefferies puts its build cost above $7,000 per kilowatt, a figure that helps show how expensive such projects are.",
+        "basis": "summaries",
+        "why": "Above $7,000/kW sets a hard cost benchmark for gas CCS",
+        "eventKey": "broadwing-gas-carbon-capture-construction",
+        "alsoCovered": []
+      },
+      {
+        "id": "5a7c3670",
+        "section": "cleantech",
+        "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
+        "lang": "en",
+        "source": "Inside Climate News",
+        "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium",
+        "publishedAt": "2026-12-17T23:36:04.000Z",
+        "snippet": "Georgia's Public Service Commission voted to make data centers pay costs, responding to rising electricity bills tied to data-centre growth.",
+        "brief": "Georgia has emerged as one of the nation's top destinations for data center construction, and the sector's expansion is not slowing. Rising worry about power bills and the heavy electricity needs of these facilities is prompting regulators to scrutinize that growth more closely. The state's Public Service Commission recently voted to require data centers to bear more of their own power costs, a shift that could shape how future projects are financed.",
+        "basis": "summaries",
+        "why": "Shifting data-centre grid costs off ratepayers changes siting economics",
+        "eventKey": "georgia-psc-data-centers-pay-costs-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "c35ba429",
+        "section": "cleantech",
+        "title": "UK government pauses grid connection offers beyond 2030",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/18/uk-government-pauses-grid-connection-offers-beyond-2030",
+        "publishedAt": "2026-12-18T14:08:53.000Z",
+        "snippet": "Projects due to connect after 2030 are frozen because the queue far exceeds deployment targets, which the government says risks needless grid spending.",
+        "brief": "The UK government has put a hold on grid connection offers for projects due to connect after 2030, as part of a reset of the Gate 2 Phase 2 process announced in a December 18 open letter to NESO and network owners. Ministers said the volume of eligible projects is significantly oversubscribed, with around 83 GW of battery storage holding Gate 2 status against a 29 GW target for 2035. Projects with Phase 1 offers up to 2030 are unaffected, and a timetable for further reform is expected in 2027.",
+        "basis": "article",
+        "why": "Queue freeze shows how grids ration access amid speculative projects",
+        "eventKey": "uk-pauses-grid-connections-post-2030",
+        "alsoCovered": []
+      },
+      {
+        "id": "d244e16f",
+        "section": "cleantech",
+        "title": "German Bundesrat approves 2027 renewables law and grid package",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package",
+        "publishedAt": "2026-12-18T15:27:16.000Z",
+        "snippet": "Both laws can now take effect, though key renewables provisions still need European Commission state-aid approval.",
+        "brief": "Germany's Bundesrat, the upper house of parliament representing the federal states, approved the 2027 Renewable Energy Sources Act and the grid connection package at its last session before the Christmas recess. States declined to send the laws to the Mediation Committee, so both can now take effect. However, key EEG 2027 provisions still need state aid approval from the European Commission, and it is unclear whether Brussels will decide before year-end since no deadline applies.",
+        "basis": "article",
+        "why": "Europe's largest market locks in its post-2027 renewables support regime",
+        "eventKey": "germany-eeg-2027-grid-package-bundesrat",
+        "alsoCovered": []
+      },
+      {
+        "id": "4152b003",
+        "section": "cleantech",
+        "title": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+        "lang": "en",
+        "source": "Utility Dive",
+        "url": "https://utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319",
+        "publishedAt": "2026-12-18T16:12:41.000Z",
+        "snippet": "New York's lawsuit targets a 2.8 GW project and is its fourth challenge to federal offshore wind cancellation deals.",
+        "brief": "New York and seven other states have sued the Trump administration over a $1.22 billion settlement that bought back RWE's offshore wind lease off New York's coast. The project would have delivered 2.8 gigawatts, enough to power about 1.8 million homes, and it is the fourth such suit New York has filed. The states argue the payment violates federal laws, including the Administrative Procedure Act, and ask a court to declare the deal unlawful.",
+        "basis": "article",
+        "why": "2.8 GW in limbo; court outcome tests federal power to unwind leases",
+        "eventKey": "ny-offshore-wind-buyback-lawsuit-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "21bd39cf",
+        "section": "cleantech",
+        "title": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
+        "lang": "en",
+        "source": "Canary Media",
+        "url": "https://canarymedia.com/articles/solar/new-tariffs-first-solar-prices",
+        "publishedAt": "2026-12-18T08:30:00.000Z",
+        "snippet": "Federal price floors on imported silicon panels and precursor materials lift U.S. module costs, even for domestic makers not directly hit by the tariffs.",
+        "brief": "The U.S. federal government has set price floors on imported silicon-based solar panels and their precursor materials, marking a new era of trade protection for the solar industry. Officials frame the move as serving the public good, but American consumers are expected to bear higher costs as a result. The source text is truncated, so it does not explain the specific price levels or how First Solar's domestic production factors into the pricing.",
+        "basis": "summaries",
+        "why": "Tariff price floors lift US module costs even for domestic makers",
+        "eventKey": "us-solar-panel-price-floors-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "d0b22151",
+        "section": "ai",
+        "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+        "lang": "en",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+        "publishedAt": "2026-12-18T16:33:45.000Z",
+        "snippet": "Google's new model is said to beat its predecessor Gemini 4 Hydrogen on quality while consuming fewer tokens.",
+        "brief": "Google has released Gemini Helium, a lightweight model that will eventually replace Gemini 4 Hydrogen, which launched only a month earlier. Google says Helium scores 55 on the Artificial Analysis Intelligence Index, five points above Hydrogen, while using fewer tokens and keeping the same API pricing. It is available now in the Gemini app and developer tools, and Hydrogen will remain available alongside it for now.",
+        "basis": "article",
+        "why": "Month-long model cycles and fewer tokens shift your API cost math",
+        "eventKey": "google-gemini-helium-release-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "blog.google",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+          }
+        ]
+      },
+      {
+        "id": "cfb55202",
+        "section": "ai",
+        "title": "GPT‑Live‑1.2 with full-duplex video",
+        "lang": "en",
+        "source": "openai.com",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "publishedAt": "2026-12-18T16:04:39.000Z",
+        "snippet": "OpenAI's new model adds full-duplex video, letting it listen and respond while watching live video at the same time.",
+        "brief": "OpenAI has released GPT-Live-1.2, a voice model that can listen, speak, and watch live video at the same time. It is now the default voice model for paid ChatGPT users, with live video and screen sharing on iOS and Android, and is available to developers in the API. Users stay in control, since the camera only runs when they turn on live video.",
+        "basis": "article",
+        "why": "Full-duplex video opens new real-time agent designs for builders",
+        "eventKey": "openai-gpt-live-1-2-release-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "eded5067",
+        "section": "ai",
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "publishedAt": "2026-12-18T13:00:03.000Z",
+        "snippet": "Anthropic is offering up to $100 million in grants for scientists to experimentally validate Claude's biology conjectures, testing whether AI-generated hypotheses hold up.",
+        "brief": "Anthropic says teams of its Claude agents generated tens of thousands of potential biology discoveries by analyzing public genomics data, and it is now offering grants of up to $100 million for scientists to test them in the lab. Each conjecture can be awarded to only one applicant, with cash up to $120,000 plus Claude credits. The company says it has preliminary evidence for four of the ideas, and acknowledges some will prove false or already be known.",
+        "basis": "article",
+        "why": "$100M wet-lab test of whether AI hypotheses actually hold",
+        "eventKey": "anthropic-claude-biology-discoveries-grants-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "6b5a7b49",
+        "section": "ai",
+        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+        "publishedAt": "2026-12-17T19:55:41.000Z",
+        "snippet": "Commerce would mandate software that disables export-controlled chips if they are diverted to banned destinations, targeting smuggling into China.",
+        "brief": "At a Senate Banking Committee hearing, Commerce Secretary Howard Lutnick said his department is drafting a rule requiring chip makers to build location-tracking software into export-restricted AI chips that would disable them if they entered China. He said he expects to see it within about a month and named Nvidia, while saying the rule would cover chip companies generally. The article notes that such automatic shutdowns would be far stronger than Nvidia's current optional Fleet Intelligence tool, and that U.S. chipmakers would likely resist it.",
+        "basis": "article",
+        "why": "Kill-switch mandate on GPUs would set a new hardware-level export control",
+        "eventKey": "lutnick-brick-smuggled-chips",
+        "alsoCovered": []
+      },
+      {
+        "id": "ef8c9eef",
+        "section": "ai",
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "publishedAt": "2026-12-18T02:01:55.000Z",
+        "snippet": "Entergy plans seven gas plants to serve Meta's Louisiana data center, raising the prospect of higher customer bills under the new permitting law.",
+        "brief": "Louisiana regulators signed off on Entergy's plan to add seven gas-burning generators to serve Meta's rural data center. Critics, including the Sierra Club, argue the deal breaks the newly enacted bipartisan permitting law because Meta's payments may not fully shield other ratepayers. Even the lone dissenting commissioner doubts the decision complies, so legal challenges appear likely.",
+        "basis": "article",
+        "why": "Seven gas plants for one campus: AI load meets ratepayer bills",
+        "eventKey": "meta-louisiana-data-center-entergy-gas",
+        "alsoCovered": []
+      },
+      {
+        "id": "eb543cbc",
+        "section": "ai",
+        "title": "Thinking Machines launches its real-time AI model in limited preview",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+        "publishedAt": "2026-12-18T01:32:25.000Z",
+        "snippet": "Thinking Machines has opened a limited preview of a real-time model, its first product delivery after a difficult year.",
+        "brief": "Thinking Machines Lab has opened a limited public preview of Inkling Interaction, a real-time model that handles voice, video, and screen sharing and can listen and speak simultaneously. Anyone in the U.S. can try a free web demo, though developers must join a waitlist, and the company plans broader access in coming months. On its own benchmarks it narrowly edges Google's Gemini 4 Live on speech-to-speech scoring, but it responds more slowly.",
+        "basis": "article",
+        "why": "Murati's lab finally ships; signals whether its funding was justified",
+        "eventKey": "thinking-machines-realtime-model-preview",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "e8cf95fa",
+        "section": "world",
+        "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+        "publishedAt": "2026-12-17T22:37:50.000Z",
+        "snippet": "Republicans broke with Trump on the Epstein bill override and on his commerce secretary, derailing a loyalist nominee for a key post.",
+        "brief": "House Republicans joined Democrats to override President Trump's veto of an Epstein-related bill, a rare rebuke from his own party. Lawmakers also grilled Commerce Secretary Howard Lutnick and derailed a loyalist nominee for a key post. Few Republicans appeared worried about angering the president, suggesting his hold on the party may be loosening.",
+        "basis": "summaries",
+        "why": "GOP defections on Lutnick could stall trade and USMCA agenda",
+        "eventKey": "epstein-veto-override-lutnick-republicans-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "d0daa947",
+        "section": "world",
+        "title": "From business groups to the Supreme Court: Samuel García faces more fronts in his Nuevo León crisis",
+        "originalTitle": "De la patronal a la Suprema Corte: Samuel García suma frentes a su crisis en Nuevo León",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/mexico/2026-12-18/de-la-patronal-a-la-suprema-corte-samuel-garcia-suma-frentes-a-su-crisis-en-nuevo-leon.html",
+        "publishedAt": "2026-12-18T09:30:00.000Z",
+        "snippet": "Business groups and a Supreme Court ruling add pressure on Nuevo León governor Samuel García amid an audit-agency probe into misused funds.",
+        "brief": "Nuevo León Governor Samuel García faces mounting pressure after an audit investigation by Mexico's Auditoría Superior de la Federación into alleged diversion of public funds. Business associations have criticized his administration, and a ruling from the Supreme Court has added to the strain. The combined pressure opens the door to a possible political trial, or juicio político, against him.",
+        "basis": "summaries",
+        "why": "Monterrey governor's crisis rattles Mexico's nearshoring hub and its business groups",
+        "eventKey": "samuel-garcia-nuevo-leon-crisis-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "b3fb1d23",
+        "section": "world",
+        "title": "Miliband warns US against renewing hostilities against Iran",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+        "publishedAt": "2026-12-18T17:17:44.000Z",
+        "snippet": "Miliband urged Washington to pursue diplomacy rather than renewed strikes on Iran, citing the war's cost-of-living impact in Britain.",
+        "brief": "UK foreign secretary Ed Miliband, speaking at a Berlin meeting of eight European and Middle Eastern foreign ministers, urged that the Iran conflict end through diplomacy rather than escalation in 2027. He stressed that higher energy bills in Britain and elsewhere show the war is ongoing, contrary to Donald Trump's claim that its economic impact is over. Iran's foreign minister said no serious negotiations are currently underway, leaving the path to peace unclear.",
+        "basis": "article",
+        "why": "Allies fear renewed Iran strikes would reignite energy price shock",
+        "eventKey": "miliband-iran-diplomacy-berlin-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "b0aea885",
+        "section": "world",
+        "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+        "publishedAt": "2026-12-18T09:59:30.000Z",
+        "snippet": "Cyberattacks in Poland and Britain point to Russia's Center 16 escalating from quiet intelligence gathering to disruptive operations.",
+        "brief": "A secretive Russian military unit, known as Center 16, has for years quietly accessed the computer systems of other countries. Recent cyberattacks in Poland and Britain suggest the group has moved toward more aggressive activity, according to experts cited by The New York Times. The source gives no specific figures or details on the targets or damage, so the scale of the shift remains unclear.",
+        "basis": "summaries",
+        "why": "Russian shift to disruptive cyberattacks puts European infrastructure at risk",
+        "eventKey": "russia-center-16-cyberattacks-poland-uk-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "bdfb5832",
+        "section": "world",
+        "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+        "publishedAt": "2026-12-18T10:57:16.000Z",
+        "snippet": "Japan's record defense budget rises 54 percent as Tokyo responds to China's growing military strength.",
+        "brief": "Japan's government, led by Prime Minister Sanae Takaichi, plans to raise its military spending by 54 percent. The increase is presented as part of an effort to counter China's growing military strength. The source text does not confirm the $410 billion total mentioned in the headline, so the reported figure rests on the headline alone.",
+        "basis": "summaries",
+        "why": "54% jump marks Japan's biggest break from postwar defence restraint",
+        "eventKey": "japan-record-defense-spending-dec-2026",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2873,
+      "fresh": 352,
+      "classified": 352,
+      "kept": 257,
+      "stories": 238,
+      "candidates": 47,
+      "picked": 21,
+      "briefs": 20
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 153383,
+      "outputTokens": 44944,
+      "costUsd": 0.1115
+    },
+    "notes": []
+  }
+}
