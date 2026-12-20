@@ -1,0 +1,405 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T17:36:51.634Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "757726c9",
+      "section": "world",
+      "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "publishedAt": "2026-12-20T15:28:15.000Z",
+      "snippet": "Ukraine hit the Kerch bridge with about 200 drones and rockets, halting train traffic, the second attack there in three days.",
+      "brief": "Ukraine struck the Kerch bridge again, its second assault in three days, with reportedly around 200 drones and rockets halting train traffic, according to Crimea's Moscow-installed leader. Kyiv's army said it hit the arch, a support pillar and a joint, and aimed to send the span into the Black Sea. The strikes come amid suspected Russian sabotage in Serbia and drone hits on ships near Romania, raising fears of wider escalation with NATO and the EU.",
+      "basis": "article",
+      "why": "Second hit in three days cuts Russia's key Crimea supply link",
+      "eventKey": "ukraine-kerch-bridge-attack-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "394e5817",
+      "section": "world",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+      "publishedAt": "2026-12-20T11:14:22.000Z",
+      "snippet": "Israeli protests turned violent in Tel Aviv after Netanyahu called for demonstrations against the government.",
+      "brief": null,
+      "basis": "article",
+      "why": "Netanyahu now leading street opposition; watch whether unrest escalates further",
+      "eventKey": "israel-tel-aviv-protests-eisenkot-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+        },
+        {
+          "source": "NPR",
+          "url": "https://npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+        }
+      ]
+    },
+    {
+      "id": "b3830e41",
+      "section": "world",
+      "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "publishedAt": "2026-12-20T11:34:16.000Z",
+      "snippet": "Thousands of Hezbollah supporters demonstrated in Beirut against the Lebanese government in one of the largest rallies in weeks.",
+      "brief": "Supporters of the Iran-backed group Hezbollah gathered in Beirut in one of the biggest rallies in recent weeks, directing their anger at the Lebanese government. Reports describe the protest as part of a widening power struggle, with some outlets calling it the worst clash between the militia and the state in almost twenty years. The episode signals deepening tension over who holds influence in the country.",
+      "basis": "summaries",
+      "why": "Hezbollah tests Beirut government's authority; risk of renewed Lebanese instability",
+      "eventKey": "hezbollah-protests-beirut-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "BBC",
+          "url": "https://bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+        },
+        {
+          "source": "NPR",
+          "url": "https://npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+        }
+      ]
+    },
+    {
+      "id": "c71cdb94",
+      "section": "world",
+      "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+      "publishedAt": "2026-12-20T16:23:06.000Z",
+      "snippet": "The defense authorization bill would be the first in over six decades to fail its annual bipartisan passage, a sign of deep congressional gridlock.",
+      "brief": "The Senate has stalled the annual National Defense Authorization Act, the roughly $1.15 trillion defense policy bill, in a standoff that could break a streak of more than six decades of bipartisan passage. The source summary does not explain what caused the impasse or what happens next, so the details beyond that are not available here. Readers should treat the bill's fate as unresolved until further reporting.",
+      "basis": "summaries",
+      "why": "Defense policy bill has passed every year since 1961; funding uncertain",
+      "eventKey": "senate-blocks-ndaa-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "6ce37cae",
+      "section": "ai",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "lang": "en",
+      "source": "The Verge",
+      "url": "https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "snippet": "OpenAI claims it solved a Millennium Prize problem, which would be a major milestone if independently verified by mathematicians.",
+      "brief": "OpenAI says an internal model helped it solve the Birch and Swinnerton-Dyer conjecture, a problem that has resisted mathematicians for about 60 years. The claim rests on a 900-page manuscript and a proof in Lean, but no independent verification has happened yet. Under Clay Institute rules, a solution must be published and survive at least two years of review before any $1 million prize could be considered.",
+      "basis": "article",
+      "why": "Unverified until mathematicians check; would mark AI doing frontier research",
+      "eventKey": "openai-millennium-prize-claim-dec-2026",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "9069cc8e",
+        "section": "cleantech",
+        "title": "Fervo’s Geothermal Pilot Recovered 70% of Its Water. Cape Targets More Than 99%.",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99",
+        "publishedAt": "2026-12-20T14:31:51.000Z",
+        "snippet": "Fervo's Nevada pilot recovered about 70-77% of circulated water, while its Utah Cape Station expects newer wells to exceed 99%.",
+        "brief": "Fervo Energy's Project Red pilot in Nevada has recovered roughly 70 percent of the water it pushed through its underground geothermal reservoir, with monthly regulatory filings showing recovery mostly between 70 and 77 percent. The company expects its much larger Cape Station project in Utah to recover above 99 percent using newer wells. Because water lost to surrounding rock must be replaced, recovery rates strongly affect how big a geothermal field can be built in arid areas.",
+        "basis": "article",
+        "why": "Water loss is a key cost and permitting risk for enhanced geothermal",
+        "eventKey": "fervo-water-recovery-project-red-cape",
+        "alsoCovered": []
+      },
+      {
+        "id": "c113d647",
+        "section": "cleantech",
+        "title": "Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy",
+        "publishedAt": "2026-12-20T14:56:05.000Z",
+        "snippet": "Congress-restored funding returns California among awardees of the $7 billion regional clean hydrogen hubs program.",
+        "brief": "A federal court ruled that the Trump administration acted illegally when it canceled the $1.2 billion Hydrogen Hubs award to California's ARCHES clean hydrogen network, and ordered the Department of Energy to return the funds. The ruling came from the Northern District of California, but the network has posted no public updates since November 2025 and it is unclear when it can resume. The administration could still appeal to the Supreme Court or ignore the order.",
+        "basis": "article",
+        "why": "California's hydrogen hub funding is back; execution now the real test",
+        "eventKey": "doe-hydrogen-hubs-funding-restored",
+        "alsoCovered": []
+      },
+      {
+        "id": "dc67ea12",
+        "section": "cleantech",
+        "title": "Japan Wants to Beam Solar Power From Orbit. It’s Already Curtailing 2.5 TWh on Earth.",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth",
+        "publishedAt": "2026-12-19T14:45:32.000Z",
+        "snippet": "Japan curtailed 2.5 TWh of installed solar in the first eleven months of 2026 while preparing an orbital solar-beaming test.",
+        "brief": "Japan plans an experimental satellite called OHISAMA, developed by Japan Space Systems for a demonstration targeted in its 2027 fiscal year, designed to beam 720 W of microwave power from about 450 km up. Developers expect the beam to spread across roughly 20 km on the ground, so a receiver would capture only milliwatts, enough at most to briefly light an LED. The article argues that the experiment is useful research but does little to address the cost of commercial orbital power, while Japan's curtailment of existing solar output is…",
+        "basis": "article",
+        "why": "2.5 TWh curtailed shows storage and transmission, not panels, are the bottleneck",
+        "eventKey": "japan-solar-curtailment-orbit-beam-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "a6b2cc95",
+        "section": "cleantech",
+        "title": "ARENA Funds Janus’ Battery Swapping Freight Corridor",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/19/arena-funds-janus-battery-swapping-freight-corridor",
+        "publishedAt": "2026-12-19T17:02:36.000Z",
+        "snippet": "Australia's ARENA is funding AU$26 million for ten battery-swapping stations along a 1000 km Melbourne-Newcastle electric freight route.",
+        "brief": "Australia's renewable energy agency ARENA has approved AU$26 million toward a battery-swapping freight corridor between Melbourne and Newcastle, a route of over 1000 km. Janus plans 10 swap stations, 90 swappable batteries and 50 converted electric trucks, out of a total project cost of about AU$60 million. The project targets small operators who struggle to fund electric trucks, offering lease-to-own and battery subscription options.",
+        "basis": "article",
+        "why": "AU$26M test of battery swapping for heavy freight electrification",
+        "eventKey": "arena-janus-battery-swap-freight-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "96a68977",
+        "section": "cleantech",
+        "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+        "lang": "en",
+        "source": "Electrek",
+        "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival",
+        "publishedAt": "2026-12-20T03:47:11.000Z",
+        "snippet": "Volvo is handing control of two plants to Geely in restructuring deals worth about $580 million combined, a sign of deep financial strain.",
+        "brief": "Volvo Cars is handing ownership of its Chengdu plant in China to its partner Geely and giving Geely majority control of its Ghent, Belgium factory, in restructuring deals worth a combined $580 million. The Chengdu piece alone is valued at $213 million, and Volvo will keep building cars there under a contract manufacturing agreement. The moves follow CEO Håkan Samuelsson calling the brand's situation critical, and the changes are meant to give Volvo room to launch a low-cost EV in 2027.",
+        "basis": "article",
+        "why": "Western automaker leans on Chinese parent Geely as EV economics bite",
+        "eventKey": "volvo-cars-transfers-chengdu-ghent-plants-geely",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "1bffabe7",
+        "section": "ai",
+        "title": "US Senate approves bills to restrict chip exports; Nvidia scandal drives decision",
+        "originalTitle": "Senado de EU aprueba proyectos de ley para restringir exportación de chips; escándalo de Nvidia impulsa decisión",
+        "lang": "es",
+        "source": "El Universal",
+        "url": "https://eluniversal.com.mx/mundo/senado-de-eu-aprueba-proyectos-de-ley-para-restringir-exportacion-de-chips-escandalo-de-nvidia-impulsa-decision",
+        "publishedAt": "2026-12-20T16:49:31.000Z",
+        "snippet": "The Senate advanced bills restricting chip exports, a move the EU and especially the Netherlands strongly oppose.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Export curbs reshape chip supply; EU and ASML-home Netherlands push back",
+        "eventKey": "senate-chip-export-restriction-bills-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "9363031b",
+        "section": "ai",
+        "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "lang": "en",
+        "source": "alphaxiv.org",
+        "url": "https://alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+        "publishedAt": "2026-12-20T00:59:15.000Z",
+        "snippet": "A GitHub repository from OpenAI's math effort discusses the rank conjecture for elliptic curves, drawing wide developer attention.",
+        "brief": "OpenAI has published a paper asserting a proof covering the rank portion of a famous number theory problem, the Birch and Swinnerton-Dyer conjecture, for elliptic curves over the rationals. The rank is the number of independent infinite-order rational points, and the conjecture ties it to how the associated L-function vanishes at s equals one, an open Millennium Prize problem since 1958.",
+        "basis": "article",
+        "why": "Primary source: read the claimed Birch–Swinnerton-Dyer work yourself",
+        "eventKey": "openai-birch-swinnerton-dyer-rank-conjecture",
+        "alsoCovered": []
+      },
+      {
+        "id": "a0f20094",
+        "section": "ai",
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+        "publishedAt": "2026-12-19T20:05:57.000Z",
+        "snippet": "Anthropic is restricting some AI research, a move it expects to be unpopular, raising questions about competitive motives.",
+        "brief": "Anthropic says the next version of its Opus model will refuse to assist with research into the initial phase of building large language models. The company argues this limits the discovery of efficiency gains that could make models stronger with fewer chips, a risk it ties to unsafe systems and to China narrowing the gap. Critics on social media, including Epic Games' Tim Sweeney, dismiss the safety rationale and call the move anti-competitive, and one tally counted 291 negative posts against eight supportive ones.",
+        "basis": "article",
+        "why": "Anthropic access limits could affect researchers building on Claude",
+        "eventKey": "anthropic-restricts-ai-research",
+        "alsoCovered": []
+      },
+      {
+        "id": "3c33f6ca",
+        "section": "ai",
+        "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+        "lang": "en",
+        "source": "news.ycombinator.com",
+        "url": "https://news.ycombinator.com/item?id=50968353",
+        "publishedAt": "2026-12-19T18:29:30.000Z",
+        "snippet": "A postdoc reports that a bundled Claude science subscription's model now refuses most biology-related coding work after working well for months.",
+        "brief": "A postdoc in biomedical research says Claude Opus 5.5 began refusing to work on their computational code for analyzing human blood cells, which they describe as biology-adjacent. They had used a discounted Claude For Science subscription that worked well for about two months before the change, affecting many colleagues at their institute too. The post is a user complaint on Hacker News, and the source text does not show whether the vendor has responded or explained the policy.",
+        "basis": "summaries",
+        "why": "Concrete user case of tightened safety filters blocking legitimate science",
+        "eventKey": "opus-refuses-biology-code-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "e93416d8",
+        "section": "ai",
+        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+        "publishedAt": "2026-12-20T14:00:07.000Z",
+        "snippet": "AI-generated bug reports are flooding maintainers with plausible but invalid vulnerabilities, straining open-source security work.",
+        "brief": "AI tools have made bug reports far more numerous and, since around February, more often genuine, leaving open-source maintainers buried in work. Daniel Stenberg of curl said one morning brought 45 new reports, and HackerOne counted 90,000 valid reports over the last twelve months, up 11% year over year. Nextcloud stopped paying monetary bounties, and the OpenJS Foundation has begun splitting grant money between bounty payouts and maintainers.",
+        "basis": "article",
+        "why": "AI-generated bug reports swamp maintainers; evaluation lesson for agent builders",
+        "eventKey": "ai-slop-bug-reports-maintainers",
+        "alsoCovered": []
+      },
+      {
+        "id": "e09796a7",
+        "section": "ai",
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+        "publishedAt": "2026-12-19T20:43:28.000Z",
+        "snippet": "A whistleblower says the rushed deployment of the SMART AI tool is hurting FAA controllers' work.",
+        "brief": "A whistleblower disclosure to Congress from FAA air traffic controller Michael Rejent alleges that the rapid rollout of the SMART AI tool has confused and frustrated colleagues. He says the system's recommendations sometimes contradicted those of local experts during incidents this fall. His lawyers say the tool could be beneficial but is adding work and risk for controllers, while FAA Administrator Bryan Bedford denied any AI link to last month's nationwide ground stop.",
+        "basis": "article",
+        "why": "Cautionary case of rushed AI deployment in safety-critical operations",
+        "eventKey": "faa-smart-ai-tool-controllers",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "2e0aa199",
+        "section": "world",
+        "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+        "publishedAt": "2026-12-20T15:29:28.000Z",
+        "snippet": "Cuba's president vowed a fierce response to any invasion as reports circulate of possible US military action against the island.",
+        "brief": "Cuban President Miguel Diaz-Canel has warned that any invaders would face what he called hell on earth, as reports of possible US military action against the island continue to circulate. The source gives no details of any planned operation, troop movements, or official US confirmation. Beyond the warning itself, the available material offers little on whether Washington is actually preparing to act or what would follow.",
+        "basis": "summaries",
+        "why": "US action on Cuba would upend Caribbean and Latin American politics",
+        "eventKey": "cuba-warns-us-invasion-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "b9fe94f7",
+        "section": "world",
+        "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+        "publishedAt": "2026-12-20T15:57:23.000Z",
+        "snippet": "Reuters reports Israel has allegedly funded anti-Hamas militias operating in Gaza, a claim the outlet's investigation brought to light.",
+        "brief": "An investigation by Reuters reportedly found that Israel has provided funding to anti-Hamas militias operating in Gaza. The source material, a brief feed summary, offers no figures on how much money was involved or which groups received it. Israel's government response and further details would be needed to judge the scale and significance of the claim.",
+        "basis": "summaries",
+        "why": "Israel arming Gaza factions complicates any post-war governance plan",
+        "eventKey": "israel-funds-gaza-militias-reuters-probe-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "5c011858",
+        "section": "world",
+        "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+        "publishedAt": "2026-12-20T16:17:54.000Z",
+        "snippet": "Israeli tanks advanced into Deir el-Balah, and the strikes killed four people, adding to the toll in Gaza.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "New PM Eisenkot keeps Gaza operations going; no policy shift yet",
+        "eventKey": "gaza-deir-el-balah-strikes-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "88580f89",
+        "section": "world",
+        "title": "Trump revives the ghost of electoral fraud and announces a report on foreign interference in elections",
+        "originalTitle": "Trump agita de nuevo el fantasma del fraude electoral y anuncia un informe sobre injerencia extranjera en las elecciones",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
+        "publishedAt": "2026-12-20T12:43:44.000Z",
+        "snippet": "Trump says a report on foreign interference in the midterms will not be released yet, after Republicans suffered heavy losses in the vote.",
+        "brief": "Donald Trump announced on Sunday on his Truth social network that a report alleging electoral fraud and foreign interference in elections has been submitted. He said it is classified for now and will be declassified at the appropriate moment, but gave no details about which elections it covers. The announcement comes after Republicans lost control of both chambers of Congress in the November midterms, and it revives doubts about his conduct as he enters the final stretch of his term.",
+        "basis": "article",
+        "why": "Fraud claims after heavy midterm losses could challenge results",
+        "eventKey": "trump-fraud-claims-foreign-interference-report-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "77563733",
+        "section": "world",
+        "title": "Five facts to understand what El Niño will bring to Latin America in 2027",
+        "originalTitle": "Cinco datos para entender lo que vendrá en 2027 con ‘El Niño’ en Latinoamérica",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/america-futura/2026-12-20/cinco-datos-para-entender-lo-que-vendra-en-2027-con-el-nino-en-latinoamerica.html",
+        "publishedAt": "2026-12-20T09:30:00.000Z",
+        "snippet": "The strongest El Niño on modern record could cost Latin America about 2% of GDP and strain the Panama Canal and power grids.",
+        "brief": "El Niño, described as the most intense episode since 1950, is expected to peak between December and January and could last until March to May, with an 80 % probability. The UN's Economic Commission for Latin America estimates a cumulative loss equal to 2 % of regional GDP spread over three years, with half of the hit in the first year. Water shortages threaten Panama Canal transit limits, and hydropower-dependent countries face energy strain.",
+        "basis": "article",
+        "why": "Record El Niño threatens ~2% LatAm GDP, Panama Canal, hydro-heavy grids",
+        "eventKey": "el-nino-latam-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "4c483eaa",
+        "section": "world",
+        "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+        "lang": "en",
+        "source": "NPR",
+        "url": "https://npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+        "publishedAt": "2026-12-20T08:27:10.000Z",
+        "snippet": "The law sets national rules on athlete pay and transfers, and caps international athletes at 20% from 2029.",
+        "brief": "The Senate voted 71-27 early Sunday to give final approval to a sweeping overhaul of college sports, sending the bill to President Donald Trump for his signature. The legislation sets national rules on athlete compensation and transfers, and lawmakers say it is meant to curb the chaos that has marked the sport. The bill also restricts transfers, limits booster spending, and caps international athletes at 20% starting in 2029.",
+        "basis": "summaries",
+        "why": "Federal rules cap foreign athletes at 20%, overriding state laws",
+        "eventKey": "congress-college-sports-overhaul-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "The New York Times",
+            "url": "https://nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+          },
+          {
+            "source": "The Guardian",
+            "url": "https://theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa"
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2860,
+      "fresh": 235,
+      "classified": 235,
+      "kept": 154,
+      "stories": 144,
+      "candidates": 42,
+      "picked": 22,
+      "briefs": 19
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 134863,
+      "outputTokens": 34605,
+      "costUsd": 0.0994
+    },
+    "notes": []
+  }
+}
