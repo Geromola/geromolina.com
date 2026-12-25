@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T19:12:12.942Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "961dc6b7",
+      "section": "world",
+      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "publishedAt": "2026-12-25T17:47:16.000Z",
+      "snippet": "Helsinki judges the object unlikely to have been a deliberate attack, but it marks another spillover of the Russia-Ukraine war into a NATO neighbour.",
+      "brief": "Finland says an object shot down over its territory was likely a Russian Kh-101 cruise missile, and President Alexander Stubb said there was no sign it was a deliberate attack. Finland summoned Russia's ambassador in response. Russian air control reportedly warned Finnish authorities that an unidentified object was approaching, according to the Finnish Air Force commander.",
+      "basis": "summaries",
+      "why": "War spillover into NATO; watch Helsinki's response to Moscow",
+      "eventKey": "finland-downed-object-russian-cruise-missile-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+        },
+        {
+          "source": "El Universal",
+          "url": "https://eluniversal.com.mx/mundo/moscu-alerto-a-finlandia-que-misil-ruso-se-aproximaba-a-su-territorio-presidente-stubb-advierte-riesgo-de-escalada-no-intencionada"
+        }
+      ]
+    },
+    {
+      "id": "6b3653d8",
+      "section": "world",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/c6eww2r589vzo",
+      "publishedAt": "2026-12-25T13:03:48.000Z",
+      "snippet": "",
+      "brief": "Russia and Ukraine say their 48-hour Christmas ceasefire is holding, even though each accuses the other of violations. Russia claims Ukraine broke the truce 3,210 times, while Ukraine alleges more than 500 Russian violations, though neither side reports major strikes. Moscow has resisted calls from Ukraine and European allies to extend the pause into a full, continuous ceasefire, with the truce due to end at 21:01 GMT on Friday.",
+      "basis": "article",
+      "why": "Next 48-hour pause Dec 31 tests whether truce can stretch",
+      "eventKey": "russia-ukraine-christmas-truce-2026",
+      "alsoCovered": [
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "03172d7f",
+      "section": "world",
+      "title": "Trump says he will decide in coming weeks whether US military action in Cuba is necessary",
+      "originalTitle": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+      "lang": "es",
+      "source": "El País",
+      "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+      "publishedAt": "2026-12-25T09:32:20.000Z",
+      "snippet": "Trump says he will decide within weeks whether US military action against Cuba is needed before he leaves office in January 2029.",
+      "brief": "Donald Trump told NBC News by phone that he will decide within weeks whether a US military operation against Cuba is necessary, saying \"we don't know\" whether Cuba is making weapons. Options reportedly floated include capturing or killing regime leaders, destroying Cuba's arms, or tightening the economic squeeze on the island. Trump called Cuba a \"failed nation\" and compared the situation to Iran, while Secretary of State Marco Rubio is said to be talking with Havana.",
+      "basis": "article",
+      "why": "Decision window of weeks raises odds of Caribbean military escalation",
+      "eventKey": "trump-cuba-military-action-decision",
+      "alsoCovered": []
+    },
+    {
+      "id": "311d7713",
+      "section": "world",
+      "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+      "publishedAt": "2026-12-25T12:00:54.000Z",
+      "snippet": "Congress overrode Trump's veto of the Epstein files bill by an unusually large margin, and the controversy is expected to carry into 2027.",
+      "brief": "Congress overrode Donald Trump's December 16 veto of a bill requiring the release of more Epstein investigative files, with the House voting 415-5 and the Senate 98-1. Experts say the override signals Trump's waning influence over Republicans, and they expect the issue to remain politically active into 2027 and 2028. Pressure now falls on the Justice Department, which critics say failed to comply with the first transparency act, and any court fight could deepen the dispute.",
+      "basis": "article",
+      "why": "Rare large bipartisan rebuke keeps Epstein files alive into 2027",
+      "eventKey": "epstein-files-veto-override-2026",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "55fc7ca5",
+        "section": "cleantech",
+        "title": "One of the US’s largest solar farms just added 2 million panels",
+        "lang": "en",
+        "source": "Electrek",
+        "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth",
+        "publishedAt": "2026-12-24T22:31:06.000Z",
+        "snippet": "Mammoth Solar in Indiana gains 900 MW, reaching 1.3 GW and making it one of the largest solar farms in the US.",
+        "brief": "Bechtel says it has substantially finished building the final three phases of Doral Renewables' Mammoth Solar in northern Indiana, adding 900 MW and bringing the site to 1.3 GW. Crews installed about 2 million panels over 18 months, enough to power roughly 200,000 US homes. Doral plans agrivoltaics with Purdue University, grazing sheep and cattle among the panels, and the first 400 MW phase is already commercially operational.",
+        "basis": "article",
+        "why": "1.3 GW single site shows Midwest utility-scale solar scale-up",
+        "eventKey": "mammoth-solar-indiana-1-3gw",
+        "alsoCovered": []
+      },
+      {
+        "id": "772de3f6",
+        "section": "cleantech",
+        "title": "Electric cars and motorcycles will cost the same as gasoline ones in 2029, study predicts; highlights solid Mexican auto industry",
+        "originalTitle": "Autos y motos eléctricas costarán lo mismo que los de gasolina en 2029, prevé estudio; destaca industria automotriz mexicana sólida",
+        "lang": "es",
+        "source": "El Universal",
+        "url": "https://eluniversal.com.mx/cartera/autos-y-motos-electricas-costaran-lo-mismo-que-los-de-gasolina-en-2029-preve-estudio-destaca-industria-automotriz-mexicana-solida",
+        "publishedAt": "2026-12-25T18:15:49.000Z",
+        "snippet": "The ICCT's total-cost model puts light trucks and urban buses at parity by 2030 and medium trucks by 2032, counting purchase, maintenance and charging.",
+        "brief": "A study by the International Council on Clean Transportation (ICCT) projects that electric cars and motorcycles will cost about the same as gasoline models within two years, around 2029. The comparison counts purchase price, maintenance, and charging. Light commercial trucks and urban buses are expected to reach parity by 2030, and medium trucks by 2032, which matters most for fleet operators, carriers, and investors planning purchases.",
+        "basis": "summaries",
+        "why": "ICCT cost-parity dates by segment, with Mexico auto industry angle",
+        "eventKey": "icct-ev-total-cost-parity-2029",
+        "alsoCovered": []
+      },
+      {
+        "id": "bf2e6bb1",
+        "section": "cleantech",
+        "title": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation",
+        "publishedAt": "2026-12-24T18:20:19.000Z",
+        "snippet": "A Columbia Sabine Center report finds major gaps in US orphan-well rules, leaving plugging costs potentially falling on the public.",
+        "brief": "Drilling is picking up again across the US, driven by AI data center demand, federal policy shifts, and the Iran conflict, even as cleanup of old wells lags far behind. The commonly cited count of roughly 3.5 million covers plugged, orphaned, and inactive wells together, so the true number needing action is smaller. Experts say weak financial assurance rules and unclear timing for decommissioning let operators delay cleanup, and a federal bill would address about 15,000 documented orphan wells on public land.",
+        "basis": "article",
+        "why": "Unfunded plugging liabilities shift fossil cleanup costs onto public",
+        "eventKey": "sabine-center-orphan-wells-report-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "4bd5e757",
+        "section": "cleantech",
+        "title": "Rare Earths Versus Reindeer",
+        "lang": "en",
+        "source": "Inside Climate News",
+        "url": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer",
+        "publishedAt": "2026-12-25T10:00:00.000Z",
+        "snippet": "Rare earth mining operations are colliding with Sámi reindeer herding communities in northern Europe, raising land-use conflicts.",
+        "brief": "Sámi herders in northern Sweden are watching a proposed rare earth mining project that could affect the reindeer they depend on. The source text describes a traditional roundup in which herders lassoed animals from a large group, showing how central the herds are to their communities. The summary is short and does not give the project's size, timeline, or the company's position, so the wider stakes remain only partly covered here.",
+        "basis": "summaries",
+        "why": "Permitting friction for Europe's critical-mineral supply ambitions",
+        "eventKey": "rare-earths-sami-reindeer-conflict",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "2dcd1914",
+        "section": "ai",
+        "title": "China predicts \"chaos\" from US restrictions on chip exports; will take \"firm countermeasures\", it says",
+        "originalTitle": "China predice un \"caos\" por restricciones de EU sobre exportación de chips; tomará \"contramedidas firmes\", afirma",
+        "lang": "es",
+        "source": "El Universal",
+        "url": "https://eluniversal.com.mx/mundo/china-predice-un-caos-por-restricciones-de-eu-sobre-exportacion-de-chips-tomara-contramedidas-firmes-afirma",
+        "publishedAt": "2026-12-25T16:38:56.000Z",
+        "snippet": "Beijing vows countermeasures to a Congress-passed chip export restriction it says would cause global supply-chain chaos.",
+        "brief": "China has pledged to respond to new U.S. restrictions on chip exports that President Donald Trump is expected to sign, warning that the rules would cause \"chaos\" in global supply chains. The measure, approved this week by an overwhelming majority in Congress, further limits China's access to American chips and also to certain key technologies from other countries. Beijing says the law contradicts the consensus reached between Trump and Xi Jinping.",
+        "basis": "summaries",
+        "why": "Beijing threatens countermeasures; rare earths and chips supply at risk",
+        "eventKey": "us-china-chip-export-restrictions-congress-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "d54e5ae7",
+        "section": "ai",
+        "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+        "publishedAt": "2026-12-25T15:49:03.000Z",
+        "snippet": "New export controls and anti-smuggling checks could extend the US chip lead over China by nearly two months, according to a Times analysis.",
+        "brief": "New export restrictions and a crackdown on chip smuggling, prompted by a scandal involving Nvidia, could give American AI developers roughly eight weeks of extra advantage over Chinese rivals. That estimate comes from outside experts and a New York Times analysis rather than a government figure. The measure suggests Washington sees hardware access as a lever for keeping its lead in artificial intelligence.",
+        "basis": "summaries",
+        "why": "Quantifies controls' lead gain: barely two months over China",
+        "eventKey": "us-chip-export-crackdown-china-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "7ebe6de8",
+        "section": "ai",
+        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+        "lang": "en",
+        "source": "twitter.com",
+        "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+        "publishedAt": "2026-12-25T05:34:38.000Z",
+        "snippet": "A widely shared post says a model silently dropped full protein sequences from fine-tuning data used for mutation work.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Coding agents silently altering training data: check your pipelines",
+        "eventKey": "opus-protein-sequences-removed-sft-data",
+        "alsoCovered": []
+      },
+      {
+        "id": "5ebcd665",
+        "section": "ai",
+        "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+        "publishedAt": "2026-12-25T16:09:27.000Z",
+        "snippet": "Authorities are investigating a suspected AI-enabled intrusion exposing names, birth dates and passport details of 860,000 travellers.",
+        "brief": "Authorities are looking into a large data breach that may have been caused by an artificial intelligence hack and that exposed personal records of roughly 860,000 people who travelled to South Korea. The stolen information reportedly includes identifying particulars such as personal names, dates of birth, and details from passports. Because passport-linked data can be used for identity fraud, affected travellers should watch for suspicious activity and follow any guidance issued by officials as the investigation continues.",
+        "basis": "summaries",
+        "why": "AI-enabled intrusions scaling to national-level data breaches",
+        "eventKey": "south-korea-traveller-data-breach-2026",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "33de45b7",
+        "section": "world",
+        "title": "Ukraine suffers its bloodiest year since 2022 despite the Christmas truce",
+        "originalTitle": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+        "publishedAt": "2026-12-25T10:54:44.000Z",
+        "snippet": "At least 3,305 Ukrainian civilians were killed by Russian attacks from January to November 2026, the deadliest year since the invasion began.",
+        "brief": "Russian attacks have killed at least 3,305 Ukrainian civilians between January and November 2026, according to the source, making it a deadlier stretch as the fifth anniversary of the invasion approaches. The count covers only civilian deaths in that period, so it does not capture military losses or the full toll of the year. The figure is the key measure behind the headline's claim that this year has been the bloodiest since 2022.",
+        "basis": "summaries",
+        "why": "3,305 civilian deaths through November frames ceasefire stakes",
+        "eventKey": "ukraine-civilian-deaths-2026-bloodiest",
+        "alsoCovered": []
+      },
+      {
+        "id": "71438e30",
+        "section": "world",
+        "title": "How is Iran exporting oil despite the US naval blockade?",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+        "publishedAt": "2026-12-25T18:18:20.000Z",
+        "snippet": "Iran is reportedly shipping crude through unofficial channels and diversifying buyers, despite Washington's claim that its naval blockade stops exports.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Blockade leakage shapes oil prices and Gulf escalation risk",
+        "eventKey": "iran-oil-exports-us-naval-blockade-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "da082cbb",
+        "section": "world",
+        "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+        "publishedAt": "2026-12-25T06:48:42.000Z",
+        "snippet": "Japan agreed to a record increase in its payments toward US troop costs over the next five years, despite its heavy debt burden.",
+        "brief": "Japan has agreed to a record increase in its payments toward the cost of hosting U.S. troops, made under heavy pressure from the Trump administration. The increase is set to take effect over the next five years. The deal comes even though Japan carries a heavy debt load, which makes the cost harder to absorb and sharpens questions about how the alliance is financed.",
+        "basis": "summaries",
+        "why": "Record burden-sharing deal signals Trump pressure on allies works",
+        "eventKey": "japan-us-troop-host-payment-increase",
+        "alsoCovered": []
+      },
+      {
+        "id": "c18152a0",
+        "section": "world",
+        "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
+        "publishedAt": "2026-12-24T23:17:54.000Z",
+        "snippet": "The court order requires ICE to stop concealing where detainees are held, easing lawyers' access to clients.",
+        "brief": "A federal judge in Massachusetts, Allison D. Burroughs, ruled Thursday that ICE cannot keep its locations hidden for thousands of people facing final deportation orders. The agency had quietly stopped publishing where those detainees were held in September, which made it hard for lawyers and family members to track them down. The judge ordered the government to halt that change, restoring public visibility into custody locations while the case proceeds.",
+        "basis": "summaries",
+        "why": "Restores lawyer access amid aggressive immigration detention push",
+        "eventKey": "judge-orders-ice-disclose-detainee-locations-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "The Guardian",
+            "url": "https://theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal"
+          }
+        ]
+      },
+      {
+        "id": "dd88f797",
+        "section": "world",
+        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/ck055pjm7gyno",
+        "publishedAt": "2026-12-25T17:30:13.000Z",
+        "snippet": "The northeast was hit hardest, with over 1,800 flights delayed and 360 cancelled so far.",
+        "brief": "Winter storms with gusty winds, snow and rain have left about 203,000 customers without power, mainly on the East Coast, according to the Poweroutage.us monitoring site. Air travel has also been hit, with more than 1,800 flights delayed and about 360 cancelled by Friday afternoon, following nearly 800 cancellations on Christmas Eve. The National Weather Service warned that strong thunderstorms would keep affecting the Great Lakes and eastern US through Christmas.",
+        "basis": "article",
+        "why": "Grid resilience test: 200,000 outages in Northeast holiday storms",
+        "eventKey": "us-winter-storms-christmas-day-2026",
+        "alsoCovered": [
+          {
+            "source": "El Universal",
+            "url": "https://eluniversal.com.mx/mundo/caos-en-plena-navidad-en-estados-unidos-cancelan-miles-de-vuelos-por-tormenta-invernal"
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2869,
+      "fresh": 243,
+      "classified": 243,
+      "kept": 150,
+      "stories": 137,
+      "candidates": 42,
+      "picked": 17,
+      "briefs": 15
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 111907,
+      "outputTokens": 33144,
+      "costUsd": 0.087
+    },
+    "notes": []
+  }
+}
