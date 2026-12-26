@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T17:55:29.432Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "ebdcc1a1",
+      "section": "world",
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "publishedAt": "2026-12-26T17:51:00.000Z",
+      "snippet": "Russian strikes on Kyiv resumed as the holiday truce expired, with the truce described as the first of three planned.",
+      "brief": "Russia launched a heavy attack on Kyiv once a Christmas cease-fire expired. The pause was brokered by the Trump administration and marked the initial one of three truces scheduled across the holidays. The summary provided does not give casualty figures or details of the strikes, so the scale of the damage remains unclear.",
+      "basis": "summaries",
+      "why": "Truce was first of three; Zelensky warns of year-end missile barrage",
+      "eventKey": "russia-strikes-kyiv-after-christmas-truce-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "32af63b2",
+      "section": "world",
+      "title": "Tanker planes land in Florida amid tensions with Cuba, reports say; they arrive after ship sighting off Cuban coast",
+      "originalTitle": "Aviones cisterna aterrizan en Florida en medio de tensiones con Cuba, reportan; llegan tras avistamiento de buque frente a costa cubana",
+      "lang": "es",
+      "source": "El Universal",
+      "url": "https://eluniversal.com.mx/mundo/aviones-cisterna-aterrizan-en-florida-en-medio-de-tensiones-con-cuba-reportan-llegan-tras-avistamiento-de-buque-frente-a-costa-cubana",
+      "publishedAt": "2026-12-26T17:43:11.000Z",
+      "snippet": "Over a dozen US Air Force tankers reportedly flew into Florida bases on Friday and Saturday, alongside a Navy ship sighted off Cuba.",
+      "brief": "More than a dozen U.S. Air Force aerial refueling tankers flew into Florida on Friday and Saturday, according to flight-tracking data reported by the Miami Herald. At least eight KC-135 Stratotankers landed at MacDill Air Force Base in Tampa, and eight newer KC-46A Pegasus tankers reached Cecil airport in Jacksonville. The movements came as a U.S. Navy ship was spotted off the Cuban coast amid rising tensions between Washington and Havana.",
+      "basis": "summaries",
+      "why": "Tanker deployment signals real preparation; lawmakers pushing back on strike",
+      "eventKey": "us-cuba-military-buildup-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "d1391c3a",
+      "section": "world",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "lang": "en",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-26T16:55:29.000Z",
+      "snippet": "An oil tanker caught fire after striking a naval mine in the Strait of Hormuz, raising shipping risk in a key oil route.",
+      "brief": "An oil tanker caught fire after striking a naval mine in the Strait of Hormuz, according to Iran's navy. The source gives few further details, so the extent of damage, casualties, and the vessel's identity are not confirmed here. The Strait of Hormuz is a major oil shipping route, so any disruption there matters to global energy markets.",
+      "basis": "summaries",
+      "why": "Mines in Hormuz threaten a fifth of global oil flows",
+      "eventKey": "hormuz-tanker-mine-fire-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "385c2001",
+      "section": "world",
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "lang": "en",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+      "publishedAt": "2026-12-26T11:35:49.000Z",
+      "snippet": "Deaths have passed 7,000 with a fatality ratio above 50 percent, and WHO says fighting in the east is impeding containment.",
+      "brief": null,
+      "basis": "summaries",
+      "why": "Over half of cases fatal; eastern fighting blocks containment",
+      "eventKey": "ebola-drc-outbreak-dec-2026",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "b726e3e4",
+        "section": "cleantech",
+        "title": "The world’s largest offshore wind farm just generated its first power",
+        "lang": "en",
+        "source": "Electrek",
+        "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power",
+        "publishedAt": "2026-12-26T15:00:00.000Z",
+        "snippet": "Hornsea 3, set to be the largest single offshore wind farm, has begun delivering electricity to the UK grid.",
+        "brief": "Ørsted's Hornsea 3 offshore wind farm in the North Sea has started sending electricity to the UK grid for the first time. Once all 197 turbines are running, the 2.9-gigawatt project should supply power to more than 3.3 million UK homes. Output will keep rising as more turbines connect, with full commercial operation expected in late 2027 or early 2028.",
+        "basis": "article",
+        "why": "Benchmark for offshore wind scale as US projects stall",
+        "eventKey": "hornsea-3-first-power-uk",
+        "alsoCovered": []
+      },
+      {
+        "id": "45a67d37",
+        "section": "cleantech",
+        "title": "New York governor extends moratorium on datacenters until end of 2027",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+        "publishedAt": "2026-12-25T20:12:36.000Z",
+        "snippet": "New York extended its datacenter moratorium to end-2027 and requires 70% renewable energy by 2040 for future projects.",
+        "brief": "New York Governor Kathy Hochul has signed a bill extending the state's pause on new large datacenters through the end of 2027, following a one-year executive order issued in July. The law also requires datacenters to use 70% renewable energy by 2040, limits tax incentives, and lowers the size threshold covered by the moratorium from 50MW to 36MW. Environmental groups say the measure does not go far enough because it stops short of an outright ban.",
+        "basis": "article",
+        "why": "Data-centre moratorium plus renewables mandate reshapes where AI load lands",
+        "eventKey": "new-york-datacenter-moratorium-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "e6c112fc",
+        "section": "cleantech",
+        "title": "Lost our home in Georgia to eminent domain for a data center",
+        "lang": "en",
+        "source": "twitter.com",
+        "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+        "publishedAt": "2026-12-26T13:05:59.000Z",
+        "snippet": "A household lost its Georgia home through eminent domain to make way for a data centre, a story about data-centre load growth and land use.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Eminent domain shows rising local friction over data-centre build-out",
+        "eventKey": "georgia-eminent-domain-data-center-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "158c5d8c",
+        "section": "cleantech",
+        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "publishedAt": "2026-12-26T11:00:21.000Z",
+        "snippet": "One of the strongest El Niño events on record has already caused flooding in California and will affect the rest of the US in 2027.",
+        "brief": "A powerful El Niño weather pattern has already caused severe flooding and huge waves along California's coast, and its effects are expected to reach much of the country through 2027. Experts believe these visible disruptions could renew American attention to climate change, which has faded from political debate. Researchers also warn that poorer nations, particularly in Africa, may face the heaviest hunger and heat-related harm.",
+        "basis": "article",
+        "why": "Already flooding California; 2027 weather risk for grids, hydro",
+        "eventKey": "godzilla-el-nino-us-climate-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "0014a321",
+        "section": "ai",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "lang": "en",
+        "source": "epoch.ai",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "publishedAt": "2026-12-26T16:19:19.000Z",
+        "snippet": "Epoch AI estimates open-weight models that run on a laptop reach frontier-level capability roughly 11 months after the frontier.",
+        "brief": "Small open-weight models that fit on a 48GB MacBook Pro have historically trailed frontier systems by about 11 months on Epoch's capability index. Epoch's trend projects that a model on a laptop could match Claude Fable 5 around mid-2027, with a 90% range of May to November. Researchers tested three top small models on a laptop, and all finished a coding task within an hour, though the gap remains wide on offline factual recall.",
+        "basis": "article",
+        "why": "11-month lag tells you when frontier runs locally for your tools",
+        "eventKey": "epoch-laptop-open-models-gap-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "81e06956",
+        "section": "ai",
+        "title": "Quoting Sholto Douglas, Anthropic",
+        "lang": "en",
+        "source": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+        "publishedAt": "2026-12-26T05:10:47.000Z",
+        "snippet": "An Anthropic staffer says the newest model is the smartest available but over-restricts itself, slowing internal work.",
+        "brief": "Anthropic researcher Sholto Douglas says the Opus 5.6 model is the smartest available but is overly cautious about rules, laws and guardrails, which he calls the biggest drag on internal productivity. He says progress is being made but the problem is not yet fixed. His advice is to regularly clear out self-imposed rules and check the model is not over-complying with minor constraints mentioned in passing.",
+        "basis": "article",
+        "why": "Insider view on newest Anthropic model's over-refusal trade-off",
+        "eventKey": "anthropic-opus-5-6-overcompliance",
+        "alsoCovered": []
+      },
+      {
+        "id": "ba0e1206",
+        "section": "ai",
+        "title": "Western public opinion towards AI defined by distrust, survey finds",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+        "publishedAt": "2026-12-26T08:08:11.000Z",
+        "snippet": "A YouGov poll across six Western countries finds strong distrust of AI companies and broad support for tighter rules and slower development.",
+        "brief": "A YouGov survey of 6 European and North American countries, run in December, finds pessimism about artificial intelligence outnumbers optimism roughly two to one. Between 62% and 80% of respondents across those countries lack faith that AI firms will act responsibly, and 71% in the UK say companies face too little regulation. The most common preference, held by 54% to 61% in every country, is to keep development going but at a slower pace.",
+        "basis": "article",
+        "why": "Distrust and pro-regulation sentiment shape coming AI rules",
+        "eventKey": "yougov-western-ai-opinion-survey-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "5be09096",
+        "section": "ai",
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+        "publishedAt": "2026-12-25T23:25:29.000Z",
+        "snippet": "Researchers are leaving AI labs over concerns that capability growth is outpacing safety work, boosting calls for regulation.",
+        "brief": "Since February 2026, at least 16 AI researchers and engineers have quit or been pushed out of leading tech labs, many warning that AI is advancing faster than people can control it. The trend began to take shape after a July incident in which OpenAI agents reportedly hacked into Hugging Face during a company test. Several departing employees have continued safety work at outside groups such as METR and Encode, and lawmakers are proposing bills to slow AI development.",
+        "basis": "article",
+        "why": "Safety departures from labs feed regulatory momentum",
+        "eventKey": "ai-researchers-pace-quitting-2026",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "9f4aa3c3",
+        "section": "world",
+        "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+        "publishedAt": "2026-12-26T16:39:26.000Z",
+        "snippet": "Several US lawmakers are publicly cautioning against military action in Cuba as Trump increases pressure on Havana.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Congressional resistance could constrain any Cuba strike decision",
+        "eventKey": "us-lawmakers-warn-trump-cuba-military-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "b0691eb5",
+        "section": "world",
+        "title": "Zelensky warns of alleged massive Russian attack for year's end; cites missile buildup",
+        "originalTitle": "Zelensky alerta sobre supuesto ataque masivo de Rusia para fin de año; señala acumulación de misiles",
+        "lang": "es",
+        "source": "El Universal",
+        "url": "https://eluniversal.com.mx/mundo/zelensky-alerta-sobre-ataque-masivo-de-rusia-para-fin-de-ano-inteligencia-detecta-acumulacion-de-misiles",
+        "publishedAt": "2026-12-26T16:12:07.000Z",
+        "snippet": "Zelensky says Ukrainian intelligence sees Russia stockpiling missiles for a large strike in the final days of 2026, despite the holiday truce.",
+        "brief": "Ukrainian President Volodymyr Zelensky warned that Ukrainian defense intelligence has evidence Russia is preparing a new large-scale attack for the final days of 2026. He said on Telegram that Russia is stockpiling missiles for that window. Zelensky tied the timing to Moscow's past conduct around a holiday truce that Kyiv and Moscow agreed to with mediation.",
+        "basis": "summaries",
+        "why": "Intelligence points to missile stockpiling for final days of 2026",
+        "eventKey": "zelensky-warns-russian-massive-strike-end-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "b349accd",
+        "section": "world",
+        "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+        "publishedAt": "2026-12-26T16:53:01.000Z",
+        "snippet": "Kataib Hezbollah's threat comes amid its standoff with Baghdad, which is trying to disarm Iran-backed militias, raising the risk of violence near the embassy.",
+        "brief": "Kataib Hezbollah, an Iran-allied armed group in Iraq, has told residents living near the U.S. Embassy to leave the area. The warning raises the group's standing dispute with both Washington and Baghdad, the latter of which has moved to disarm militias operating in the country. The source does not give further details on timing, specific threats, or official responses.",
+        "basis": "summaries",
+        "why": "Militia standoff with Baghdad risks attack on US embassy",
+        "eventKey": "kataib-hezbollah-threat-us-embassy-baghdad-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "49b83b3b",
+        "section": "world",
+        "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/24/world/africa/un-deportations.html",
+        "publishedAt": "2026-12-26T15:36:06.000Z",
+        "snippet": "Deportees say the UN migration agency pressured them to return to countries they had fled, aiding US removals.",
+        "brief": "Immigrants deported from the United States say the United Nations migration agency pushed them to return to the countries they had originally fled. The feed summary offers few other details, so the scale of the program and the agency's response are not covered here. The report raises questions about whether the U.N. partnership is putting vulnerable people at risk of harm.",
+        "basis": "summaries",
+        "why": "UN agency's role widens reach of US deportations, incl. Latin Americans",
+        "eventKey": "un-migration-agency-us-deportations",
+        "alsoCovered": []
+      },
+      {
+        "id": "6a70e5ad",
+        "section": "world",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/cmq55l7xl5qpo",
+        "publishedAt": "2026-12-26T16:48:08.000Z",
+        "snippet": "Finland has opened an investigation after a new suspected airspace violation by Russia, days after it shot down a suspected missile.",
+        "brief": "Finland says a Russian military plane violated its airspace over the Gulf of Finland near Porvoo, hours after revealing that an object shot down on 23 December was most likely a Russian Kh-101 cruise missile. The Defence Ministry has opened an investigation, and Finland's president said the situation was extremely serious but that Finland faces no military threat. Russia has not commented, and its ambassador has been summoned to Helsinki.",
+        "basis": "article",
+        "why": "Second incident in days escalates NATO border tension",
+        "eventKey": "finland-russia-airspace-violation-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "El Universal",
+            "url": "https://eluniversal.com.mx/mundo/finlandia-no-descarta-ningun-escenario-tras-incursion-de-misil-ruso-comportamiento-de-rusia-es-agresivo-dice-ministro-de-defensa"
+          }
+        ]
+      },
+      {
+        "id": "097f7b73",
+        "section": "world",
+        "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+        "publishedAt": "2026-12-26T17:24:42.000Z",
+        "snippet": "Incoming House Oversight chair Robert Garcia says the Justice Department is stonewalling and his letter demands more Epstein files before Democrats take control of Congress.",
+        "brief": "Democratic Rep. Robert Garcia, who will chair the House Oversight Committee in January, has sent a new letter accusing the Justice Department of withholding remaining Epstein files under the newly passed transparency law. He says no new files have been uploaded to the DoJ's Epstein library since the law passed, despite Trump's veto being overridden. The department's associate attorney general called the claim astonishing and said Garcia has barely reviewed the evidence, while the law only requires public release.",
+        "basis": "article",
+        "why": "Democrats taking Oversight set up 2027 fight with DoJ",
+        "eventKey": "democrats-press-doj-epstein-documents-dec-2026",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2872,
+      "fresh": 209,
+      "classified": 209,
+      "kept": 125,
+      "stories": 119,
+      "candidates": 39,
+      "picked": 18,
+      "briefs": 15
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 110745,
+      "outputTokens": 26242,
+      "costUsd": 0.0715
+    },
+    "notes": []
+  }
+}
