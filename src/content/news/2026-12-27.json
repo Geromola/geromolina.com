@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T18:21:04.358Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "f876ddbe",
+      "section": "world",
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "lang": "en",
+      "source": "NPR",
+      "url": "https://npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "publishedAt": "2026-12-27T14:56:47.000Z",
+      "snippet": "",
+      "brief": "Israeli forces struck a top figure in Hezbollah's armed wing in the hills outside Beirut on Saturday. The strike landed closer to the Lebanese capital than any Israeli attack in several months. The source does not name the commander or give casualty details, so the wider impact remains unclear.",
+      "basis": "summaries",
+      "why": "Risks reopening a full Israel–Hezbollah front alongside the Iran war",
+      "eventKey": "israel-kills-hezbollah-military-chief",
+      "alsoCovered": []
+    },
+    {
+      "id": "008bf9aa",
+      "section": "world",
+      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "lang": "en",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "publishedAt": "2026-12-27T15:06:02.000Z",
+      "snippet": "Sailors have been killed and oil spills are spreading as attacks on vessels in the Strait of Hormuz escalate during the Iran war.",
+      "brief": null,
+      "basis": "summaries",
+      "why": "Deaths and spills threaten shipping through the world's key oil chokepoint",
+      "eventKey": "hormuz-iran-war-shipping-attacks-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "f32f9741",
+      "section": "world",
+      "title": "\"No surrender or surprises\", says Díaz-Canel after US intensifies military blockades of the island",
+      "originalTitle": "\"No habrá rendición ni sorpresas\", afirma Díaz-Canel tras intensificación de cercos militares de EU a la isla",
+      "lang": "es",
+      "source": "Expansión",
+      "url": "https://expansion.mx/mundo/2026/12/26/que-responde-presidente-cuba-diaz-canel-a-eu-donald-trump",
+      "publishedAt": "2026-12-26T23:59:15.000Z",
+      "snippet": "Cuba's president vows no surrender as the US tightens military blockades around the island.",
+      "brief": "Cuban President Miguel Díaz-Canel said his government is prepared for any scenario amid growing US military activity near the island, declaring that there will be no surrender or surprises. He cited the deployment of about 20 aircraft heading toward Florida and a US warship spotted by tourists on a cruise on December 24. Trump said he would decide within two weeks whether to order a military operation against Cuba.",
+      "basis": "article",
+      "why": "Havana defiant as US pressure moves from sanctions toward military action",
+      "eventKey": "cuba-us-blockade-diaz-canel-dec-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "d1779616",
+      "section": "world",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cv5yye85lrrro",
+      "publishedAt": "2026-12-27T15:37:15.000Z",
+      "snippet": "At least 20 people died in a crush at a Cameroon stadium before a concert, with witnesses describing people falling and being trampled.",
+      "brief": "At least 21 people died in a crowd crush on Saturday night at the Ngoa-Ekelle military stadium in Yaoundé, Cameroon, ahead of a concert by French rapper Tiakola. A further 31 people were injured, though officials said none of the injuries were life threatening. Witnesses said many attendees ignored instructions to queue at the entrance, and most victims were reported to be young women.",
+      "basis": "article",
+      "why": "One of Africa's deadliest crowd disasters; venue safety will be probed",
+      "eventKey": "cameroon-stadium-crush-tiakola",
+      "alsoCovered": [
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "a94b7f17",
+        "section": "cleantech",
+        "title": "China greatly expands production of the world's most potent greenhouse gas",
+        "originalTitle": "中国大幅扩产全球最强效温室气体",
+        "lang": "en",
+        "source": "Inside Climate News",
+        "url": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93",
+        "publishedAt": "2026-12-27T09:50:00.000Z",
+        "snippet": "A new Inner Mongolia plant can produce 12,000 tonnes of SF6 a year, and China's SF6 capacity is set to nearly double.",
+        "brief": "China's Inner Mongolia plant, newly operating on the Yellow River, produces sulfur hexafluoride, an insulating gas used in high-voltage equipment and chip manufacturing. Gram for gram it traps heat about 24,300 times more than carbon dioxide and can persist in the atmosphere for roughly a millennium. The plant's first phase has a 12,000-tonne annual capacity, and with two other new or expanded projects, China's output could nearly double.",
+        "basis": "summaries",
+        "why": "SF6 is grid switchgear's insulator; its leaks erode decarbonisation gains",
+        "eventKey": "china-sf6-capacity-expansion",
+        "alsoCovered": []
+      },
+      {
+        "id": "6fc1fdb2",
+        "section": "cleantech",
+        "title": "Don’t Count The US Wind Industry Out Yet",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy",
+        "publishedAt": "2026-12-26T19:20:01.000Z",
+        "snippet": "Repowering replaced 161 older turbines with 25 new ones at Gorganza Ridge, generating more power from less land.",
+        "brief": "Scout Clean Energy has finished a repowering project at the former Pacheco Pass Wind Farm site in California, replacing 162 older turbines with 25 larger ones. The new Gonzaga Ridge Wind Farm now claims 144 megawatts, enough for about 120,000 homes, and freed land for other uses. Analysts say repowering could roughly double US wind capacity on existing land, though federal permitting hurdles remain.",
+        "basis": "article",
+        "why": "Repowering economics: fewer, bigger turbines lift output on same sites",
+        "eventKey": "gorganza-ridge-wind-repowering-california",
+        "alsoCovered": []
+      },
+      {
+        "id": "9a32def4",
+        "section": "cleantech",
+        "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger",
+        "publishedAt": "2026-12-27T04:10:46.000Z",
+        "snippet": "A UK brickworks plans to swap gas-fired kilns for green hydrogen, a step toward decarbonising similar plants elsewhere.",
+        "brief": "Plug Power is supplying electrolyzers for a 15-megawatt project at the wienerberger brickworks in Denton, Greater Manchester, which plans to switch its gas kilns to fully renewable hydrogen. The company says the site will be a pioneering example of low-carbon heat for industry. The article frames this as part of a wider European push to replace Russian fossil fuel imports with domestically produced green hydrogen.",
+        "basis": "article",
+        "why": "Hydrogen for kilns tests heat decarbonisation in hard-to-abate ceramics",
+        "eventKey": "uk-brickworks-green-hydrogen-kilns-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "bb67a5c1",
+        "section": "ai",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "lang": "en",
+        "source": "epoch.ai",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "publishedAt": "2026-12-27T13:29:24.000Z",
+        "snippet": "Nvidia's AI chips now consume 6 to 9 percent of global EUV lithography capacity, up from about 1 percent in 2023.",
+        "brief": "Epoch AI estimates that Nvidia's AI chips used roughly 6 to 9 percent of the world's EUV lithography capacity in 2026, up from about 1 percent in 2023. The share rose because the number of exposures needed for Nvidia chips grew sharply, with high-bandwidth memory accounting for about 60 percent of the increase. Epoch notes that this growth outpaces the roughly doubling of world EUV capacity, so AI chip output increasingly depends on how fast EUV capacity can expand.",
+        "basis": "article",
+        "why": "EUV lithography is becoming a binding constraint on AI compute growth",
+        "eventKey": "nvidia-euv-capacity-share",
+        "alsoCovered": []
+      },
+      {
+        "id": "33f4e7c6",
+        "section": "ai",
+        "title": "US tightens control over the handful of chipmakers that will change the world",
+        "originalTitle": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
+        "publishedAt": "2026-12-27T04:45:00.000Z",
+        "snippet": "Nvidia, Broadcom, Micron, Intel and AMD hold over half of global chip sales, so US government interference with them affects the whole supply chain.",
+        "brief": "The US government is tightening its oversight of a small group of American chipmakers, including Nvidia, Broadcom, Micron, Intel and AMD, which together account for more than half of global chip sales. The source notes that Donald Trump's interventions in these firms are rippling through the entire supply chain. The summary gives no further detail on specific measures or timelines, so the wider impact remains unclear.",
+        "basis": "summaries",
+        "why": "Washington's grip on chipmakers reshapes compute supply and pricing",
+        "eventKey": "us-government-chipmaker-control-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "5af3e029",
+        "section": "ai",
+        "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate",
+        "publishedAt": "2026-12-27T03:24:14.000Z",
+        "snippet": "SpaceX's AI data-centre buildout spans several states and raises questions about its climate impact and solar power use.",
+        "brief": "SpaceX is now the largest builder of AI data centers in the US, with sites in Memphis, Mississippi, Texas and Arizona plus planned solar-powered satellites in orbit. Its Colossus 3 campus in Arizona would need up to six gigawatts at full capacity, yet SpaceX has not put a renewables commitment in writing. The author argues solar and batteries avoid the power and permit delays that slow other builders, while also weighing the carbon cost of launching data centers into space.",
+        "basis": "article",
+        "why": "Fast-growing data-centre load and its solar power mix matter for grids",
+        "eventKey": "spacex-ai-data-centers-climate-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "a65d65b3",
+        "section": "ai",
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+        "publishedAt": "2026-12-27T17:00:00.000Z",
+        "snippet": "A suspected AI-assisted attack hit China's payment sector, with several regional data breaches exposing millions of personal records.",
+        "brief": "Dozens of payment firms in China, more than 50 by one report, were reportedly struck by AI-assisted intrusions during Christmas week, with at least one company losing hundreds of thousands of dollars. Attackers appear to have breached internal enterprise software and used bank links to push through unauthorized transfers. Chinese financial regulators have reportedly urged tighter security, while neighbors Japan, South Korea, Singapore and Australia also faced breaches affecting large numbers of people.",
+        "basis": "article",
+        "why": "AI-assisted attack on payments rails, his Mastercard-era domain",
+        "eventKey": "asia-pacific-cyber-alert-end-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "f915af4f",
+        "section": "ai",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+        "publishedAt": "2026-12-26T21:30:32.000Z",
+        "snippet": "North Korean hackers reportedly compromised workers at Binance before a $6.3 billion hack, using AI and social engineering.",
+        "brief": "A new Wall Street Journal report says North Korean hackers compromised at least five Binance workers' computers before a $6.3 billion hack prompted the exchange to pause withdrawals this fall. The FBI-named FaceStealer operation reportedly stole information from more than 1,400 victims and has caused over $400 million in crypto theft. The hackers reportedly used AI tools from Google, Anthropic, OpenAI and xAI, alongside classic social engineering such as tricking victims into video meetings. Binance told the WSJ it was aware of the breaches and addressed them.",
+        "basis": "article",
+        "why": "$6.3bn Binance breach shows AI-boosted social engineering at scale",
+        "eventKey": "north-korea-crypto-hacks-ai-social-engineering",
+        "alsoCovered": []
+      },
+      {
+        "id": "f7000bc4",
+        "section": "ai",
+        "title": "Endings and Beginnings",
+        "lang": "en",
+        "source": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+        "publishedAt": "2026-12-27T11:54:04.000Z",
+        "snippet": "Armin Ronacher reviews where agentic engineering stands and argues that skeptical experienced engineers should engage with it.",
+        "brief": "Armin Ronacher's end-of-year review examines the state of agentic engineering and what the field should pursue next. Simon Willison highlights Ronacher's worry that people who have stepped back from this shift are the ones whose experience is most needed to guide the change. The piece also argues that open source's long fight for freely available software now faces a new reality, where models are trained on open information while companies that arrived first close their doors.",
+        "basis": "article",
+        "why": "Practitioner take on where agentic coding actually stands",
+        "eventKey": "ronacher-agentic-engineering-review",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "7401f00b",
+        "section": "world",
+        "title": "Mexico reaffirms commitment to Cuba's sovereignty; Foreign Minister Velasco rejects use of force",
+        "originalTitle": "México reafirma compromiso con soberanía de Cuba; canciller Velasco rechaza uso de la fuerza",
+        "lang": "es",
+        "source": "El Universal",
+        "url": "https://eluniversal.com.mx/nacion/mexico-reafirma-compromiso-con-soberania-de-cuba-canciller-velasco-rechaza-uso-de-la-fuerza",
+        "publishedAt": "2026-12-27T16:55:23.000Z",
+        "snippet": "Mexico's foreign minister Velasco rejects force against Cuba and urges dialogue as tensions with Washington rise.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Sheinbaum government breaks with Washington on Cuba, straining bilateral ties",
+        "eventKey": "mexico-cuba-sovereignty-us-tensions-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "33c7a7fe",
+        "section": "world",
+        "title": "US deploys 20 aircraft to Florida and Dominican Republic blocks diesel cargo for Cuba",
+        "originalTitle": "EU despliega 20 aviones en Florida y República Dominicana frena un cargamento de diésel para Cuba",
+        "lang": "es",
+        "source": "Expansión",
+        "url": "https://expansion.mx/mundo/2026/12/26/eu-despliega-20-aviones-en-florida-y-republica-dominicana-frena-un-cargamento-de-diesel-para-cuba",
+        "publishedAt": "2026-12-26T22:51:30.000Z",
+        "snippet": "US military deployments near Cuba are escalating, and the Dominican Republic blocked a diesel shipment bound for the island.",
+        "brief": "The US military moved about 20 aerial refueling tankers, including KC-135 and KC-46A models, from bases across the country to Florida bases near Cuba, according to an AFP analysis of flight data. The shift comes as President Trump said he would decide within weeks on possible armed action against the island. Separately, the Dominican Republic seized 265,000 liters of diesel bound for Cuba on a Comoros-flagged vessel, with US support, as Cuba faces a severe fuel shortage.",
+        "basis": "article",
+        "why": "Dominican diesel block shows regional neighbours joining Cuba energy squeeze",
+        "eventKey": "us-cuba-military-diesel-blockade-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "8db87d42",
+        "section": "world",
+        "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+        "publishedAt": "2026-12-27T11:24:35.000Z",
+        "snippet": "Lebanon's president calls the Bekaa strikes a dangerous escalation and violation of sovereignty after the Hezbollah commander's killing.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Lebanon's president calls it a dangerous escalation and sovereignty violation",
+        "eventKey": "hezbollah-commander-killed-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "2ed72202",
+        "section": "world",
+        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+        "lang": "en",
+        "source": "BBC",
+        "url": "https://bbc.co.uk/news/articles/cmrllk3glgp1o",
+        "publishedAt": "2026-12-27T12:01:12.000Z",
+        "snippet": "The deaths are the first in the Saudi capital from the Houthi conflict since October, raising concern over the Iran-backed group's reach.",
+        "brief": "Two women, one Egyptian and one Syrian, were killed when debris from an intercepted Houthi missile fell in Riyadh, Saudi civil defence officials said. Twenty-four others were hurt by shrapnel, including eight Saudi citizens, and civilian infrastructure suffered limited damage. It is the first such death in the capital since October, amid intensified fighting between the Houthis and a Saudi-led coalition.",
+        "basis": "article",
+        "why": "First Riyadh deaths since October show Houthi reach into Gulf capitals",
+        "eventKey": "houthi-missile-debris-riyadh-deaths",
+        "alsoCovered": []
+      },
+      {
+        "id": "14085251",
+        "section": "world",
+        "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+        "publishedAt": "2026-12-27T12:44:01.000Z",
+        "snippet": "The UK prime minister pledges to press European partners to unlock £223bn in frozen Russian sovereign assets for Ukraine after strikes resumed on Kyiv.",
+        "brief": "Prime Minister Andy Burnham says he will press European partners harder to unlock frozen Russian state money for Kyiv, arguing it could be a game-changer for the war effort. Around £223bn of sovereign assets across the G7 is at stake, with up to £179bn immobilised in the EU, though legal worries about the Brussels depository Euroclear have blocked earlier attempts. The UK has already lent £2.26bn from profits on those assets, and officials are now exploring a second round of loans.",
+        "basis": "article",
+        "why": "£223bn in frozen assets could fund Ukraine as truce efforts falter",
+        "eventKey": "burnham-frozen-russian-assets-ukraine",
+        "alsoCovered": []
+      },
+      {
+        "id": "d4478a75",
+        "section": "world",
+        "title": "Secret Report Found Air Force Was Unprepared for Iran War",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+        "publishedAt": "2026-12-27T17:48:18.000Z",
+        "snippet": "An Air Force-commissioned study found early-war failures and warns of vulnerability to China if they are not fixed.",
+        "brief": "A study commissioned by the Air Force itself has identified failures that hit the first weeks of the conflict with Iran. The report warns that, unless those problems are fixed, the United States would be exposed in any future war with China. A Spanish-language outlet adds that U.S. commanders underestimated how much ammunition would be needed.",
+        "basis": "summaries",
+        "why": "Early Iran-war failures flagged as vulnerabilities in any China conflict",
+        "eventKey": "us-air-force-unprepared-iran-report-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "El Universal",
+            "url": "https://eluniversal.com.mx/mundo/fuerza-aerea-de-eu-no-estaba-preparada-contra-iran-revela-nyt-tardara-hasta-una-decada-en-reponer-armamento"
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2861,
+      "fresh": 225,
+      "classified": 225,
+      "kept": 149,
+      "stories": 134,
+      "candidates": 44,
+      "picked": 19,
+      "briefs": 16
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 119411,
+      "outputTokens": 29351,
+      "costUsd": 0.0931
+    },
+    "notes": []
+  }
+}
