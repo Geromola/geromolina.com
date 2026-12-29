@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T20:37:53.559Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "e52ad503",
+      "section": "world",
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/videos/c6n88rgk1e30o",
+      "publishedAt": "2026-12-29T01:01:47.000Z",
+      "snippet": "After the US hit a Cuban military base early Monday, the BBC lays out the likely next steps, including severed diplomatic ties.",
+      "brief": "The United States carried out a predawn strike on a Cuban military facility early Monday, which the Trump administration said held offensive weaponry. Experts questioned how much of a threat Havana's weapons actually posed, and a news conference by the president and top officials offered little evidence to back the claims. Many US allies stopped short of calling the strike illegal, and the broader aim of pushing regime change in Cuba remains unclear.",
+      "basis": "summaries",
+      "why": "Nine outlets; watch for retaliation, migration fallout and further strikes",
+      "eventKey": "us-strikes-cuba-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+        },
+        {
+          "source": "El País",
+          "url": "https://english.elpais.com/international/2026-12-29/us-attack-ushers-in-a-period-of-uncertainty-for-the-cuban-regime.html"
+        },
+        {
+          "source": "NPR",
+          "url": "https://npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+        },
+        {
+          "source": "Mexico News Daily",
+          "url": "https://mexiconewsdaily.com/politics/sheinbaum-decries-us-attack-cuba-mondays-mananera-recapped"
+        },
+        {
+          "source": "Politico",
+          "url": "https://politico.com/news/2026/12/28/rubio-cuba-strikes-2028-presidential-race-01228963"
+        }
+      ]
+    },
+    {
+      "id": "d05c820e",
+      "section": "world",
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "lang": "en",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+      "publishedAt": "2026-12-29T18:01:22.000Z",
+      "snippet": "Mexico joins Brazil and Canada in a joint diplomatic condemnation of the US strike on Cuba, signed by foreign ministers.",
+      "brief": null,
+      "basis": "summaries",
+      "why": "Hemisphere's biggest economies break ranks with Washington together",
+      "eventKey": "us-ataque-cuba-condena-conjunta",
+      "alsoCovered": []
+    },
+    {
+      "id": "e21d35ab",
+      "section": "world",
+      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "publishedAt": "2026-12-29T12:08:45.000Z",
+      "snippet": "Putin phoned Finland's president to acknowledge a Russian cruise missile entered its airspace, blaming a malfunction, though doubts remain.",
+      "brief": "Vladimir Putin phoned Finnish President Alexander Stubb to acknowledge that a Russian cruise missile entered Finnish airspace and to express regret, blaming a technical malfunction. Analysts question that explanation, noting the missile's low speed, altitude and straight path suggest deliberate programming, possibly to gather intelligence on Finnish air defences. Putin promised an investigation, though his admission offers little certainty about what really happened.",
+      "basis": "article",
+      "why": "Second missile incursion in a month tests NATO's eastern flank",
+      "eventKey": "russian-missile-finland-airspace-putin-call",
+      "alsoCovered": []
+    },
+    {
+      "id": "04e89c79",
+      "section": "world",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "publishedAt": "2026-12-29T16:58:14.000Z",
+      "snippet": "About 85 Palestinians have died since Gadi Eisenkot became Israel's prime minister on December 10, according to health officials.",
+      "brief": "More than 75,000 Palestinians have been killed in Gaza since 2023, and roughly 85 have died in strikes and shootings since Gadi Eisenkot became Israel's prime minister on 10 December. The newest death was a 10-year-old girl shot by Israeli troops in Beit Lahia, though the military said it was unaware of her death. Violence has continued despite the Trump-brokered October ceasefire, and a new round of talks is set for next month.",
+      "basis": "article",
+      "why": "Killing continues under new PM Eisenkot despite ceasefire hopes",
+      "eventKey": "gaza-death-toll-75000-dec-2026",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "1583051c",
+        "section": "cleantech",
+        "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+        "publishedAt": "2026-12-29T11:00:51.000Z",
+        "snippet": "Analysts estimate the EPA methane rollback would cause roughly 8,350 deaths and far exceed the industry savings the administration claims.",
+        "brief": "A analysis by the Environmental Protection Network, a group of former EPA air division officials, estimates that the Trump EPA's plan to roll back Biden-era methane limits would cause about 8,350 US deaths and roughly $159bn in economic damages through 2050. The authors used the EPA's own peer-reviewed modelling tools, which the agency no longer applies to its rollbacks. The EPA has instead highlighted about $45bn in industry savings, and the repeal proposal's public comment period closed in December.",
+        "basis": "article",
+        "why": "Quantifies the cost of EPA methane rollback against industry savings",
+        "eventKey": "epa-methane-rollback-health-cost-analysis",
+        "alsoCovered": []
+      },
+      {
+        "id": "f026878b",
+        "section": "cleantech",
+        "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance",
+        "publishedAt": "2026-12-28T14:46:24.000Z",
+        "snippet": "Analysis argues that multi-week cold snaps stress grids differently than short peaks, making stored energy and firm reserves as important as fast-responding flexibility.",
+        "brief": "ISO New England kept the grid reliable through a 19-day freezing spell from January 23 to February 10, 2026, using 7.67 TWh of electricity, with a winter peak of 20.2 GW. Gas supplies were tight because pipelines prioritize heating, so some generators switched to oil, which supplied roughly 40% of net generation in one hour. The grid operator's answer was daily 21-day energy assessments that helped market players secure fuel and plan operations.",
+        "basis": "article",
+        "why": "Multi-week cold makes long-duration storage and firm reserves essential",
+        "eventKey": "new-england-19-day-cold-spell-grid-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "c222089b",
+        "section": "cleantech",
+        "title": "Ukraine on track to connect most renewable energy in almost five years",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+        "publishedAt": "2026-12-29T06:00:42.000Z",
+        "snippet": "Ukraine's 2026 wind and solar additions would be its largest since the full-scale invasion, rebuilding grid capacity destroyed by Russian strikes.",
+        "brief": "Ukraine is set to bring more wind and solar capacity online this year than at any point since the 2022 invasion, according to Rystad Energy analysis of preliminary industry data. The projects could supply roughly two million homes, and wind additions alone may exceed the previous four years combined. Officials and analysts point to grid strain and war risks as ongoing obstacles, with severe winter outages still expected.",
+        "basis": "article",
+        "why": "Wartime grid rebuilt with distributed wind and solar",
+        "eventKey": "ukraine-renewables-capacity-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "6c708088",
+        "section": "cleantech",
+        "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile",
+        "publishedAt": "2026-12-29T12:00:00.000Z",
+        "snippet": "A 168 MW solar and 336 MW/1,344 MWh battery project in Tarapacá is under construction and due online in 2027.",
+        "brief": "Fotowatio Renewable Ventures, part of Jameel Energy, has sold its Tarapacá hybrid project in northern Chile to Qualitas Energy, though the price was not disclosed. The site pairs a 168 MWp solar plant with a 336 MW/1,344 MWh battery system and is expected to generate about 470 GWh a year. Construction is financed by a bank consortium and the project will connect to the grid at the Nueva Pozo Almonte substation.",
+        "basis": "article",
+        "why": "Four-hour batteries paired 2:1 with solar in Chile's north",
+        "eventKey": "qualitas-tarapaca-solar-storage-chile",
+        "alsoCovered": []
+      },
+      {
+        "id": "9c4f6630",
+        "section": "cleantech",
+        "title": "BAAJA Explained By A Solar Industry Insider We’ve Never Heard Of Before",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/28/baaja-ders-distributed-energy-resources-solar-storage",
+        "publishedAt": "2026-12-28T20:45:23.000Z",
+        "snippet": "Rooftop solar stakeholders expect the new BAAJA federal permitting reform law to speed up residential solar deployment.",
+        "brief": "President Trump has signed the BAAJA federal permitting bill into law, and environmental groups fear it gives fossil fuel builders free rein for new power plants. Solar advocates read it differently, citing Zeo Energy's view that it opens wholesale markets to home batteries through aggregations of at least 100 kW and devices from 5 kW to 5 MW. Zeo also says the law sets 180-day market-rule deadlines and protects solar and storage permits, while wind faces uncertainty given Trump's stated opposition.",
+        "basis": "article",
+        "why": "New federal permitting law could cut rooftop soft costs",
+        "eventKey": "baaja-permitting-reform-solar",
+        "alsoCovered": []
+      },
+      {
+        "id": "f77998d1",
+        "section": "cleantech",
+        "title": "US residential solar market faces another year of consolidation",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/29/us-residential-solar-market-faces-another-year-of-consolidation",
+        "publishedAt": "2026-12-29T14:00:00.000Z",
+        "snippet": "Batteries paired with virtual power plants are expected to drive sales as weak demand and installer failures persist.",
+        "brief": "Residential solar experts surveyed by pv magazine USA expect 2027 to be another difficult year, with installer margins squeezed and further bankruptcies likely. Batteries are increasingly the lead product, with solar offered as an add-on, and Wood Mackenzie and SEIA reported a 24% year-over-year drop in Q3 2026. Many expect data centers and tech companies to fund home batteries in exchange for grid access, while service work is emerging as a revenue source for installers.",
+        "basis": "article",
+        "why": "VPP-linked batteries become residential solar's survival business model",
+        "eventKey": "us-residential-solar-consolidation-2027",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "39cd029e",
+        "section": "ai",
+        "title": "El nuevo Congreso de EE UU cita a Zuckerberg, Musk, Altman, Amodei y Pichai para abordar la seguridad de la IA",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-de-ee-uu-cita-a-zuckerberg-musk-altman-amodei-y-pichai-para-abordar-la-seguridad-de-la-ia.html",
+        "publishedAt": "2026-12-29T18:41:17.000Z",
+        "snippet": "Executives from Meta, Tesla, OpenAI, Anthropic and Google are called to testify on AI safety and possible new rules.",
+        "brief": "Five prominent tech leaders, including Elon Musk, Mark Zuckerberg and Sam Altman, have been summoned to testify before the new US House of Representatives panel on February 9. Frank Pallone, the incoming chair of the energy and commerce committee, announced the hearing, which brings together heads of firms leading AI development. It arrives as Democrats plan a broad effort to write rules for the technology amid growing worry about its dangers.",
+        "basis": "summaries",
+        "why": "Democratic Congress signals binding AI safety obligations are coming",
+        "eventKey": "congreso-eeuu-cita-ejecutivos-ia",
+        "alsoCovered": [
+          {
+            "source": "The Guardian",
+            "url": "https://theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
+          }
+        ]
+      },
+      {
+        "id": "a93aeff5",
+        "section": "ai",
+        "title": "Google says hackers stole code from its latest AI models at Christmas",
+        "originalTitle": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
+        "publishedAt": "2026-12-29T17:20:33.000Z",
+        "snippet": "Google says attackers took code from its recent Gemini models over the Christmas period, with the models released in November.",
+        "brief": "Google says hackers obtained code from its Gemini 4 Hydrogen and Carbon AI models, which were released in November, around the Christmas period. The source text is a single short Spanish-language feed summary from El País and does not give further details such as the number of files taken, how the breach happened, or what Google has done in response. Because the available text is too thin to explain the impact or next steps, the story is best read as an early, limited report.",
+        "basis": "summaries",
+        "why": "Frontier model code theft raises lab security stakes",
+        "eventKey": "google-gemini-code-theft-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "9b978f1e",
+        "section": "ai",
+        "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+        "publishedAt": "2026-12-29T13:49:17.000Z",
+        "snippet": "New US chip export rules take effect January 1 as China threatens retaliation and Taiwan responds to Trump's remarks.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Chip export curbs become law Jan 1; China threatens retaliation",
+        "eventKey": "us-ai-chip-curbs-taiwan-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "95e90815",
+        "section": "ai",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "lang": "en",
+        "source": "theverge.com",
+        "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "publishedAt": "2026-12-29T11:12:53.000Z",
+        "snippet": "Anthropic reversed a Claude feature that scanned user devices after users objected, drawing a notable backlash from the developer community.",
+        "brief": "Anthropic has removed an undisclosed module called Umber Finch from its Claude Desktop app, which secretly gathered information about some users' computers. Chinese developer WildVariable found it ran 153 native system queries and produced a report with 136 data fields, covering hardware, security software, and user activity. Anthropic called it a fraud prevention test run on fewer than 10 percent of accounts, says it has ended the test and is deleting the collected data.",
+        "basis": "article",
+        "why": "Follow-up: Anthropic reverses device-scanning after developer backlash",
+        "eventKey": "anthropic-claude-device-scan-removed",
+        "alsoCovered": []
+      },
+      {
+        "id": "40e2d097",
+        "section": "ai",
+        "title": "A guide to Congress’ big plans for Big Tech",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+        "publishedAt": "2026-12-29T13:00:00.000Z",
+        "snippet": "Democrats take control of Congress in January with plans to regulate Big Tech and AI, partly driven by data-centre electricity cost worries.",
+        "brief": "Democrats, now holding majorities in both chambers after the 2026 midterms, plan to use their new power to pursue Big Tech and AI regulation and to open wide oversight probes. Lawmakers say they want bills to reach President Trump's desk even if he vetoes them, partly to build a record for 2028. Investigations are expected to target Nvidia's handling of Jensen Huang, Elon Musk's DOGE and business dealings, and financial ties between Trump officials and tech firms.",
+        "basis": "article",
+        "why": "Data-centre electricity costs drive the regulatory agenda",
+        "eventKey": "congress-big-tech-ai-plans-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "d9eb1ad2",
+        "section": "ai",
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "lang": "en",
+        "source": "github.com",
+        "url": "https://github.com/simeronAI/marlin",
+        "publishedAt": "2026-12-29T15:45:09.000Z",
+        "snippet": "A 2.6 GB open model reportedly outperforms much larger 12B and 24B models while running at about 115 tokens per second.",
+        "brief": "Marlin-4B, a 2.6 GB open-weight model from the Marlin project, scored higher than Mistral's Devstral Small 2 24B (65.1%) and Gemma 4 E2B (61.7%) in the authors' zero-shot benchmark suite. It also reached 82.8% on MATH-500 under a matched grader and decodes in about 11.2 seconds, while larger models like Gemma 4 12B scored higher overall but needed 7.5 GB and about 46 seconds. The models are released under Apache-2.0 and can be run through Ollama, llama.cpp, or a Hugging Face Space.",
+        "basis": "article",
+        "why": "Small open model claims big efficiency gains worth testing locally",
+        "eventKey": "marlin-4b-model-release-dec-2026",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "ed1c4ceb",
+        "section": "world",
+        "title": "Sheinbaum shares Díaz-Canel's position: \"What we want is international solidarity\"",
+        "originalTitle": "Sheinbaum comparte la postura de Díaz-Canel: “Lo que queremos es la solidaridad internacional”",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/mexico/2026-12-29/sheinbaum-comparte-la-postura-de-diaz-canel-lo-que-queremos-es-la-solidaridad-internacional.html",
+        "publishedAt": "2026-12-29T14:50:54.000Z",
+        "snippet": "Mexico's president again criticized the US attack on Havana and called for diplomacy to ease tensions.",
+        "brief": "Mexican President Claudia Sheinbaum again criticized the US attack on Havana and called for a diplomatic exit to ease tensions, echoing Cuban President Miguel Díaz-Canel's appeal for international solidarity. The feed summaries give no figures on casualties or damage. Other coverage reports protests across the United States against the attack, and some Americans worry about being drawn into another conflict.",
+        "basis": "summaries",
+        "why": "Sheinbaum doubles down despite Trump rebuke, risking USMCA leverage",
+        "eventKey": "us-strike-cuba-protests",
+        "alsoCovered": [
+          {
+            "source": "BBC",
+            "url": "https://bbc.co.uk/news/articles/cwj33e3vxmglo"
+          },
+          {
+            "source": "Al Jazeera",
+            "url": "https://aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "id": "eb5ea458",
+        "section": "world",
+        "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+        "publishedAt": "2026-12-29T18:57:39.000Z",
+        "snippet": "Prime Minister Andy Burnham said the UK cannot support the strikes but stopped short of condemning them, after ministers urged de-escalation.",
+        "brief": "Prime Minister Andy Burnham said the UK \"can't support\" Donald Trump's strikes on Cuba, saying no evidence justified the US action, and urged de-escalation and diplomacy. The stance is firmer than before but stops short of condemnation, which is tougher than France and the UN have taken. Former diplomat Kim Darroch warned that Trump has a record of vindictive retaliation such as tariffs, which explains the cautious wording.",
+        "basis": "article",
+        "why": "Key ally distances itself, isolating Washington diplomatically",
+        "eventKey": "uk-response-us-cuba-strikes-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "d5509efb",
+        "section": "world",
+        "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+        "publishedAt": "2026-12-29T16:11:41.000Z",
+        "snippet": "The strike follows months of blackouts, food shortages and price spikes that threaten the Cuban government's survival.",
+        "brief": "A military strike on Monday came after months of hardship for Cubans, who have faced power outages, long lines for food, and sharply rising prices. The New York Times reports that these conditions also pose a risk to the survival of the Cuban government. The source offers few details beyond that, so the strike's scope and aftermath are not covered here.",
+        "basis": "summaries",
+        "why": "Blackouts and shortages suggest regime fragility after strike",
+        "eventKey": "us-military-strike-cuba-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "70777000",
+        "section": "world",
+        "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+        "publishedAt": "2026-12-29T17:22:00.000Z",
+        "snippet": "Sixty-one newly created accounts staked about $17,000 on a US strike shortly before it happened, prompting insider-trading concerns.",
+        "brief": "An analytics firm, BetInt, reports that 61 newly opened Polymarket accounts wagered roughly $17,000 on a US strike against Cuba shortly before it began early Monday. One account placed a single $1,127 bet about 70 minutes before Donald Trump announced the operation, and the firm says the pattern suggests someone may have traded on confidential military information. Lawmakers and state officials are already increasing scrutiny of prediction-market bettors tied to sensitive national security decisions.",
+        "basis": "article",
+        "why": "Suspected insider bets raise prediction-market regulation questions",
+        "eventKey": "polymarket-cuba-bets-dec-2026",
+        "alsoCovered": [
+          {
+            "source": "El País",
+            "url": "https://elpais.com/us/2026-12-29/investigan-61-cuentas-de-polymarket-por-apuestas-sospechosas-antes-del-ataque-de-estados-unidos-a-cuba.html"
+          }
+        ]
+      },
+      {
+        "id": "7b6ca38e",
+        "section": "world",
+        "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+        "publishedAt": "2026-12-29T16:47:55.000Z",
+        "snippet": "Analysts warn Beijing could read the Cuba strike as a signal that US power in the hemisphere is limited, affecting Taiwan calculations.",
+        "brief": "A New York Times feed summary says Chinese leader Xi Jinping could point to President Trump's claim of dominance over the Western Hemisphere as justification for asserting Chinese power in Asia. The summary does not describe the Cuba strike itself, its scale, or any concrete Chinese response. Readers should treat the Taiwan implications as an analyst's possibility rather than a reported development.",
+        "basis": "summaries",
+        "why": "Strike may reshape Beijing's calculus on Taiwan",
+        "eventKey": "cuba-strike-china-taiwan-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "49aedb65",
+        "section": "world",
+        "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+        "publishedAt": "2026-12-29T16:47:42.000Z",
+        "snippet": "The Houthis say Saudi strikes killed dozens in Mokha, a city the Yemeni government is trying to retake with Saudi backing.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Saudi escalation in Yemen threatens Red Sea shipping again",
+        "eventKey": "saudi-strikes-mokha-yemen-dec-2026",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2886,
+      "fresh": 301,
+      "classified": 301,
+      "kept": 198,
+      "stories": 154,
+      "candidates": 45,
+      "picked": 22,
+      "briefs": 19
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 147567,
+      "outputTokens": 42050,
+      "costUsd": 0.1076
+    },
+    "notes": []
+  }
+}
