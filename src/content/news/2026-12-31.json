@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T20:24:53.306Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "b17f5e16",
+      "section": "world",
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "publishedAt": "2026-12-31T11:43:09.000Z",
+      "snippet": "Araghchi says Iranian forces are readier than at any point since February, responding to reports Trump is weighing a large-scale attack to force negotiations.",
+      "brief": "Tehran's foreign minister, Abbas Araghchi, responded to US media reports of a possible large offensive by saying Iran is ready for war and better prepared than at any point since fighting began in February. Speaking near the Minab school where 120 children died in an early strike, he warned that any conflict would threaten the entire region, not only Iran. Oil rose 4% to $88.3 a barrel, and Iran says talks require sanctions relief and an end to the US blockade first.",
+      "basis": "article",
+      "why": "New US strikes risk wider war and Strait of Hormuz disruption",
+      "eventKey": "iran-us-war-resumption-threat-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "El País",
+          "url": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html"
+        }
+      ]
+    },
+    {
+      "id": "7f627608",
+      "section": "world",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "publishedAt": "2026-12-31T17:53:40.000Z",
+      "snippet": "Rescuers are searching for dozens still missing after a massive avalanche buried a remote Kashmir village, with the death toll at 31 or more.",
+      "brief": "An avalanche buried homes in GG Sheikh village in the remote Gurez valley near the Line of Control, killing at least 31 people with 25 more missing. Rescue teams struggled to reach the area because heavy snow blocked roads and stopped helicopters from landing, and officials said the death toll could rise toward 60. Searches were expected to continue as weather improved.",
+      "basis": "article",
+      "why": "Dozens still missing; remote terrain slows rescue as toll may rise",
+      "eventKey": "kashmir-avalanche-village-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+        },
+        {
+          "source": "NPR",
+          "url": "https://npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+        },
+        {
+          "source": "Expansión",
+          "url": "https://expansion.mx/mundo/2026/12/31/avalancha-en-cachemira-deja-65-muertos-en-el-himalaya"
+        }
+      ]
+    },
+    {
+      "id": "b68ee7f4",
+      "section": "world",
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "lang": "en",
+      "source": "The Guardian",
+      "url": "https://theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "publishedAt": "2026-12-31T15:55:50.000Z",
+      "snippet": "A 48-hour holiday ceasefire expires with Russian drone strikes on Kharkiv reported during the pause, killing a child and wounding two more.",
+      "brief": "Ukrainians are preparing to start a fifth year of war amid widespread power outages, after a 48-hour holiday ceasefire that Ukraine says Russia violated with drone strikes in Kharkiv that killed a child. Russia and Ukraine swapped 350 prisoners each in Belarus, part of a series of exchanges that returned more than 3,400 prisoners this month. Little evidence suggests the conflict is nearing an end despite Trump's claims, and a second two-day truce is planned for 6 to 8 January.",
+      "basis": "article",
+      "why": "Truce lapses with peace talks only possible in January",
+      "eventKey": "ukraine-new-year-ceasefire-ends-2026",
+      "alsoCovered": []
+    },
+    {
+      "id": "e7da4d2c",
+      "section": "world",
+      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+      "publishedAt": "2026-12-31T10:33:41.000Z",
+      "snippet": "The law bars Chinese-linked cars, parts and software from the US market until at least 2042, and comes with new copper import tariffs.",
+      "brief": "President Trump signed legislation on Wednesday that bars the manufacture, sale, and import of vehicles and certain auto parts and software linked to China, Russia, Iran, or North Korea. The ban runs until at least 2042, and lawmakers and automakers had raised national security and jobs concerns. The measure was framed as protecting the American auto sector from cheap electric vehicles, and it was signed alongside new tariffs on copper imports.",
+      "basis": "summaries",
+      "why": "Locks Chinese automakers out until 2042; Beijing retaliation likely next",
+      "eventKey": "trump-chinese-car-ban-law-dec-2026",
+      "alsoCovered": [
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+        }
+      ]
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "ea150f1b",
+        "section": "cleantech",
+        "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map",
+        "publishedAt": "2026-12-31T09:00:00.000Z",
+        "snippet": "Sodium-ion moved to GWh-scale supply deals and grid projects in 2026, though it still costs more than LFP.",
+        "brief": "CATL and Beijing HyperStrong signed a strategic deal in April for 60 GWh of sodium-ion batteries, to be supplied across three years, though no price was released. It is described as the largest sodium-ion supply pact so far, yet grid deployment is still in early stages. Developers remain wary because the chemistry has little field-proven performance data, and sodium-ion cells still cost more than lithium iron phosphate.",
+        "basis": "article",
+        "why": "GWh-scale sodium-ion deals test challenge to LFP despite cost premium",
+        "eventKey": "sodium-ion-catl-60gwh-2026-review",
+        "alsoCovered": []
+      },
+      {
+        "id": "5feae78f",
+        "section": "cleantech",
+        "title": "Chinese machines behind US solar push could add 30 GW of ingot capacity",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity",
+        "publishedAt": "2026-12-31T07:30:00.000Z",
+        "snippet": "China shipped 2,266 crystal pullers to the US in five months, but proposed Chinese export licensing could constrain their operation.",
+        "brief": "SemiAnalysis now estimates that Chinese crystal pullers shipped to the US could support 30 GW of annual ingot capacity, up from an earlier 28 GW figure, with a plausible range of 25 to 39 GW. That is nearly three times the 10.3 GW of existing US ingot capacity, according to SEIA. The estimate points to Zhejiang Jingsheng as the likely supplier, though Jingsheng had not responded to a request for comment, and China's proposed export licensing for crystal growth technology could complicate support for equipment already overseas.",
+        "basis": "article",
+        "why": "US ingot onshoring hinges on Chinese equipment and export licences",
+        "eventKey": "china-crystal-pullers-us-solar-ingot",
+        "alsoCovered": []
+      },
+      {
+        "id": "ba834bc1",
+        "section": "cleantech",
+        "title": "United States imposes 15% tariffs on copper and shakes world metal market",
+        "originalTitle": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
+        "publishedAt": "2026-12-31T11:09:22.000Z",
+        "snippet": "The tariff doubles in 2028 and threatens higher costs for North American industry, with Chile, Canada and Peru among the most exposed suppliers.",
+        "brief": "The United States will charge a 15% tariff on imported refined copper, rising to 30% on January 1, 2028, according to a proclamation signed by President Donald Trump. The announcement pushed London copper prices up 9% to about $12,800 a ton, and Shanghai futures hit their daily limit. Analysts expect suppliers such as Chile, which provides 46% of refined copper imports, to seek exemptions through trade deals before the deadline.",
+        "basis": "article",
+        "why": "Copper tariff doubling in 2028 raises grid and battery costs",
+        "eventKey": "us-copper-tariff-15-percent-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "60e9546e",
+        "section": "cleantech",
+        "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal",
+        "publishedAt": "2026-12-31T11:15:00.000Z",
+        "snippet": "Iron-air batteries drew deals covering tens of gigawatt-hours this year, though public operating data for these multi-day systems remains scarce.",
+        "brief": "Amsterdam-based Ore Energy agreed in June with Budget Thuis, a large Dutch supplier, to build up to 1 GWh of iron-air storage in the Netherlands. Only 400 MWh is firmly committed so far, with delivery expected in 2028, and the deal's value was not revealed. Ore calls it the first agreement of its kind between an iron-air maker and a European energy supplier, though its earlier pilot results remain unpublished.",
+        "basis": "article",
+        "why": "Multi-day storage scaling, but operating data still scarce",
+        "eventKey": "iron-air-storage-european-deal-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "bddfc76e",
+        "section": "cleantech",
+        "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout",
+        "publishedAt": "2026-12-31T02:55:40.000Z",
+        "snippet": "India added 44.7 GW of solar in the first 11 months of 2026, exceeding its full-year 2025 total, with Adani leading batteries.",
+        "brief": "India installed a record solar capacity burst in the first eleven months of the year, with gains running roughly 28 percent ahead of last year and already surpassing the full-year total for 2025. Adani Green led the storage push, bringing its Khavda battery site to about 10 GWh, roughly half of the country's grid-linked storage. The coming test is whether these additions can deliver electricity when demand peaks and at prices consumers can manage.",
+        "basis": "article",
+        "why": "India's record solar pace pairs with Adani battery buildout",
+        "eventKey": "india-record-solar-additions-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "e7677a1d",
+        "section": "cleantech",
+        "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point",
+        "publishedAt": "2026-12-31T08:00:00.000Z",
+        "snippet": "Spain's solar market slowed as negative prices and curtailment hurt standalone projects, while €818 million backed storage.",
+        "brief": "Spain's solar market has hit a turning point as fast photovoltaic growth collides with falling electricity prices, rising curtailment and too little storage. New installations fell 34% year on year between January and October, even though solar set generation records and led the country's power mix for several months. Government responses include €818 million for 2.2 GW/9.4 GWh of storage and a new capacity market.",
+        "basis": "article",
+        "why": "Curtailment and negative prices push Spain's capital toward storage",
+        "eventKey": "spain-solar-yearbook-2026",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "34a666e7",
+        "section": "ai",
+        "title": "2026’s biggest power play",
+        "lang": "en",
+        "source": "The Verge",
+        "url": "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "publishedAt": "2026-12-31T12:00:00.000Z",
+        "snippet": "Meta's $27 billion Louisiana data center would need roughly triple New Orleans' annual electricity, prompting Entergy to plan three new gas plants.",
+        "brief": "Tech companies are becoming major players in energy, with AI data centers driving new power projects. Meta's Louisiana data center has grown to a $50 billion project needing four times New Orleans' peak electricity demand, and utility Entergy now plans 10 new gas plants instead of three. Analysts say the trend is deepening reliance on fossil fuels, with 130 proposed behind-the-meter gas plants for data centers in the US.",
+        "basis": "article",
+        "why": "Data-centre load drives new gas plants; triple New Orleans' demand",
+        "eventKey": "meta-louisiana-data-center-power-gas-plants",
+        "alsoCovered": []
+      },
+      {
+        "id": "df8d4710",
+        "section": "ai",
+        "title": "FCC approves second US data centre project in space",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+        "publishedAt": "2026-12-31T19:05:20.000Z",
+        "snippet": "Starcloud's plan for 88,000 satellites acting as orbital data centres is the second such project the FCC has cleared.",
+        "brief": "The US Federal Communications Commission has approved a plan from Starcloud to launch 88,000 satellites that would act as data centres in low-Earth orbit. The filing marks the second such orbital data centre project the regulator has cleared. The source summary gives no details on launch timing, costs, or when the satellites would begin operating.",
+        "basis": "summaries",
+        "why": "Orbital compute as regulators' answer to terrestrial power limits",
+        "eventKey": "fcc-approves-starcloud-orbital-data-centers",
+        "alsoCovered": []
+      },
+      {
+        "id": "cca76948",
+        "section": "ai",
+        "title": "Anthropic stops cyberattack attempt just days after Google's AI suffered code theft",
+        "originalTitle": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+        "publishedAt": "2026-12-31T12:00:56.000Z",
+        "snippet": "Anthropic says it blocked a cyberattack attempt days after code was stolen from Google's AI, and Amodei urged stronger security.",
+        "brief": "Anthropic says it stopped a cyberattack attempt this week, with CEO Dario Amodei confirming it in a post on X and calling for stronger security. Reuters sources said the failed intrusion happened around the same time as Google's Gemini code theft, and Anthropic found no sign that code, customer data or models were taken. Amodei and other AI chiefs are due before the US Congress on February 9 to explain AI security.",
+        "basis": "article",
+        "why": "Frontier-lab security now a live threat after Google code theft",
+        "eventKey": "anthropic-cyberattack-google-code-theft",
+        "alsoCovered": []
+      },
+      {
+        "id": "c93d487d",
+        "section": "ai",
+        "title": "AI is coming up with math that even experts find strange",
+        "lang": "en",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+        "publishedAt": "2026-12-31T19:27:58.000Z",
+        "snippet": "AI systems are producing novel mathematical constructs that experts find unfamiliar, suggesting independent idea generation.",
+        "brief": "OpenAI's agents reportedly used a hybrid approach dubbed tensor geometry to tackle the Riemann hypothesis, widely seen as math's toughest open puzzle, after first working on a chip-circuit logic problem and a large algebra question. Oxford's James Maynard, once a skeptic, says the resulting reasoning looks unfamiliar to him. An Anthropic researcher had claimed a proof weeks earlier, so credit is contested.",
+        "basis": "article",
+        "why": "Signals models generating genuinely novel research ideas",
+        "eventKey": "ai-generates-novel-math",
+        "alsoCovered": []
+      },
+      {
+        "id": "0f335acb",
+        "section": "ai",
+        "title": "Anthropic collected data from its Claude users' computers",
+        "originalTitle": "Anthropic recopiló datos de las computadoras de sus usuarios de Claude",
+        "lang": "es",
+        "source": "Expansión",
+        "url": "https://expansion.mx/tecnologia/2026/12/30/claude-desktop-recopilacion-datos-usuarios",
+        "publishedAt": "2026-12-30T18:26:56.000Z",
+        "snippet": "Anthropic cancelled a fraud-prevention test that collected device data from some Claude users, drawing criticism and cancellations.",
+        "brief": "Anthropic secretly tested code in its Claude Desktop app that could gather up to 136 data fields about users' computers, including processor details, security settings and VPN use. The experiment ran from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts. The company said it aimed to catch people mass-creating accounts to resell access, cancelled the test after a developer found the code, and says it will delete the data collected.",
+        "basis": "article",
+        "why": "Claude user trust and privacy practices under scrutiny",
+        "eventKey": "anthropic-claude-device-data-fraud-test",
+        "alsoCovered": []
+      },
+      {
+        "id": "53dcaa80",
+        "section": "ai",
+        "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+        "lang": "en",
+        "source": "247wallst.com",
+        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+        "publishedAt": "2026-12-31T15:09:24.000Z",
+        "snippet": "Reported figures show OpenAI lost more money in three months than Anthropic has in its entire history, as OpenAI plans an IPO.",
+        "brief": "OpenAI's third-quarter operating loss reached about $13.5 billion, according to a Financial Times report that counts stock-based compensation. That figure is larger than every operating loss Anthropic has booked since its 2021 founding. Because OpenAI is private, the number has not been checked against an audited filing, which limits how firmly it can be confirmed.",
+        "basis": "article",
+        "why": "Cash burn contrast frames OpenAI IPO and lab economics",
+        "eventKey": "openai-losses-vs-anthropic-report",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "74d75279",
+        "section": "world",
+        "title": "US anti-drug czar threatens to attack Mexican cartels \"by land, sea and air\"",
+        "originalTitle": "La zar antidrogas de Estados Unidos amenaza con atacar a los cárteles mexicanos “por tierra, mar y aire”",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/mexico/2026-12-31/la-zar-antidrogas-de-estados-unidos-amenaza-con-atacar-a-los-carteles-mexicanos-por-tierra-mar-y-aire.html",
+        "publishedAt": "2026-12-31T16:26:59.000Z",
+        "snippet": "The US drug czar threatens land, sea and air action against Mexican cartels, after a clash between the US and Mexican presidents over Cuba.",
+        "brief": "US drug czar Sara Carter warned in a television interview that Washington would go after Mexican cartels on the ground if Mexico does not cooperate, saying the cartels must be dismantled starting in Mexico. Her remarks follow a fresh verbal clash between Donald Trump and President Claudia Sheinbaum over a US military operation in Cuba. Analysts quoted in the report see Trump's repeated threats of intervention in Mexico as a possible violation of international law.",
+        "basis": "article",
+        "why": "Unilateral US action on Mexican soil would upend bilateral security",
+        "eventKey": "us-drug-czar-threatens-mexican-cartels",
+        "alsoCovered": []
+      },
+      {
+        "id": "bcc351ce",
+        "section": "world",
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "lang": "en",
+        "source": "The Guardian",
+        "url": "https://theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "publishedAt": "2026-12-31T17:05:15.000Z",
+        "snippet": "Brent rose above $90 a barrel after reports Trump weighed a large-scale strike near the Strait of Hormuz, pushing 2026 gains to about 45%.",
+        "brief": "Brent crude rose more than 6% on Thursday to about $90 a barrel after US reports said Trump met national security aides at Mar-a-Lago to discuss possible large-scale strikes on Iran. Iran responded that it was ready for war, which fed fears of further disruption to Hormuz oil supplies. Prices remain well below the spring highs of $126 to $138, and analysts polled by Reuters expect easing in 2027.",
+        "basis": "article",
+        "why": "Brent above $90 feeds inflation as Fed weighs hikes",
+        "eventKey": "oil-jumps-trump-iran-strikes-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "c257b56f",
+        "section": "world",
+        "title": "Cuba deploys military vehicle in Havana after US strike",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+        "publishedAt": "2026-12-31T18:16:35.000Z",
+        "snippet": "Armoured vehicles and soldiers were deployed to Havana's Revolution Square following a US strike on a naval shipyard, a sharp escalation.",
+        "brief": "Cuban soldiers and an armoured vehicle were reported in Havana's Revolution Square following a reported US strike on a naval shipyard. The feed summary does not give casualty figures, the scale of the strike, or any official Cuban or US response. Without those details, the report only confirms the troop and vehicle sighting and the strike itself.",
+        "basis": "summaries",
+        "why": "Havana militarises, signalling Cuba expects further US strikes",
+        "eventKey": "us-strike-havana-naval-shipyard-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "ae77a6e7",
+        "section": "world",
+        "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+        "publishedAt": "2026-12-30T21:25:28.000Z",
+        "snippet": "Kim Jong-un says the U.S. attack on Cuba motivates North Korea to expand its nuclear arsenal and long-range missile deployments.",
+        "brief": "North Korean leader Kim Jong-un responded to a United States attack on Cuba by saying it gave his country a new reason to rely on its nuclear arsenal. He described the American action as savagery and used it to justify his defense posture. The source summary does not give details of the Cuba strike itself or confirm the specific missile deployment plans named in the headline, so the wider picture remains unclear.",
+        "basis": "summaries",
+        "why": "Cuba strike now fuelling nuclear escalation in Asia",
+        "eventKey": "us-strike-cuba-north-korea-response",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2878,
+      "fresh": 294,
+      "classified": 294,
+      "kept": 197,
+      "stories": 184,
+      "candidates": 45,
+      "picked": 20,
+      "briefs": 20
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 150866,
+      "outputTokens": 37888,
+      "costUsd": 0.0998
+    },
+    "notes": []
+  }
+}
