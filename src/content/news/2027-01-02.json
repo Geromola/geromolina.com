@@ -1,0 +1,415 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T18:51:33.213Z",
+  "degraded": false,
+  "mustKnow": [
+    {
+      "id": "9711fd2e",
+      "section": "world",
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/videos/c699915z3329o",
+      "publishedAt": "2027-01-02T11:15:04.000Z",
+      "snippet": "Explosions have been reported across several Gulf states, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "brief": "Fresh US and Israeli strikes hit several Iranian cities, including Tehran and Mashhad, and Iran responded with missile and drone fire aimed at American and Israeli targets. Explosions were also reported across Gulf states such as Dubai, Qatar, Bahrain and Saudi Arabia, while Israel, Jordan and Kuwait cited incoming missile threats. The escalation came after months of stalled negotiations over Hormuz shipping and Iran's nuclear program, with US officials calling the renewed attacks necessary.",
+      "basis": "summaries",
+      "why": "Gulf states hit; watch oil prices and Iranian retaliation scale",
+      "eventKey": "us-israel-strikes-iran-jan-2027",
+      "alsoCovered": [
+        {
+          "source": "The New York Times",
+          "url": "https://nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html"
+        },
+        {
+          "source": "El País",
+          "url": "https://elpais.com/internacional/2027-01-02/los-mapas-de-la-nueva-oleada-de-ataques-de-ee-uu-e-israel-y-la-respuesta-de-iran.html"
+        },
+        {
+          "source": "NPR",
+          "url": "https://npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+        },
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble"
+        },
+        {
+          "source": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss"
+        },
+        {
+          "source": "Expansión",
+          "url": "https://expansion.mx/mundo/2027/01/02/trump-amenaza-con-destruir-la-maquinaria-belica-de-iran"
+        },
+        {
+          "source": "El Universal",
+          "url": "https://eluniversal.com.mx/mundo/netanyahu-respalda-a-eisenkot-tras-ataque-con-eu-a-iran-insiste-en-derrocar-al-regimen"
+        }
+      ]
+    },
+    {
+      "id": "4c7a5c81",
+      "section": "world",
+      "title": "Trump Offers Little Explanation for Renewing Iran Strikes in War He Said He’d Already Won",
+      "lang": "en",
+      "source": "The New York Times",
+      "url": "https://nytimes.com/2027/01/02/world/middleeast/trump-iran-war-timing.html",
+      "publishedAt": "2027-01-02T18:16:41.000Z",
+      "snippet": "Trump gave little justification for resuming strikes, blamed Democrats for opposing the war, and called the campaign already won.",
+      "brief": "President Trump held a news conference on Saturday where he boasted about a new round of strikes on Iran and blamed Democrats for opposing the war. He said Mojtaba Khamenei and numerous high-ranking generals were killed and that the US is not leaving Iran. Incoming Senate majority leader Chuck Schumer said he told Secretary of State Marco Rubio the military campaign must end immediately.",
+      "basis": "summaries",
+      "why": "No clear rationale given; war aims and end point undefined",
+      "eventKey": "us-israel-strikes-iran-khamenei-killed-jan-2027",
+      "alsoCovered": [
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+        },
+        {
+          "source": "El País",
+          "url": "https://elpais.com/videos/2027-01-02/reconstruccion-visual-de-los-ataques-de-ee-uu-e-israel-a-iran-de-la-madre-de-todas-las-bombas-a-la-muerte-de-jamenei.html"
+        }
+      ]
+    },
+    {
+      "id": "a3c15a11",
+      "section": "world",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "lang": "en",
+      "source": "BBC",
+      "url": "https://bbc.co.uk/news/articles/cmkggry0lkxgo",
+      "publishedAt": "2027-01-02T03:28:53.000Z",
+      "snippet": "Trump's new Iran and Cuba military actions come just days before Democrats take control of Congress, setting up a fight over war powers.",
+      "brief": "After November's midterm losses, Trump appeared to have stepped back from renewing the Iran conflict, but he later ordered new missile and drone strikes on New Year's Day. He cited declassified evidence of alleged Iranian nuclear and chemical weapons efforts and plots against US officials. Democrats, who take control of Congress just two days later, plan to push funding cuts and investigations, setting up a likely confrontation.",
+      "basis": "article",
+      "why": "Cuba strikes too; incoming Democratic Congress sets up war-powers clash",
+      "eventKey": "trump-reignites-iran-war-congress-fight",
+      "alsoCovered": [
+        {
+          "source": "The Guardian",
+          "url": "https://theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+        }
+      ]
+    },
+    {
+      "id": "56e5079b",
+      "section": "world",
+      "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+      "lang": "en",
+      "source": "Al Jazeera",
+      "url": "https://aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+      "publishedAt": "2027-01-02T14:35:18.000Z",
+      "snippet": "Five Iranian drone attacks hit the US embassy in Baghdad, with smoke and flames visible from the compound.",
+      "brief": "The US embassy in Baghdad, Iraq, was targeted in five drone attacks that Iran was reported to be behind, with smoke and flames seen rising from the compound. The source text offers little beyond that core report, so it does not say who was hurt, how much damage was done, or how officials responded. Readers wanting fuller details will need follow-up coverage from the outlet.",
+      "basis": "summaries",
+      "why": "Direct hit on US diplomatic site raises escalation risk",
+      "eventKey": "iran-drones-us-embassy-baghdad",
+      "alsoCovered": []
+    }
+  ],
+  "sections": {
+    "cleantech": [
+      {
+        "id": "68c41b4c",
+        "section": "cleantech",
+        "title": "Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum",
+        "publishedAt": "2027-01-02T09:00:00.000Z",
+        "snippet": "Brazil's utility-scale solar slowed in 2026 due to curtailment and financing costs, while its first battery auctions secured 3 GW.",
+        "brief": "Brazil's utility-scale solar build-out is losing steam as curtailment reaching about 25% in affected areas, grid congestion and high financing costs make new projects harder to justify. Module imports for large projects fell 82% in the first half of the year, and developers have surrendered authorizations for more than 40.6 GW of solar. Battery storage is gaining ground instead, with December auctions securing roughly 3 GW of capacity, and industry group Absolar expects solar additions to drop more than 30% in 2027.",
+        "basis": "article",
+        "why": "First Brazilian battery auctions secure 3 GW amid solar curtailment",
+        "eventKey": "brazil-solar-yearbook-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "de45f93f",
+        "section": "cleantech",
+        "title": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry",
+        "publishedAt": "2027-01-01T15:00:00.000Z",
+        "snippet": "Japan set a national target of 20 GW of perovskite solar by 2040, backed by new subsidies and research funding.",
+        "brief": "Japan is pushing to build a domestic perovskite solar industry, aiming for about 20 GW of capacity by 2040 and targeting flexible, lightweight cells for buildings rather than competing with Chinese silicon module makers. Government support is growing, with the Ministry of the Environment planning to exclude conventional silicon modules from new subsidies starting in fiscal 2027. Large-scale production has not yet begun, so durability and cost remain the key hurdles for 2027.",
+        "basis": "article",
+        "why": "20 GW perovskite target by 2040, a materials-science bet",
+        "eventKey": "japan-perovskite-solar-push-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "9e84ac0d",
+        "section": "cleantech",
+        "title": "Solar Yearbook 2026: Germany’s solar growth stabilizes as battery storage gains momentum",
+        "lang": "en",
+        "source": "pv magazine",
+        "url": "https://pv-magazine.com/2027/01/02/solar-yearbook-2026-germanys-solar-growth-stabilizes-as-battery-storage-gains-momentum",
+        "publishedAt": "2027-01-02T15:00:00.000Z",
+        "snippet": "Germany expects 18.5 GW of new solar in 2026 and over 100 TWh of PV generation for the first time, with battery storage gaining ground.",
+        "brief": "Germany's solar market kept growing in 2026 but at a slower pace, with installations forecast near 18.5 GW, about 7% above 2025, and cumulative capacity passing 130 GW. Rooftop demand weakened while utility-scale tenders stayed competitive at average tariffs close to €0.05/kWh. Battery storage, especially solar-plus-storage hybrid projects, is now the main area of new investment.",
+        "basis": "article",
+        "why": "Germany passes 100 TWh PV; storage fills curtailment gap",
+        "eventKey": "germany-solar-yearbook-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "c75e971c",
+        "section": "cleantech",
+        "title": "Tesla breaks its annual delivery record in 2026 with 1.83 million vehicles delivered",
+        "originalTitle": "Tesla bate su récord de vehículos entregados en 2026; reporta 1.83 millones de unidades entregadas",
+        "lang": "es",
+        "source": "El Universal",
+        "url": "https://eluniversal.com.mx/economia/tesla-bate-su-record-de-vehiculos-entregados-en-2026-reporta-183-millones-de-unidades-entregadas",
+        "publishedAt": "2027-01-02T17:28:22.000Z",
+        "snippet": "Tesla's 2026 total beat its 2023 peak and reclaimed the top EV-maker spot from BYD, with storage deployments of 20.7 GWh also reported.",
+        "brief": "Tesla said on Saturday that it delivered more than 1.83 million vehicles in 2026, topping its previous annual best of 1.81 million set in 2023. The result ends two years of decline, after the company fell to about 1.63 million deliveries in 2025 and lost its place as the world's top electric carmaker to China's BYD. In the fourth quarter alone, Tesla delivered 511,037 vehicles and deployed 20.7 GWh of energy storage.",
+        "basis": "summaries",
+        "why": "Buried number: 20.7 GWh of Tesla storage deployed",
+        "eventKey": "tesla-2026-deliveries-record",
+        "alsoCovered": []
+      },
+      {
+        "id": "de104c83",
+        "section": "cleantech",
+        "title": "Ukraine Adds More Wind Power As Putin’s “Energy War” Sputters",
+        "lang": "en",
+        "source": "CleanTechnica",
+        "url": "https://cleantechnica.com/2027/01/02/ukraine-wind-farms-rise-despite-putin-attacks",
+        "publishedAt": "2027-01-02T16:37:11.000Z",
+        "snippet": "DTEK Renewables is among firms building new wind farms in Ukraine despite Russian attacks on energy infrastructure.",
+        "brief": "Ukraine connected a record 589.4 megawatts of new wind capacity in 2026, according to the Odessa Journal, far more than the 394 megawatts added from the start of the war through 2025. Total installed wind capacity reached 2.65 gigawatts by December, though only 1.34 gigawatts sits in territory under Ukrainian government control. Developers plan 10 gigawatts by 2032, with 5 gigawatts possibly commissioned within three years, despite Russian attacks on energy infrastructure.",
+        "basis": "article",
+        "why": "Wind build-out as grid resilience under wartime attack",
+        "eventKey": "ukraine-wind-build-dtek-jan-2027",
+        "alsoCovered": []
+      }
+    ],
+    "ai": [
+      {
+        "id": "ab689022",
+        "section": "ai",
+        "title": "Law restricting chip exports takes effect in US; reinforces restrictions on China's access",
+        "originalTitle": "Entra en vigor en EU ley que restringe exportación de chips; refuerza las restricciones al acceso de China",
+        "lang": "es",
+        "source": "El Universal",
+        "url": "https://eluniversal.com.mx/mundo/entra-en-vigor-en-eu-ley-que-restringe-exportacion-de-chips-refuerza-las-restricciones-al-acceso-de-china",
+        "publishedAt": "2027-01-02T18:16:29.000Z",
+        "snippet": "The chip export restriction law took effect after Trump let it pass without signing, and Beijing has threatened retaliation.",
+        "brief": "A US law tightening restrictions on chip exports has taken effect after Donald Trump chose not to use his veto, despite calling it extremely harmful and dangerous. Congress approved the measure in late December, and Trump reportedly worried it could provoke a confrontation with China. Beijing has already threatened retaliation, adding to existing economic tensions between the two countries.",
+        "basis": "summaries",
+        "why": "Chip curbs now law; Beijing retaliation could hit critical minerals",
+        "eventKey": "us-chip-export-law-china-jan-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "355ca248",
+        "section": "ai",
+        "title": "EU endurece las restricciones de chips a China y amenaza con reavivar la guerra comercial",
+        "lang": "es",
+        "source": "Expansión",
+        "url": "https://expansion.mx/tecnologia/2027/01/02/eu-nuevas-restricciones-exportacion-chips-china",
+        "publishedAt": "2027-01-02T18:35:55.000Z",
+        "snippet": "The tighter EU curbs could hit chipmakers such as Nvidia, AMD, Broadcom and ASML, and risk reigniting a trade dispute with China.",
+        "brief": null,
+        "basis": "article",
+        "why": "EU joins squeeze; ASML and Nvidia exposure, trade-war risk",
+        "eventKey": "eu-chip-export-restrictions-china-jan-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "74dcde32",
+        "section": "ai",
+        "title": "China studies regulating AI to prevent \"extreme risks\"; seeks to ensure the technology remains \"oriented to good\"",
+        "originalTitle": "China estudia regular la IA para evitar \"riesgos extremos\"; busca garantizar que tecnología permanezca \"orientada al bien\"",
+        "lang": "es",
+        "source": "El Universal",
+        "url": "https://eluniversal.com.mx/mundo/china-estudia-regular-la-ia-para-evitar-riesgos-extremos-busca-garantizar-que-tecnologia-permanezca-orientada-al-bien",
+        "publishedAt": "2027-01-02T17:16:08.000Z",
+        "snippet": "China's top legislature published a draft rule requiring AI developers to prevent extreme risks such as loss of human control.",
+        "brief": "China's top legislative body has released a draft regulation that would require artificial intelligence developers to prevent risks, including the technology escaping human control. The draft, published Thursday, says AI in China must follow a principle of balancing development with safety. It also aims to keep AI people-centered and oriented to good while still promoting economic growth, amid a competitive race with the United States.",
+        "basis": "summaries",
+        "why": "China drafts loss-of-control safety rules, echoing Western debates",
+        "eventKey": "china-ai-safety-draft-rules-jan-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "8574d9f4",
+        "section": "ai",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "lang": "en",
+        "source": "simonwillison.net",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+        "publishedAt": "2027-01-02T01:14:47.000Z",
+        "snippet": "Simon Willison's year-end review argues that 2026 LLM progress centred on models that run tools in repeated loops, drawing strong discussion on Hacker News.",
+        "brief": "Simon Willison's annual review argues that 2026 was the year LLM agents, which run tools in a loop toward a goal, became genuinely useful. He says the November 2025 release of GPT-5.1 and Claude Opus 4.5 marked the first agent-class models, reliable enough to be daily drivers for software engineers. He also describes newer imagination-class models that can derive their own goals from vague requests.",
+        "basis": "article",
+        "why": "Practitioner year review: agent tool loops defined 2026 progress",
+        "eventKey": "willison-2026-in-llms",
+        "alsoCovered": []
+      },
+      {
+        "id": "c5a15a97",
+        "section": "ai",
+        "title": "AI doesn't seem to have lifted productivity",
+        "lang": "en",
+        "source": "economist.com",
+        "url": "https://economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+        "publishedAt": "2027-01-02T16:32:42.000Z",
+        "snippet": "An Economist analysis argues AI has not yet shown up in measured productivity gains, sparking a long discussion.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Productivity data still lagging AI hype; useful MBA counterpoint",
+        "eventKey": "economist-ai-productivity-dec-2026",
+        "alsoCovered": []
+      },
+      {
+        "id": "e7c4fa8f",
+        "section": "ai",
+        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+        "lang": "en",
+        "source": "spacexsi.com",
+        "url": "https://spacexsi.com/legal/terms-of-service",
+        "publishedAt": "2027-01-01T21:44:14.000Z",
+        "snippet": "Grok's terms of service reportedly grant xAI an irrevocable right to use, reproduce and redistribute user content.",
+        "brief": "SpaceX Super Intelligence LLC's Grok terms of service, last updated October 27, 2026, set out the rules for using Grok, Grokipedia and related services. The excerpt says users own their Input and Output, with Output from Grokipedia excluded, and that the company is not responsible for user content or autonomous Agentic Actions. It does not contain the irrevocable license language described in the headline, so the excerpt cannot confirm that claim.",
+        "basis": "article",
+        "why": "Check xAI's content rights before feeding it your work",
+        "eventKey": "grok-terms-of-service-rights",
+        "alsoCovered": []
+      }
+    ],
+    "world": [
+      {
+        "id": "6401c662",
+        "section": "world",
+        "title": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+        "publishedAt": "2027-01-02T16:28:14.000Z",
+        "snippet": "Iraqi army reports the deadly strikes hit civilians and security forces across ten provinces during the resumed war.",
+        "brief": "Attacks across 10 Iraqi provinces killed civilians and security personnel, according to the Iraqi army, which is the source cited for the toll. The reported figure in the headline is at least 42 dead. The source summary gives no detail on who carried out the attacks or how they connect to the renewed US-Israeli war on Iran, so that link remains unexplained here.",
+        "basis": "summaries",
+        "why": "Iraq becoming a second front; 42 dead across ten provinces",
+        "eventKey": "iraq-attacks-iran-war-jan-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "e4bd2269",
+        "section": "world",
+        "title": "World Leaders Condemn Strikes on Iran, Fearing Wider Conflict",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2027/01/02/world/middleeast/iran-strikes-global-reaction.html",
+        "publishedAt": "2027-01-02T16:05:48.000Z",
+        "snippet": "Concern is growing that the renewed strikes and Iranian counterattacks could disrupt the global economy and widen the war.",
+        "brief": "Strikes led by the United States and Israel on Iran, followed by Iranian counterattacks, have prompted concern among world leaders about a wider conflict. The source notes the main worry is that the global economy could be disrupted. The feed summary gives no further figures, named leaders, or next steps, so the fuller picture is not available from this text alone.",
+        "basis": "summaries",
+        "why": "Global economic disruption fears; allies distancing from Washington",
+        "eventKey": "world-leaders-react-iran-strikes-jan-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "b437f8fb",
+        "section": "world",
+        "title": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+        "publishedAt": "2027-01-02T16:47:11.000Z",
+        "snippet": "Republican unease over renewed Iran strikes grows as Democrats, taking control of Congress, plan to challenge the military campaign.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "GOP wavering could give Democrats votes to curb the war",
+        "eventKey": "congress-iran-strikes-war-powers-jan-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "079d8db4",
+        "section": "world",
+        "title": "Trump Declassifies Sensitive Intelligence on Iran",
+        "lang": "en",
+        "source": "The New York Times",
+        "url": "https://nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+        "publishedAt": "2027-01-02T14:55:45.000Z",
+        "snippet": "The White House will detail some of the declassified material on Saturday to justify renewing the war with Iran.",
+        "brief": "The White House plans to release some of the newly declassified intelligence on Iran on Saturday, according to The New York Times. The president is using the material to argue for renewing the military campaign against Iran. The source text gives no further details about what the documents contain, so the full scope of the disclosure is not yet clear.",
+        "basis": "summaries",
+        "why": "Saturday briefing will test the case for renewed war",
+        "eventKey": "trump-declassifies-iran-intelligence-jan-2027",
+        "alsoCovered": []
+      },
+      {
+        "id": "d5d3037a",
+        "section": "world",
+        "title": "Mojtaba Jameneí, el hijo del líder supremo iraní que la guerra situó en el poder y en la diana",
+        "lang": "es",
+        "source": "El País",
+        "url": "https://elpais.com/internacional/2027-01-02/mojtaba-jamenei-el-hijo-del-lider-supremo-irani-que-la-guerra-situo-en-el-poder-y-en-la-diana.html",
+        "publishedAt": "2027-01-02T18:05:11.000Z",
+        "snippet": "Mojtaba Khamenei reportedly was wounded and hidden since February, and now faces targeting as the war's leadership succession shifts.",
+        "brief": "Mojtaba Khamenei, son of Iran's supreme leader, has reportedly been wounded and hidden since February's offensive, El País reports, and his authority rests on close ties to the Revolutionary Guard. US President Donald Trump said on Saturday that Khamenei died alongside several senior generals, but Tehran has yet to verify it. If confirmed, the loss would mark a sharp turn in a war that has already reshaped Iran's leadership.",
+        "basis": "summaries",
+        "why": "Succession figure now a target; regime stability in question",
+        "eventKey": "iran-supreme-leader-mojtaba-khamenei-status-jan-2027",
+        "alsoCovered": [
+          {
+            "source": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss"
+          },
+          {
+            "source": "El Universal",
+            "url": "https://eluniversal.com.mx/mundo/trump-afirma-que-lider-supremo-de-iran-mojtaba-jamenei-murio-en-ataques-de-eu-tambien-fallecieron-generales-de-alto-rango-dice"
+          }
+        ]
+      },
+      {
+        "id": "7338ea7e",
+        "section": "world",
+        "title": "Falling Iranian missile debris kills several across the Middle East",
+        "lang": "en",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+        "publishedAt": "2027-01-02T15:08:54.000Z",
+        "snippet": "Debris from Iranian missiles has landed across several countries, killing people in the region as the conflict with the US and Israel widens.",
+        "brief": null,
+        "basis": "summaries",
+        "why": "Civilian toll spreading to neighbouring countries",
+        "eventKey": "iran-missile-debris-middle-east-jan-2027",
+        "alsoCovered": []
+      }
+    ]
+  },
+  "meta": {
+    "feeds": {
+      "ok": 30,
+      "failed": [
+        "import-ai"
+      ]
+    },
+    "counts": {
+      "fetched": 2884,
+      "fresh": 240,
+      "classified": 240,
+      "kept": 177,
+      "stories": 136,
+      "candidates": 43,
+      "picked": 21,
+      "briefs": 17
+    },
+    "models": {
+      "classifier": "claude-haiku-5-5",
+      "editor": "claude-opus-5-5",
+      "briefer": "claude-haiku-5-5"
+    },
+    "editor": "claude",
+    "usage": {
+      "inputTokens": 122085,
+      "outputTokens": 33829,
+      "costUsd": 0.0949
+    },
+    "notes": []
+  }
+}
